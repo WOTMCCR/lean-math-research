@@ -1,0 +1,23 @@
+PASS public definitions: CactusDefs 538 dbeb289008bd9fbd131722c2e3aede962fff2041a6f2055fb04cda2f41957ae0
+PASS public definitions: CactusDefs 1009 b63f99f6614acf508e1a62e0f9118a1e8a07335f4164229705892c810d577840
+PASS public definitions: CactusEdges 552 3ad3a5edebe51c96f8dcdb92fa8ddc0199c3024179bc85f519c90ce82d963a09
+PASS public definitions: TreeCode 403 b302a4b1709f1e957744eea527c8097b44aa0560a9a3f066f5319fe677cf8883
+PASS public definitions: CactusForms 577 61d87d6496a23f0c9277bc00dd51fbb7c97d6e78fc6aa6ecbba5ae1035d66a02
+PASS public definitions: Spines 325 dab3a95d1ce736eb404c43e26b8f9c527b139ce491cb78ab048a855d0e61cafc
+PASS public definitions: ThetaDefs 876 5ab3006293a1c74a95ae2d497535d0a58adf2282ae1cb9bf3297c96a79d07209
+PASS public definitions: QuasiDefs 838 c933587b0dfe7313879fb56221ed7c22f05be1aea954a3f1816a41a51d239984
+PASS identical full statement: classification ac619f14f1e59e1e592c1b06cdc8fdf3cd2c514c7bdb4520429f334dd37bc15c
+PASS identical full statement: outside_cacti c3d32a61c450e181bfc72a69c74e57bc67d22e936bfe166b1c7a605057c92cc7
+PASS identical full statement: quasi_trees 4bbe7c43aeddbd21da87da3b587c8ce75cc986be88aa7c17f22e98db6351497b
+PASS identical full statement: theta_values 1fc54b67ba01ebf0dbb09eab4a13c04c8447a804ecadde74cbd27698ceedaf68
+PASS identical full statement: subgraph_obstruction f1adc6c792f1c387363cf897c6f5a78fe4b41697d1c666edf61f13db497a0031
+PASS: 50 modules, five theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Formal Conjectures source revision 8d74a57aadafa82413b97f04af34c2b363427eef
+Domination.lean 280c9718798d667f2e08836455f16e61821f2002b17a84c8d5f4f58020c53b34
+PASS: exact source including body: IsTotalDominating lines 82 through 83
+PASS: exact source including body: IsTotalNDominatingSet lines 86 through 89
+PASS: exact source including body: totalDominationNumber lines 92 through 93
+Degrees.lean 0513b1ca92d4b81334f9ab14d7be8966758a0f87716b275cdad31b95d093c01f
+PASS: exact source including body: degreeMultiset lines 43 through 44
+AnnihilationNumber.lean a15dd8645d5bffab9bc921dec0dfec1fbc4048dc40fdb10deed65f8d52b9bd2f
+PASS: exact source including body: annihilationNumber lines 31 through 38

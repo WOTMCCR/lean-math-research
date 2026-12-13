@@ -1,5 +1,7 @@
 # Lean Mathematics Research
 
+**New:** [13 December 2026 research batch](releases/2026-12-13-batch1) · three independently replayed Lean results.
+
 Machine-checked results for publicly posed mathematical problems, with exact statements, readable arguments, pinned Lean source and replay instructions.
 
 Research initiated and commissioned by **CCR ([@WOTMCCR](https://github.com/WOTMCCR))**. The December 2026 search and Lean formalization were performed by **OpenAI Astra 6.3 Persistent** on CCR's behalf. This is an AI-generated research release, not a claim that CCR personally discovered or checked the proofs. These results have not been peer reviewed. Repository history records public disclosure, not verified priority.

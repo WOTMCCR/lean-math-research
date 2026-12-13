@@ -1,0 +1,12 @@
+2026-12-13T09:21:24.168464+00:00
+Controls only: original exports unchanged; all modified data in temporary directories.
+Challenge.ndjson b3261971b9efb64e0ead4e02b0899691f9d295e3b740565603d2d46c6fadae80
+Solution.ndjson cc1affdc92a75ec7d8bad5ce9197280038bf1f658f412bf70404c68fe04ad374
+Changed theorem: require the connected graph to have order at least three instead of two.
+error: Challenge and solution theorem statement do not match: 'TotalExtremality.classification' exit 1
+Changed transitive definition body: replace the theta arm residue, preserving theorem text.
+error: Const does not match between challenge and target 'Equality.PureOneTheta' exit 1
+Changed permissions only: disallow classical choice.
+error: Illegal axiom detected: 'Classical.choice' exit 1
+PASS: all three altered inputs were rejected for the intended reason.
+2026-12-13T09:22:49.623280+00:00

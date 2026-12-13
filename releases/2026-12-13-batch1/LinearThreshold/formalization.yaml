@@ -1,0 +1,134 @@
+version: v0.4
+project:
+  name: Linear uniform hypergraphs violating the transversal bound at every uniformity from 33 onward
+  description: An upper bound of 33 on the smallest counterexample uniformity in Henning and Yeo’s problem,
+    by regular, resolvable, linear examples at every k at least 33 with a uniform strict factor 246/245. The
+    exact smallest k remains undetermined here.
+  authors:
+  - CCR (WOTMCCR)
+  responsible_maintainers:
+  - CCR (WOTMCCR)
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C65
+  - 05C69
+  - 05D40
+sources:
+- title: Linear uniform hypergraphs violating the transversal bound at every uniformity from 33 onward
+  type: original-proof
+  relationship: other
+  note: The finite selection argument and exact certificates are supplied in this project. No claim of historical
+    priority.
+- title: Transversals in Uniform Linear Hypergraphs
+  authors: &id001
+  - Michael A. Henning
+  - Anders Yeo
+  type: paper
+  id: arXiv:1802.01825
+  location: https://arxiv.org/pdf/1802.01825#page=7
+  relationship: background
+  note: Problem 1 and Conjecture 2. We establish a smaller upper bound and a failure range, not the exact least
+    k.
+  author_endorsement: not-contacted
+- title: Lower bounds on Tuza constants for transversals in linear uniform hypergraphs
+  authors: *id001
+  type: paper
+  id: https://doi.org/10.1016/j.dam.2021.07.004
+  location: https://www.sciencedirect.com/science/article/pii/S0166218X21002651
+  relationship: background
+  note: The published formula implies the earlier upper bound 60.
+  author_endorsement: not-contacted
+- title: Transversals in regular uniform hypergraphs
+  authors: *id001
+  type: paper
+  id: https://doi.org/10.1002/jgt.23051
+  location: https://findresearcher.sdu.dk/ws/portalfiles/portal/263877160/jgt.23051.pdf#page=11
+  relationship: background
+  note: Theorem 21 is a prior random parallel-class approach without this linearity constraint.
+  author_endorsement: not-contacted
+- title: Asymptotic enumeration of sparse uniform linear hypergraphs with given degrees
+  authors:
+  - Vladimir Blinovsky
+  - Catherine Greenhill
+  type: paper
+  id: arXiv:1409.1314
+  location: https://arxiv.org/abs/1409.1314
+  relationship: background
+  note: Switching methods for linear hypergraphs.
+  author_endorsement: not-contacted
+- title: Asymptotic enumeration of linear hypergraphs with given number of vertices and edges
+  authors:
+  - Brendan D. McKay
+  - Fang Tian
+  type: paper
+  id: arXiv:1908.06333
+  location: https://arxiv.org/abs/1908.06333
+  relationship: background
+  note: Switching and counting context.
+  author_endorsement: not-contacted
+related_formalizations: []
+status:
+  scope: The three theorems in Solution.lean. No formal claim about priority, prior literature, the exact minimum
+    uniformity or numeric computation outside Lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: autonomous
+    models:
+    - OpenAI GPT-6.3 Astra
+    framework: Persistent research agent
+    tool_setup: Autonomous mathematical argument, primary-source triage, arithmetic diagnostics, Lean proof
+      development, traditional kernel replays and local Comparator checks.
+    cost:
+      wall_time: First endpoint frozen at 11:53 UTC, all-k extension at 12:06 UTC in a multi-problem run begun
+        at 05:37 UTC on 2026-12-13, with interruption. Further checks and packaging separate.
+      spend_usd: not tracked
+      hardware: Cloud Linux x86-64, pinned Lean and Mathlib dependency cache
+    prompting_notes: Autonomous mathematical research with primary-source checks, formal verification, and
+      no unsupported priority claims.
+  spend_usd: not tracked
+  notes: The human commissioned and scoped the research. The autonomous model selected the target, derived
+    the mathematical arguments, wrote the formalization and prose and ran the checks. Additional automated
+    mathematical reviewers tested the argument and recounted the source alignment. No human mathematical authorship
+    or human review of the proof is implied.
+fidelity:
+  divergences: These are independently formulated finite witnesses answering one side of the minimum-uniformity
+    problem, not a translation of a complete solution. Product carriers Fin M × Fin k have exactly kM vertices.
+    Transversals quantify over all subsets and linearity is literal pairwise intersection size at most one.
+    Additional regularity and resolvability strengthen the examples.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Separate automated proof and statement review within the same research project
+  notes: Independent automated checking of mathematical meaning, arithmetic and formal sources, not human review.
+    See VERIFICATION.md for the exact revision and limits. Registry review has not occurred.
+alignment:
+  namespace: LinearTransversals
+  statements:
+  - source: Report, Theorem 2
+    lean: LinearTransversals.resolvable_33
+    module: Solution
+    status: proved
+    note: For every N at least 2^26 an example on 5610N vertices with transversal number strictly greater than
+      246N.
+  - source: Report, Theorem 3
+    lean: LinearTransversals.finite_criterion
+    module: Solution
+    status: proved
+    note: General integer sufficient condition with d+1 parallel classes.
+  - source: Report, Theorem 1
+    lean: LinearTransversals.every_k_from_33
+    module: Solution
+    status: proved
+    note: All k at least 33 admit arbitrarily large examples with 245(k+1) times the transversal number larger
+      than 246 times vertices plus edges.
+acknowledgements: Lean and Mathlib contributors, and the mathematical sources identified in SOURCES.md. The
+  proof is independent of the diagnostic scripts.

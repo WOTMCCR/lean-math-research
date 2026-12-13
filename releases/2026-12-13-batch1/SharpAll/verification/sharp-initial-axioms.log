@@ -1,0 +1,49 @@
+TotalExtremality.classification.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V)
+  [DecidableRel G.Adj] (h : G.Connected) (hn : 1 < Fintype.card V) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔
+    Equality.EdgeCactus G ∧ Equality.CactusForm G Finset.univ ∨ Equality.PureOneTheta G
+TotalExtremality.outside_cacti.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hc : ¬Equality.EdgeCactus G) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔ Equality.PureOneTheta G
+TotalExtremality.quasi_trees.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hq : Equality.NontrivialQuasi G) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔ Equality.OneRingForm G ∨ Equality.PureOneTheta G
+TotalExtremality.theta_values.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hp : Equality.PureOneTheta G) :
+  G.edgeFinset.card = Fintype.card V + 1 ∧
+    2 * G.totalDominationNumber = G.edgeFinset.card + 1 ∧ 2 * G.annihilationNumber + 1 = G.edgeFinset.card
+TotalExtremality.subgraph_obstruction.{u_1} {V : Type u_1} [Fintype V] (G : SimpleGraph V) :
+  Equality.EdgeCactus G ↔ ¬Nonempty (Equality.Theta G)
+'Total.annihilation_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.strict_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.strict_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.tree_code_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.EdgeCactus.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.cactus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.proper_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.arc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.exact_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.move_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.exclude_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.outside_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.edge_cactus_of_no_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.not_cactus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.cactus_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.outside_cacti_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.all_graphs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.quasi_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.quasi_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.outside_cacti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.quasi_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.theta_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.subgraph_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

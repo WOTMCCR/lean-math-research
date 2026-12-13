@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "WrittenOnTheWallII.GraphConjecture298.conjecture298",
+    "WrittenOnTheWallII.GraphConjecture298.total_domination_annihilation",
+    "WrittenOnTheWallII.GraphConjecture298.weighted_domination",
+    "WrittenOnTheWallII.GraphConjecture298.mixed_transversal"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

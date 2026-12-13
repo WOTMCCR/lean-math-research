@@ -1,0 +1,182 @@
+version: v0.4
+project:
+  name: The equality cases for total domination and annihilation
+  description: A structural characterization of all connected simple graphs on at least two vertices for
+    which gamma_t = a + 1. The proof isolates the only possible noncactus family and gives a one-step
+    classification for nontrivial quasi-trees.
+  authors:
+  - CCR (WOTMCCR)
+  responsible_maintainers:
+  - CCR (WOTMCCR)
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C69
+  - 05C05
+  - 05C38
+sources:
+- title: The equality cases for total domination and annihilation
+  type: original-proof
+  relationship: other
+  note: The structural argument and proof are provided here. No claim of historical priority, including
+    for the numerical theta formulas, is made.
+- title: Relating the total domination number and the annihilation number of cactus graphs and block graphs
+  authors:
+  - Csilla Bujtás
+  - Marko Jakovac
+  id: https://doi.org/10.26493/1855-3974.1378.11d
+  type: paper
+  relationship: background
+  note: Published Problem 5.1 and the cactus endpoint of the general classification.
+  author_endorsement: not-contacted
+  location: https://amc-journal.eu/index.php/amc/article/download/1378/1284#page=19
+- title: Relating the total domination number and the annihilation number for quasi-trees and some composite
+    graphs
+  authors:
+  - Hongbo Hua
+  - Xinying Hua
+  - Sandi Klavžar
+  - Kexiang Xu
+  id: https://doi.org/10.1016/j.disc.2022.112965
+  type: paper
+  relationship: background
+  location: https://arxiv.org/html/2111.03298v2#S1
+  note: 'Question immediately after Theorem 1.2: characterize equality for quasi-trees, with nontrivial
+    quasi-trees stipulated in the surrounding discussion. The known upper bound is not claimed as new
+    for this class.'
+  author_endorsement: not-contacted
+- title: The annihilation number and the total domination number of a tree-like graph
+  id: https://doi.org/10.1016/j.amc.2020.125240
+  type: paper
+  relationship: background
+  note: Prior theta and tree-like graph bounds as attributed by Hua et al.; full text not inspected for
+    possible numerical overlap.
+  author_endorsement: not-contacted
+- title: Total domination in categorical products of graphs
+  id: https://doi.org/10.7151/dmgt.1257
+  type: paper
+  authors:
+  - Douglas F. Rall
+  relationship: background
+  note: Lemma 10 on open packing and total domination for trees. Here a direct forest construction is
+    verified.
+  author_endorsement: not-contacted
+- title: Relating the annihilation number and the total domination number of a tree
+  id: https://doi.org/10.1016/j.dam.2012.09.006
+  type: paper
+  authors:
+  - Wyatt J. Desormeaux
+  - Teresa W. Haynes
+  - Michael A. Henning
+  relationship: background
+  note: Known tree endpoint, independently reproved in the form of local labels.
+  author_endorsement: not-contacted
+- title: Settling the total domination-annihilation conjecture for graphs with minimum degree two
+  authors:
+  - Marko Jakovac
+  id: arXiv:2609.10795v2
+  location: https://arxiv.org/abs/2609.10795v2
+  type: paper
+  relationship: background
+  note: Cutoff context. Section 4 of v2 repeats the vertex-identification construction, which differs
+    from the final published 2019 paper.
+  author_endorsement: not-contacted
+- title: Small transversals in hypergraphs
+  authors:
+  - Vašek Chvátal
+  - Colin McDiarmid
+  type: paper
+  relationship: background
+  note: Classical uniform-hypergraph context. The mixed inequality is proved here by direct induction.
+  author_endorsement: not-contacted
+- title: Total Domination in Graphs
+  authors:
+  - Michael A. Henning
+  - Anders Yeo
+  type: book
+  id: https://doi.org/10.1007/978-1-4614-6525-6
+  relationship: background
+  note: Section 1.6, open neighbourhoods and transversals.
+  author_endorsement: not-contacted
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjectures/WrittenOnTheWallII/GraphConjecture298.lean
+  relationship: builds-on
+  note: Five mathematical definitions are copied verbatim from the pinned Apache-2.0 sources. This project
+    is a new characterization statement, not the catalogue conjecture itself.
+status:
+  scope: All five mathematical declarations in Solution.lean. The separate C++ recognition program, its
+    complexity analysis and priority are not formalized statements.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: autonomous
+    models:
+    - OpenAI GPT-6.3 Astra
+    framework: Persistent research agent
+    tool_setup: Mathematical research, literature triage, exact graph enumeration, Lean proof writing
+      and local kernel validation.
+    cost:
+      wall_time: Core frozen at 09:15 UTC during a multi-problem run begun at 05:37 UTC on 2026-12-13
+        with an interruption. Replays and subsequent checks separate.
+      spend_usd: not tracked
+      hardware: Cloud Linux x86-64, pinned Lean and prebuilt Mathlib with additional modules compiled
+        from source
+    prompting_notes: Autonomous mathematical research with primary-source checks, formal verification,
+      and no unsupported priority claims.
+  spend_usd: not tracked
+  notes: The human commissioned and scoped the research. The autonomous model selected the target, derived
+    the mathematical arguments, wrote the formalization and prose and ran the checks. Additional automated
+    mathematical reviewers tested the argument and recounted the source alignment. No human mathematical
+    authorship or human review of the proof is implied.
+fidelity:
+  divergences: The all-graph theorem assumes finite connected simple graphs of order at least two. The
+    quasi-tree statement treats the non-tree case specified by Hua et al.; trees are separately included
+    in the universal statement. Cycles are represented by injective cyclic lists and identified by unoriented
+    edge sets. Theta paths are indexed by edge lengths; coverage and exact edge count exclude any other
+    vertices and edges.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Separate automated proof and statement review within the same research project
+  notes: Independent automated review of the frozen mathematical sources, comparing all five endpoints
+    and the definitions. See VERIFICATION.md for the exact scope, limitations and receipts. No human or
+    registry review.
+alignment:
+  namespace: TotalExtremality
+  statements:
+  - source: Report, Theorem 1
+    lean: TotalExtremality.classification
+    module: Solution
+    status: proved
+    note: Necessary and sufficient local graph forms for every finite connected simple graph of order
+      at least two.
+  - source: Report, sections 3–5
+    lean: TotalExtremality.outside_cacti
+    module: Solution
+    status: proved
+    note: Outside the cacti, exactly the pure theta graphs with three path lengths 1 modulo 4 are sharp.
+  - source: Hua et al., question following Theorem 1.2; Report, Theorem 2
+    lean: TotalExtremality.quasi_trees
+    module: Solution
+    status: proved
+    note: Nonrecursive classification in the nontrivial quasi-tree class, with at most one terminal-cycle
+      pruning.
+  - source: Report, Theorem 1 and section 5
+    lean: TotalExtremality.theta_values
+    module: Solution
+    status: proved
+    note: On the exceptional family, m = n + 1, 2 gamma_t = m + 1, and 2a = m - 1.
+  - source: Report, section 4
+    lean: TotalExtremality.subgraph_obstruction
+    module: Solution
+    status: proved
+    note: A graph is a cactus in the edge-disjoint cycle sense if and only if there is no theta subgraph.
+acknowledgements: Lean, Mathlib and Formal Conjectures contributors; historical mathematical sources named
+  in REPORT.md and BOUND.md.

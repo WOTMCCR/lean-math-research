@@ -1,0 +1,9 @@
+Sun Dec 13 08:06:51 UTC 2026
+lake comparator --config $TMP/source298.json
+Protected project configuration generated from comparator.json using the pinned external kernels.
+bdf3f9796f2c4026f77950bacd7b52f6efeb4df2c7d3ce4eb0847c15d14f4012  comparator.json
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+Sun Dec 13 08:06:51 UTC 2026

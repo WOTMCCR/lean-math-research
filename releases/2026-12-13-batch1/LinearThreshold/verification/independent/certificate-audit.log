@@ -1,0 +1,29 @@
+k | M | t | r | b | integer margin | cert upper ratio
+34 15 22 17 37 460 76163/100000
+35 11 16 17 35 408 95917/100000
+36 15 22 18 36 170 4091/100000
+37 11 16 18 37 130 4119/100000
+38 4 6 19 39 1242 96053/100000
+39 6 9 19 39 2592 93795/100000
+40 2 3 20 40 615 84013/100000
+41 2 3 20 41 858 89759/100000
+42 2 3 21 42 609 48326/100000
+43 2 3 21 43 852 51470/100000
+44 2 3 22 44 603 27606/100000
+45 2 3 22 45 846 29318/100000
+46 2 3 23 46 597 15670/100000
+47 2 3 23 47 840 16598/100000
+48 2 3 24 48 591 8843/100000
+49 2 3 24 49 834 9345/100000
+50 2 3 25 50 585 4965/100000
+51 2 3 25 51 828 5235/100000
+Worst short certificate k= 38 ; ratio < 96053 /100000
+Compressed k=33: block 11 bits 5317 5317 exact PASS.
+Compressed k=33: tail bits 2641 2641 exact PASS.
+Compressed k=33: repeat bits 2457 2457 exact PASS.
+Large overhead induction base k= 52 upper ratio < 81668 /100000
+Large overhead induction base k= 53 upper ratio < 86471 /100000
+Large overhead induction base k= 54 upper ratio < 91458 /100000
+Exact large certificate checked k=52..160 in addition to all three induction residues and symbolic constant/degree conditions.
+General scale exponent structure checks passed without constructing huge N.
+PASS

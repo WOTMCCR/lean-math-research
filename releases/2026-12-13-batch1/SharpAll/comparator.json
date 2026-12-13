@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TotalExtremality.classification",
+    "TotalExtremality.outside_cacti",
+    "TotalExtremality.quasi_trees",
+    "TotalExtremality.theta_values",
+    "TotalExtremality.subgraph_obstruction"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

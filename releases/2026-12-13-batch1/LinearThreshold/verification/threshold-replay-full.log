@@ -1,0 +1,154 @@
+2026-12-13T12:17:15.297464+00:00
++ lean --version
+exit 0
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+1ebba7d503e9b56da1fffe867432a138e9982b52aa3cacfd304d97e639973947 Axioms.lean
+1a11ca265e9bc7059e7f43e8c0aec43ddc8af9c393f8ee22dca4204a2e77b6ff Challenge.lean
+2239233fa03265150b4dae46e944d7c436a825b86313d9696047c3e7c421ae56 Solution.lean
+5cd89aec7366a09a54393ed2d4628dc8ce50f599d154f1e178dbc11caaa337bc WestAll.lean
+d557f674cfc2bf53989de05d0efe3a512f7b88d45bbc79f4ae73910277eb03c4 WestApply.lean
+c9afff9f9c713a5c2aab7dd484b4916c7803b8b23b7e889bfd37af0537ba3e84 WestBasics.lean
+e0a9cad3d24247956e8925e4eb0dea2349c993af9d20cbe34ce63712324f9e1f WestBernoulli.lean
+0c16542018f941e1469f9ac30f6a1ff179d8c3e77877b554f847059193589b9f WestClaim.lean
+f3a656c77e6ba17c9b538fbd825d070c07a84c07ecef587ef2f5d97f9a3bc0a1 WestCompression.lean
+450c3972f47fb78437b21d947343f22a1236752f47be7d79068b88a912cbeb8b WestGeometry.lean
+5dbc6da0e20aca6a64846d30f27095cdba2de4920b93497ef40bfe6ebb1b93ac WestLarge.lean
+ffc4b1c69fe303993097bf8161e91d94835d55aacfe822393b5d0e15dd2e51b6 WestLegal.lean
+18b00fc9537d1418df87ac727da198dbb9e4c40b6314d0421dfd8b9c0662bc57 WestMode.lean
+870a8d9c8fcf41781580b82a1539192441cc0b5c3eccae7dbf1a22c972ce8796 WestNumbers.lean
+4e6e1b74c239f860b7f795a9de99d8b33a7e96cfbe93ad0554b70c3d49f8391e WestOrbit.lean
+3a546b02bf153ea27f17493c24d8887ce6c1ef91059b850a92bbb658bd8d1e1f WestScale.lean
+5e6d60b49d213ed58c533562cfb7855859f77c92ca86d659e9c5bc3f222cbb31 WestSelect.lean
+64cabcf0d7d06b92491b8bad7dba8ebcc808b3a266b4e06bc57dd1dcd66498b9 WestSwitch.lean
+bdcf0bc4bfb759bcd0cc886fc03098419a0ae4f0640ff2cd398a98ce0b58455e WestWeights.lean
+6579e6e45b1fd3f3b5d5f21a9bc0c2b095747cecd950c0dd9f97b44a8caea54e comparator.json
+38d29a137d53903e6a7c87d220051fb1a2e8a13df5a646cf86ba3f570650f23e lake-manifest.json
+f8d5040813e78cc392d77f5c573546d0fe270d0d1fc33d81a70f070e515391d0 lakefile.toml
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a lean-toolchain
++ python3 scripts/align.py
+Challenge LinearTransversals.resolvable_33 5c0c2b8302ceb482ea3518259102ba6549a0c4953d0033334493103aeee69502
+Challenge LinearTransversals.finite_criterion 4203eaaa6a59d4a40a2d184929194221267fa71dcfd8ceb6b130111effc9693f
+Challenge LinearTransversals.every_k_from_33 48e82946d7e9c5a361846662fd2398fe334b082bd12b990d69bb004be1c1912f
+Solution LinearTransversals.resolvable_33 5c0c2b8302ceb482ea3518259102ba6549a0c4953d0033334493103aeee69502
+Solution LinearTransversals.finite_criterion 4203eaaa6a59d4a40a2d184929194221267fa71dcfd8ceb6b130111effc9693f
+Solution LinearTransversals.every_k_from_33 48e82946d7e9c5a361846662fd2398fe334b082bd12b990d69bb004be1c1912f
+PASS: exact signatures; three challenge-only holes; no project-specific statement definitions; proof sources scanned.
+exit 0
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestBasics.olean WestBasics.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestSwitch.olean WestSwitch.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestLegal.olean WestLegal.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestOrbit.olean WestOrbit.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestWeights.olean WestWeights.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestSelect.olean WestSelect.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestGeometry.olean WestGeometry.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestMode.olean WestMode.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestCompression.olean WestCompression.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestNumbers.olean WestNumbers.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestApply.olean WestApply.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestBernoulli.olean WestBernoulli.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestScale.olean WestScale.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestLarge.olean WestLarge.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestClaim.olean WestClaim.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WestAll.olean WestAll.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Solution.olean Solution.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Axioms.olean Axioms.lean
+exit 0
+'LinearTransversals.resolvable_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearTransversals.finite_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.near_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.legal_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.orbit_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.choose_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.wt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.select_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.select_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.mode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.exact_slack' depends on axioms: [propext]
+'West.exponential_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.bound33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearTransversals.every_k_from_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.compressed_slack' depends on axioms: [propext]
+'West.scaled_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.upper_all' depends on axioms: [propext, Quot.sound]
+'West.lower_all' depends on axioms: [propext, Quot.sound]
+'West.large_certificate' depends on axioms: [propext, Quot.sound]
+'West.short_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.all_uniformities' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 25 axiom audits, no axioms outside the three allowed.
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=false -o $WORK/Challenge.olean Challenge.lean
+exit 0
+Challenge.lean:15:8: warning: declaration uses `sorry`
+Challenge.lean:31:8: warning: declaration uses `sorry`
+Challenge.lean:47:8: warning: declaration uses `sorry`
++ leanchecker -v --fresh Solution
+replaying Solution with --fresh
+exit 0
+2026-12-13T12:29:51.275275+00:00
++ leanexport Challenge -- Quot Quot.mk Quot.lift Quot.ind LinearTransversals.resolvable_33 LinearTransversals.finite_criterion LinearTransversals.every_k_from_33 propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Challenge.ndjson
+15375006 0063dce572fa3925595b1523d46e133f34b28922ea2c6de24477db361ff563d9 Challenge.ndjson
++ leanexport Solution -- Quot Quot.mk Quot.lift Quot.ind LinearTransversals.resolvable_33 LinearTransversals.finite_criterion LinearTransversals.every_k_from_33 propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Solution.ndjson
+35949862 18bdefbe0aa31e4e5d45ba6220a6bb73bd2c5f869244a944710460fbb786a406 Solution.ndjson
+Direct checker runs below are distinct from the subsequent sandboxed Lake command.
++ leanchecker --from-export $WORK/Solution.ndjson
+Lean default kernel accepts the solution
+exit 0
++ con-ron --verified --jobs=1 $WORK/Solution.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7078 declarations (--verified)
+exit 0
++ nanoda_bin $WORK/nanoda.json
+exit 0
+PASS: direct Lean default, con-ron and NanoDa checks.
+2026-12-13T12:30:49.712586+00:00
++ lake comparator --config $WORK/local-comparator.json --challenge-from-export $WORK/Challenge.ndjson --solution-from-export $WORK/Solution.ndjson
+exit 1
+Running con-ron kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+con-ron kernel rejected the solution
+Running nanoda kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+nanoda kernel rejected the solution
+Running Lean default kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+error: con-ron exited with 1
+Lean default kernel rejected the solution
+Sandboxed export-mode Comparator exit code: 1
+2026-12-13T12:30:52.605511+00:00

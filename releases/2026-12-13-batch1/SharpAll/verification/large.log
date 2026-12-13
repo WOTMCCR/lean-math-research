@@ -1,0 +1,14 @@
+coded-tree n 2 m 1 prunings 0 PASS
+coded-tree-with-cycles n 14 m 15 prunings 2 PASS
+not-sharp n 11 m 12 prunings 0 PASS
+pure-theta n 10 m 11 prunings 0 PASS
+not-sharp n 12 m 13 prunings 0 PASS
+pure-theta n 14 m 15 prunings 0 PASS
+cycle n 6 m 6 prunings 0 PASS
+not-sharp n 4 m 4 prunings 0 PASS
+invalid input rejected 3 2
+invalid input rejected 4 3
+coded-tree n 100002 m 100001 prunings 0 PASS
+not-sharp n 100003 m 100002 prunings 0 PASS
+pure-theta n 100002 m 100003 prunings 0 PASS
+coded-tree-with-cycles n 100010 m 100011 prunings 2 PASS

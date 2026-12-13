@@ -1,0 +1,86 @@
+same comparator theorem header classification 379c95aa23d919c1219e9a155bc9724d43c708964dc247884313b4934f1620c6
+same comparator theorem header outside_cacti b88cbb5774ca57aef0b1b899077078be96f1b3060b88c3ed349c41432ad2bfc5
+same comparator theorem header quasi_trees 6f03e891e44247f1e8bca62abfb5c7ddd124128ab7d70b6e89080599c0d6fcf1
+same comparator theorem header theta_values f290a0ed213d687634a71c717ee70512b14e1125be60da260098984e167c415e
+same comparator theorem header subgraph_obstruction 8d6dc9c349f75650e9937a3db2cc14f8bb6bdb1a030df5e68fefa48a2cff0515
+same omitted DecidableEq binder on subgraph obstruction
+standard domain byte-identical to separately aligned upstream definitions bee7f303b93bf9acfa5127bbedc5fa9c0b61bb18454cb6134b9963a266b35075
+cactus structural challenge block byte-identical to independently audited version d112e93512504ed10a2dbf9ec628c126be96ba90733e470beb1fd8d423261fb0
+same declaration body in challenge and solution closure right CactusDefs.lean 283ef32ca952da750b8dc37965bacf91bc7c5fb9fe10641927cfd1d2371e96e3
+same declaration body in challenge and solution closure left CactusDefs.lean 41248654e90e3cd6762e2e3636004edecbd52e970a272b7c7eddbb8a0da4ba7f
+same declaration body in challenge and solution closure Ring CactusDefs.lean e6efc0cc31358f61dab500634fbdaa31844b24cae2ec1acfa4e2b66c9d048973
+same declaration body in challenge and solution closure Ring.verts CactusDefs.lean 951c9a4e59526d3e4c6743ea5b37b5d0fc7c2665eedbc5f08890f4d8d8bea4d8
+same declaration body in challenge and solution closure Ring.occupied CactusDefs.lean c78c79e872aebd419f5fb8f37ee785ea7e8eb3cee326dfc897b436a795aadd2f
+same declaration body in challenge and solution closure Ring.terminal CactusDefs.lean e97a11636c520ee9a5c15a9be8f1298aa2fbdc90604e763c7883a70caa5f2fff
+same declaration body in challenge and solution closure Ring.prune CactusDefs.lean fe0c681e718d7e187c99a9ff3ba78468ca03446768e688545cd9b4b4389c375d
+same declaration body in challenge and solution closure Joined CactusDefs.lean 10934cae4484ed82f15aba70ab6c8a65daa76ff7629e44b6d6edfd707756da71
+same declaration body in challenge and solution closure Ring.hasEdge CactusEdges.lean 4d284672d843d7d6786c621a1480577d3baf58bc19a10944959c2cc5a4daa831
+same declaration body in challenge and solution closure EdgeCactus CactusEdges.lean 5aab8fe1eb9e4b7313f2cb804e86bbe67c8a86729dcaa2ac1c7333129579eda6
+same declaration body in challenge and solution closure LeafCode TreeCode.lean 5836634191fb454a480152600e63c1c73d14c33a76508c22569e90e7619519fe
+same declaration body in challenge and solution closure CactusForm CactusForms.lean 8a0d2d75f5f582b6a55ec49806401471369f0a1d450b3cb6244bf8b88c761852
+same declaration body in challenge and solution closure Spine Spines.lean 80b39dbc36dc81e6f6947d8c44fd210132bb9455d8db7feb242ff639d13016db
+same declaration body in challenge and solution closure Spine.Internal ThetaDefs.lean 755e3714d98b1395d4d59099f9e8347853c6ce2b31395887e7a4e54928a99272
+same declaration body in challenge and solution closure Theta ThetaDefs.lean f6e69e161aa01a4b1d9265901662f140d5a4df6f628ae089243bb75c69540704
+same declaration body in challenge and solution closure PureOneTheta ThetaDefs.lean 8071f9af64f6dc3078e52a7594fb5f42c7549a0b065534ac88df15d43893d77e
+same declaration body in challenge and solution closure NontrivialQuasi QuasiDefs.lean 6bc32bfc2df3162e9df07569012882cd0d9495c975fee0258759068a7c6e7a40
+same declaration body in challenge and solution closure OneRingForm QuasiDefs.lean 101103417c95d4c692adb9ba02a9aa6064eac2c2c736fd93b045f1078b573278
+trust token screen AllGraphs.lean []
+trust token screen Axioms.lean []
+trust token screen BinaryPatterns.lean []
+trust token screen Boundary.lean []
+trust token screen Branches.lean []
+trust token screen CactusBridge.lean []
+trust token screen CactusDefs.lean []
+trust token screen CactusEdges.lean []
+trust token screen CactusForms.lean []
+trust token screen Challenge.lean ['sorry', 'sorry', 'sorry', 'sorry', 'sorry']
+trust token screen Classification.lean []
+trust token screen Compression.lean []
+trust token screen CoverBasics.lean []
+trust token screen CoverPairs.lean []
+trust token screen Cutoff.lean []
+trust token screen CycleBudget.lean []
+trust token screen Expansion.lean []
+trust token screen ForestDual.lean []
+trust token screen FreeRings.lean []
+trust token screen Frontiers.lean []
+trust token screen Gluing.lean []
+trust token screen GraphTools.lean []
+trust token screen Local.lean []
+trust token screen LowCut.lean []
+trust token screen MixedCover.lean []
+trust token screen Paint.lean []
+trust token screen Pruning.lean []
+trust token screen QuasiDefs.lean []
+trust token screen RingPatterns.lean []
+trust token screen RingTools.lean []
+trust token screen RootGrowth.lean []
+trust token screen Sharp.lean []
+trust token screen Solution.lean []
+trust token screen Spines.lean []
+trust token screen StepCounts.lean []
+trust token screen Supports.lean []
+trust token screen ThetaCycles.lean []
+trust token screen ThetaDefs.lean []
+trust token screen ThetaDegrees.lean []
+trust token screen ThetaDichotomy.lean []
+trust token screen ThetaEar.lean []
+trust token screen ThetaGeometry.lean []
+trust token screen ThetaIsolation.lean []
+trust token screen ThetaPaint.lean []
+trust token screen ThetaUpper.lean []
+trust token screen ThetaWords.lean []
+trust token screen TotalDomain.lean []
+trust token screen TreeCode.lean []
+trust token screen TreeEnd.lean []
+trust token screen Weighted.lean []
+clean dependency source commit mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+clean dependency source commit plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+clean dependency source commit LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+clean dependency source commit importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+clean dependency source commit proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+clean dependency source commit aesop 75d936c7af167cc93fac0d31237682fc2204591d
+clean dependency source commit Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+clean dependency source commit batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+clean dependency source commit Cli 2842b9871b04862f944c032e34052cb9448ccb71
+Challenge size lines/bytes 217 8819

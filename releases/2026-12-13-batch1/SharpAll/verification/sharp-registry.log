@@ -1,0 +1,54 @@
+Direct keyword screen of public Palomar results. Scope-limited, not proof of absence.
+2026-12-13T09:17:00.775155+00:00 https://data.palomar-registry.org/api/v1/results?q=annihilation
+sha256 9aba05b31138da86f359f61fd33fe8566a8654e71e5e4e01db13b414fc328215 revision 2625 release 5cc6686cce7082ebc90393e1c992fb6907457425ea9f45957af3e8f18e5c7818 count 4 next? False dropped []
+  PALOMAR-2026-12-05-000073 TxGraffiti Conjecture 1: independence number, annihilation number and residue
+  PALOMAR-2026-11-29-000018 Disproof of the Eventual Tightness Conjecture, Exact Odd-Market Thresholds, and Tight Asymptotic Bounds for Approximate Stable Roommates
+  PALOMAR-2026-11-20-000023 Annihilation and finite-comb classification from finite lower density on one ray
+  PALOMAR-2026-10-06-000009 A Lean 4 formalization of Catalan's conjecture (Mihăilescu's theorem)
+available fields ['abbreviated', 'abstract', 'authors', 'classification', 'formalization', 'id', 'path', 'preservation', 'preview', 'published_at', 'source', 'source_omitted', 'status', 'title', 'trust', 'version', 'versions']
+2026-12-13T09:17:04.226652+00:00 https://data.palomar-registry.org/api/v1/results?q=total%20domination
+sha256 c9cb5131844a5c7b917c9d539d241b22b5c9a51b9881c7468800eb1393d91d20 revision 2625 release 5cc6686cce7082ebc90393e1c992fb6907457425ea9f45957af3e8f18e5c7818 count 12 next? False dropped []
+  PALOMAR-2026-12-08-000060 A sharp distance bound for total domination
+  PALOMAR-2026-11-28-000041 Written on the Wall II, Conjecture 268: total domination and the average distance between centres
+  PALOMAR-2026-11-27-000090 Written on the Wall II, Conjecture 377: total domination of trees, isolated maximum-degree vertices and the upper median degree
+  PALOMAR-2026-11-27-000089 Written on the Wall II, Conjecture 380: total domination, even degrees and the eccentricity of the centre of a tree
+  PALOMAR-2026-11-26-000021 Written on the Wall II Conjecture 372: total domination, vertex covers and path covers of trees
+  PALOMAR-2026-11-27-000025 Chen's total-domination conjecture for the delta complement
+  PALOMAR-2026-11-27-000022 A proof of Written on the Wall II Conjecture 261
+  PALOMAR-2026-11-27-000011 WOWII 第 255、256 题的最小反例
+  PALOMAR-2026-11-27-000006 WOWII 第 255、256 题的最优系数
+  PALOMAR-2026-11-26-000034 Written on the Wall II Conjecture 372: Sharp Additive Tree Bound in Lean 4
+  PALOMAR-2026-11-13-000012 WOWII Conjecture 291 is false (a 12-vertex counterexample)
+  PALOMAR-2026-10-04-000001 Distance-Shell Tomography: Geometric Certificates for Fault-Tolerant Sensing, Moment Compression, and Hypercube Equalization
+available fields ['abbreviated', 'abstract', 'authors', 'classification', 'formalization', 'id', 'path', 'preservation', 'preview', 'published_at', 'source', 'source_omitted', 'status', 'title', 'trust', 'version', 'versions']
+2026-12-13T09:17:09.366372+00:00 https://data.palomar-registry.org/api/v1/results?q=cactus
+sha256 da78ad01cf47525b264404c7e42289eb4c3a2b4391e6e58c4e8830e621eafd33 revision 2625 release 5cc6686cce7082ebc90393e1c992fb6907457425ea9f45957af3e8f18e5c7818 count 3 next? False dropped []
+  PALOMAR-2026-12-13-000018 Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity
+  PALOMAR-2026-12-10-000061 Unbounded Regularity of Minimal Apolar Schemes and Negative Resolution of the Bernardi-Oneto-Taufer (2024) Questions
+  PALOMAR-2026-12-03-000072 Positive correlation of bond energies in the O(N) model on finite simple graphs
+available fields ['abbreviated', 'abstract', 'authors', 'classification', 'formalization', 'id', 'path', 'preservation', 'preview', 'published_at', 'source', 'source_omitted', 'status', 'title', 'trust', 'version', 'versions']
+2026-12-13T09:17:12.053192+00:00 https://data.palomar-registry.org/api/v1/results?q=quasi-tree
+sha256 1e3bc31d4978b2105e6228ec2bdf3cd92c0e19631fbb5763953c2287f95d6077 revision 2625 release 5cc6686cce7082ebc90393e1c992fb6907457425ea9f45957af3e8f18e5c7818 count 1 next? False dropped []
+  PALOMAR-2026-09-25-000002 The quasi-isometry classes of Galton–Watson trees: Lean formalisation
+available fields ['abbreviated', 'abstract', 'authors', 'classification', 'formalization', 'id', 'path', 'preservation', 'preview', 'published_at', 'source', 'source_omitted', 'status', 'title', 'trust', 'version', 'versions']
+2026-12-13T09:17:21.528468+00:00 https://data.palomar-registry.org/api/v1/results?q=theta%20graph
+sha256 c6458de3ab8eb4c2011e0c9e67975cf7dc74217a69fbbc2f4f90cb33250cc548 revision 2625 release 5cc6686cce7082ebc90393e1c992fb6907457425ea9f45957af3e8f18e5c7818 count 12 next? False dropped []
+  PALOMAR-2026-12-13-000018 Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity
+  PALOMAR-2026-12-10-000054 Robust positive semidefinite completion: compatible reserves and attained duality
+  PALOMAR-2026-12-10-000051 Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization
+  PALOMAR-2026-12-10-000002 Proof of Erdős Problem 620 (Erdős–Rogers Function f_{3,4}(n))
+  PALOMAR-2026-12-07-000052 Graph Coloring: Chromatic/Clique Ratio, Infinite Chromatic Cardinals, Cochromatic Number, and χ-Boundedness
+  PALOMAR-2026-12-07-000023 Unconditional Core Theorems for López's (2002/2025) Sharp Threshold Problem for Constant Mean Curvature Graphs: Positive-Kernel Instability, Near-Circular Counterexample Geometry, Golden-Ratio Coarea Bound, and Slice-Adapted Circumradius Thresholds
+  PALOMAR-2026-12-04-000055 Graph Burning, Cycle Ramsey Numbers, Chorded Cycles, Discrepancy, Shannon Capacity, and Monochromatic AP Density
+  PALOMAR-2026-12-04-000017 Coset-Quotient Compression, Separation-Graph Barriers, and Machine-Checked Frontiers for Zero-Error Shannon Capacity
+  PALOMAR-2026-12-04-000005 Second-order packing bounds, bulk hexagonal crystallinity, harmonic circularity, and tensegrity-symmetry obstructions for Erdős Problem #103
+  PALOMAR-2026-11-29-000092 A short proof that R(3,k) = Θ(k²/log k) in Lean 4
+  PALOMAR-2026-10-21-000003 Lovász's bound on the Shannon capacity
+  PALOMAR-2026-09-05-000001 Brill--Noether generality and gonality for chains of cycles and theta graphs
+available fields ['abbreviated', 'abstract', 'authors', 'classification', 'formalization', 'id', 'path', 'preservation', 'preview', 'published_at', 'source', 'source_omitted', 'status', 'title', 'trust', 'version', 'versions']
+2026-12-13T09:17:25.115402+00:00 https://data.palomar-registry.org/api/v1/results?q=Jakovac
+sha256 86eedaf5d7a6cd21e83a72edce3732835b4145bcbd95b0b11c6d1fdbc2134bc1 revision 2625 release 5cc6686cce7082ebc90393e1c992fb6907457425ea9f45957af3e8f18e5c7818 count 0 next? False dropped []
+2026-12-13T09:17:28.600540+00:00 https://data.palomar-registry.org/api/v1/results?q=Hua%20Klavzar
+sha256 86eedaf5d7a6cd21e83a72edce3732835b4145bcbd95b0b11c6d1fdbc2134bc1 revision 2625 release 5cc6686cce7082ebc90393e1c992fb6907457425ea9f45957af3e8f18e5c7818 count 0 next? False dropped []
+2026-12-13T09:17:31.358354+00:00 https://data.palomar-registry.org/api/v1/results?q=298
+sha256 86eedaf5d7a6cd21e83a72edce3732835b4145bcbd95b0b11c6d1fdbc2134bc1 revision 2625 release 5cc6686cce7082ebc90393e1c992fb6907457425ea9f45957af3e8f18e5c7818 count 0 next? False dropped []

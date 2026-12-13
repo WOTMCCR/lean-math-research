@@ -1,0 +1,80 @@
+2026-12-13T12:18:20Z
+EXACT COMMIT 3bc6f9c05b6fe4f52838be254cc23ab8e9c0a183
+1ebba7d503e9b56da1fffe867432a138e9982b52aa3cacfd304d97e639973947  Axioms.lean
+1a11ca265e9bc7059e7f43e8c0aec43ddc8af9c393f8ee22dca4204a2e77b6ff  Challenge.lean
+2239233fa03265150b4dae46e944d7c436a825b86313d9696047c3e7c421ae56  Solution.lean
+5cd89aec7366a09a54393ed2d4628dc8ce50f599d154f1e178dbc11caaa337bc  WestAll.lean
+d557f674cfc2bf53989de05d0efe3a512f7b88d45bbc79f4ae73910277eb03c4  WestApply.lean
+c9afff9f9c713a5c2aab7dd484b4916c7803b8b23b7e889bfd37af0537ba3e84  WestBasics.lean
+e0a9cad3d24247956e8925e4eb0dea2349c993af9d20cbe34ce63712324f9e1f  WestBernoulli.lean
+0c16542018f941e1469f9ac30f6a1ff179d8c3e77877b554f847059193589b9f  WestClaim.lean
+f3a656c77e6ba17c9b538fbd825d070c07a84c07ecef587ef2f5d97f9a3bc0a1  WestCompression.lean
+450c3972f47fb78437b21d947343f22a1236752f47be7d79068b88a912cbeb8b  WestGeometry.lean
+5dbc6da0e20aca6a64846d30f27095cdba2de4920b93497ef40bfe6ebb1b93ac  WestLarge.lean
+ffc4b1c69fe303993097bf8161e91d94835d55aacfe822393b5d0e15dd2e51b6  WestLegal.lean
+18b00fc9537d1418df87ac727da198dbb9e4c40b6314d0421dfd8b9c0662bc57  WestMode.lean
+870a8d9c8fcf41781580b82a1539192441cc0b5c3eccae7dbf1a22c972ce8796  WestNumbers.lean
+4e6e1b74c239f860b7f795a9de99d8b33a7e96cfbe93ad0554b70c3d49f8391e  WestOrbit.lean
+3a546b02bf153ea27f17493c24d8887ce6c1ef91059b850a92bbb658bd8d1e1f  WestScale.lean
+5e6d60b49d213ed58c533562cfb7855859f77c92ca86d659e9c5bc3f222cbb31  WestSelect.lean
+64cabcf0d7d06b92491b8bad7dba8ebcc808b3a266b4e06bc57dd1dcd66498b9  WestSwitch.lean
+bdcf0bc4bfb759bcd0cc886fc03098419a0ae4f0640ff2cd398a98ce0b58455e  WestWeights.lean
+f8d5040813e78cc392d77f5c573546d0fe270d0d1fc33d81a70f070e515391d0  lakefile.toml
+6579e6e45b1fd3f3b5d5f21a9bc0c2b095747cecd950c0dd9f97b44a8caea54e  comparator.json
+38d29a137d53903e6a7c87d220051fb1a2e8a13df5a646cf86ba3f570650f23e  lake-manifest.json
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a  lean-toolchain
+cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  LICENSE
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+Build Challenge at 2026-12-13T12:18:33Z
+Challenge.lean:15:8: warning: declaration uses `sorry`
+Challenge.lean:31:8: warning: declaration uses `sorry`
+Challenge.lean:47:8: warning: declaration uses `sorry`
+Build WestBasics at 2026-12-13T12:18:41Z
+Build WestBernoulli at 2026-12-13T12:18:54Z
+Build WestCompression at 2026-12-13T12:19:00Z
+Build WestMode at 2026-12-13T12:19:08Z
+Build WestSwitch at 2026-12-13T12:19:17Z
+Build WestLegal at 2026-12-13T12:19:23Z
+Build WestNumbers at 2026-12-13T12:19:30Z
+Build WestOrbit at 2026-12-13T12:19:40Z
+Build WestWeights at 2026-12-13T12:19:44Z
+Build WestSelect at 2026-12-13T12:19:50Z
+Build WestGeometry at 2026-12-13T12:19:57Z
+Build WestApply at 2026-12-13T12:20:05Z
+Build WestScale at 2026-12-13T12:20:10Z
+Build WestLarge at 2026-12-13T12:20:15Z
+Build WestClaim at 2026-12-13T12:20:18Z
+Build WestAll at 2026-12-13T12:20:24Z
+Build Solution at 2026-12-13T12:20:30Z
+Build Axioms at 2026-12-13T12:20:35Z
+'LinearTransversals.resolvable_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearTransversals.finite_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.near_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.legal_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.orbit_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.choose_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.wt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.select_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.select_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.mode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.exact_slack' depends on axioms: [propext]
+'West.exponential_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.bound33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearTransversals.every_k_from_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.compressed_slack' depends on axioms: [propext]
+'West.scaled_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.upper_all' depends on axioms: [propext, Quot.sound]
+'West.lower_all' depends on axioms: [propext, Quot.sound]
+'West.large_certificate' depends on axioms: [propext, Quot.sound]
+'West.short_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.all_uniformities' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 19 exact modules rebuilt
+2026-12-13T12:20:38Z
+Fresh transitive Lean kernel replay:
+replaying Solution with --fresh
+Kernel fresh exit=0
+2026-12-13T12:30:27Z

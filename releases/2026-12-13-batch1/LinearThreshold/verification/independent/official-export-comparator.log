@@ -1,0 +1,10 @@
+2026-12-13T12:21:09Z
+Running nanoda kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+nanoda kernel rejected the solution
+Running Lean default kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+error: nanoda exited with 1
+Lean default kernel rejected the solution
+official-export-comparator exit=1
+2026-12-13T12:21:26Z

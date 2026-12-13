@@ -1,0 +1,15 @@
+PASS: all graph definitions identical between Challenge source and the imported TotalDomain; no definition holes.
+PASS: four identical declaration headers; four placeholders only in Challenge.lean.
+PASS: simple token screen, not a substitute for kernel or axiom audit.
+Formal Conjectures source revision 8d74a57aadafa82413b97f04af34c2b363427eef
+Domination.lean 280c9718798d667f2e08836455f16e61821f2002b17a84c8d5f4f58020c53b34
+PASS: exact source including body: IsTotalDominating lines 82 through 83
+PASS: exact source including body: IsTotalNDominatingSet lines 86 through 89
+PASS: exact source including body: totalDominationNumber lines 92 through 93
+Degrees.lean 0513b1ca92d4b81334f9ab14d7be8966758a0f87716b275cdad31b95d093c01f
+PASS: exact source including body: degreeMultiset lines 43 through 44
+AnnihilationNumber.lean a15dd8645d5bffab9bc921dec0dfec1fbc4048dc40fdb10deed65f8d52b9bd2f
+PASS: exact source including body: annihilationNumber lines 31 through 38
+GraphConjecture298.lean e0d956bcdee955087c43856f452e4b93c7b42189ffc500dfd69fe131c94a1c9e
+PASS: source namespace, binders, local scope, hypotheses, all six inequalities of vertices, four adjacency tests, and full conclusion. Only the catalogue attribute removed from this block.
+SHA256 of corresponding plain declaration: b0d32988eec887bd38a5ed40dc13c5fbb417fa48db05d40f228820d02d667c56

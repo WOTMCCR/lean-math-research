@@ -1,0 +1,111 @@
+version: "v0.4"
+project:
+  name: "Total domination, annihilation and Written on the Wall II 298"
+  description: >-
+    For connected finite simple graphs of order at least two, we prove
+    gamma_t <= a + 1, where gamma_t is total domination and a is annihilation.
+    If a four-cycle exists, not necessarily induced, we prove gamma_t <= a.
+    The proof combines a mixed transversal bound, a degree-weighted estimate
+    valid with leaves, a two-set extension argument and a minimum-sum cutoff.
+  authors: ["CCR (WOTMCCR)"]
+  responsible_maintainers: ["CCR (WOTMCCR)"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C69", "05C65", "05C07"]
+sources:
+  - title: "Total domination and annihilation: a weighted covering proof and the four-cycle improvement"
+    type: original-proof
+    relationship: other
+    note: >-
+      The full proof and the formalization are presented together. The open questions
+      and several partial results predate this work. This provenance declaration is
+      not an assertion of certified priority; check for intervening results before submission.
+  - title: "Written on the Wall II, Conjecture 298"
+    location: "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=174"
+    type: other
+    relationship: other
+    note: "Original conjecture, not a proof source. Graffiti.pc catalogue, announced 1 March 2007. Four-cycles need not be induced."
+    author_endorsement: not-contacted
+  - title: "Settling the total domination-annihilation conjecture for graphs with minimum degree two"
+    authors: ["Marko Jakovac"]
+    id: "arXiv:2609.10795v2"
+    location: "https://arxiv.org/abs/2609.10795v2"
+    type: paper
+    relationship: background
+    note: >-
+      Theorem 4, Corollary 5 and section 4 for the prior minimum-degree result, cutoff
+      idea and remaining pendant-vertex case. No external graph estimate is assumed.
+    author_endorsement: not-contacted
+  - title: "Relating the total domination number and the annihilation number of cactus graphs and block graphs"
+    authors: ["Csilla Bujtás", "Marko Jakovac"]
+    id: "https://doi.org/10.26493/1855-3974.1378.11d"
+    type: paper
+    relationship: background
+    note: "Existing results for two special graph classes."
+    author_endorsement: not-contacted
+  - title: "Small transversals in hypergraphs"
+    authors: ["Vašek Chvátal", "Colin McDiarmid"]
+    type: paper
+    relationship: background
+    note: "Classical uniform-hypergraph context. The mixed inequality is proved here by direct induction."
+    author_endorsement: not-contacted
+  - title: "Total Domination in Graphs"
+    authors: ["Michael A. Henning", "Anders Yeo"]
+    type: book
+    id: "https://doi.org/10.1007/978-1-4614-6525-6"
+    relationship: background
+    note: "Section 1.6, open neighbourhoods and transversals."
+    author_endorsement: not-contacted
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjectures/WrittenOnTheWallII/GraphConjecture298.lean"
+    relationship: builds-on
+    note: "Retains the exact statement and five source definitions from the Apache-2.0 formalization. The catalogue placeholder is not used in Solution."
+status:
+  scope: >-
+    All four stated theorems, including the complete n > 2 catalogue question
+    and the general plus-one result for n >= 2. No claim to classify equality
+    cases and no claim of public acceptance or exhaustive historical priority.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["OpenAI GPT-6.3 Astra"]
+      framework: "Persistent research agent"
+      tool_setup: "Mathematical research, literature triage, exact graph enumeration, Lean proof writing and local kernel validation."
+      cost:
+        wall_time: "First direct Lean proof about 136 minutes from start of a multi-problem session, including an interruption; further validation separate."
+        spend_usd: "not tracked"
+        hardware: "Cloud Linux x86-64, pinned Lean and prebuilt Mathlib with additional modules compiled from source"
+      prompting_notes: "Autonomous mathematical research with primary-source checks, formal verification, and no unsupported priority claims."
+  spend_usd: "not tracked"
+  notes: >-
+    The human commissioned and scoped the research. The autonomous model selected
+    the target, derived the mathematical arguments, wrote the formalization and prose
+    and ran the checks. Additional automated mathematical reviewers tested the
+    argument and recounted the source alignment. No human mathematical authorship
+    or human review of the proof is implied.
+fidelity:
+  divergences: >-
+    None in conjecture298. The upstream classification attribute was not loaded.
+    Four distinct vertices and four adjacency tests are retained; both chords are allowed.
+    A separate theorem includes two vertices for the plus-one bound.
+review:
+  status: "agent-reviewed"
+  reviewers: ["Separate automated proof and statement review within the same research project"]
+  notes: >-
+    Independent mathematical review covered the direct argument and finite tests.
+    A separate review rebuilt the proof core at 0f4af490654ccdb6f78274dbc2ecfda37b74d4d3,
+    checked the definitions and 16 axiom prints, and passed a fresh transitive kernel replay. A redundant simp argument in
+    CoverPairs was later removed, leaving its public compiled module byte-identical.
+    No human review, public preflight or novelty certification.
+alignment:
+  namespace: "WrittenOnTheWallII.GraphConjecture298"
+  statements:
+    - {source: "Written on the Wall II 298", lean: "WrittenOnTheWallII.GraphConjecture298.conjecture298", module: "Solution", status: "proved", note: "Exact n > 2 formal conjecture without the catalogue attribute."}
+    - {source: "Total domination-annihilation conjecture", lean: "WrittenOnTheWallII.GraphConjecture298.total_domination_annihilation", module: "Solution", status: "proved", note: "Connected nontrivial graphs; n = 2 included."}
+    - {source: "Report, Lemma 3", lean: "WrittenOnTheWallII.GraphConjecture298.weighted_domination", module: "Solution", status: "proved", note: "6 gamma_t <= 3n + 2 leaves + number of degree-two vertices."}
+    - {source: "Report, Lemma 2", lean: "WrittenOnTheWallII.GraphConjecture298.mixed_transversal", module: "Solution", status: "proved", note: "All finite indexed families with constraint sizes at least two."}
+acknowledgements: "Lean and Mathlib contributors, the Formal Conjectures authors, and the mathematical sources credited in REPORT.md."

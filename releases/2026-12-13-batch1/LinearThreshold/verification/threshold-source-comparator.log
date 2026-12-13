@@ -1,0 +1,9 @@
+2026-12-13T12:20:09+00:00
+lake comparator --config $TMP/threshold-final-source.json
+Standard sandbox; ephemeral toolchain kernel list derived from comparator.json
+6579e6e45b1fd3f3b5d5f21a9bc0c2b095747cecd950c0dd9f97b44a8caea54e  comparator.json
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+2026-12-13T12:20:09+00:00

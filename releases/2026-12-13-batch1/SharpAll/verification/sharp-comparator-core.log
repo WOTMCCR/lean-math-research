@@ -1,0 +1,12 @@
+2026-12-13T09:20:58.669203+00:00
+Static checks only. Not an isolated end-to-end result.
+Targets: TotalExtremality.classification TotalExtremality.outside_cacti TotalExtremality.quasi_trees TotalExtremality.theta_values TotalExtremality.subgraph_obstruction
+Legal axioms: propext Classical.choice Quot.sound
+Primitive targets: Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Challenge.ndjson b3261971b9efb64e0ead4e02b0899691f9d295e3b740565603d2d46c6fadae80
+Solution.ndjson cc1affdc92a75ec7d8bad5ce9197280038bf1f658f412bf70404c68fe04ad374
+libLake_shared.so 3a90c61f6819ae03f2bb4e9564207812f68639fac13449caf843d44d73e5d7b1
+PASS Lake.Check.compareAt: exported theorem targets and transitive statement constants.
+PASS Lake.Check.checkAxioms: exported proof dependencies under the configured whitelist.
+exit 0
+2026-12-13T09:21:23.739351+00:00

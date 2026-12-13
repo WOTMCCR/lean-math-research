@@ -1,0 +1,9 @@
+2026-12-13T09:17:10+00:00
+lake comparator --config $TMP/sharp-source.json
+Standard sandbox, ephemeral kernel list derived from comparator.json; pinned lean prefix
+a1336c6e1c26da765d4305d9cc93d1a63f51d5d1d39f81231de31fa27159bcd6  comparator.json
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+2026-12-13T09:17:10+00:00

@@ -1,0 +1,6 @@
+PASS: v0.4 JSON schema 25ff6b25ca4511635aff4443cf20480c15e59dddf19591c730950b442ea54fce
+math.CO Combinatorics
+05C65 Hypergraphs
+05C69 Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)
+05D40 Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)
+PASS: three declarations, permitted axioms, licence, package name, root revision and module set.

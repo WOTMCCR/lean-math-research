@@ -1,0 +1,12 @@
+2026-12-13T12:21:10.891566+00:00
+Static checks only. Not an isolated end-to-end result.
+Targets: LinearTransversals.resolvable_33 LinearTransversals.finite_criterion LinearTransversals.every_k_from_33
+Legal axioms: propext Classical.choice Quot.sound
+Primitive targets: Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Challenge.ndjson 0063dce572fa3925595b1523d46e133f34b28922ea2c6de24477db361ff563d9
+Solution.ndjson 18bdefbe0aa31e4e5d45ba6220a6bb73bd2c5f869244a944710460fbb786a406
+libLake_shared.so 3a90c61f6819ae03f2bb4e9564207812f68639fac13449caf843d44d73e5d7b1
+PASS Lake.Check.compareAt: exported theorem targets and transitive statement constants.
+PASS Lake.Check.checkAxioms: exported proof dependencies under the configured whitelist.
+exit 0
+2026-12-13T12:21:41.241006+00:00

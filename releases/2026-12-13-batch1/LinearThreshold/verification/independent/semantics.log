@@ -1,0 +1,41 @@
+Both carried endpoints exactly match 5a65356 after stripping whitespace/comments.
+Eight old proof modules are byte-identical: WestBasics.lean, WestGeometry.lean, WestLegal.lean, WestMode.lean, WestOrbit.lean, WestSelect.lean, WestSwitch.lean, WestWeights.lean
+Challenge/Solution three normalized exact headers matched; only deliberate Challenge holes.
+Comparator configuration: {'challenge_module': 'Challenge', 'solution_module': 'Solution', 'theorem_names': ['LinearTransversals.resolvable_33', 'LinearTransversals.finite_criterion', 'LinearTransversals.every_k_from_33'], 'definition_names': [], 'permitted_axioms': ['propext', 'Classical.choice', 'Quot.sound'], 'enable_nanoda': True}
+clean pinned dependency: mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+clean pinned dependency: plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+clean pinned dependency: LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+clean pinned dependency: importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+clean pinned dependency: proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+clean pinned dependency: aesop 75d936c7af167cc93fac0d31237682fc2204591d
+clean pinned dependency: Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+clean pinned dependency: batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+clean pinned dependency: Cli 2842b9871b04862f944c032e34052cb9448ccb71
+LinearTransversals.resolvable_33 propext, Classical.choice, Quot.sound
+LinearTransversals.finite_criterion propext, Classical.choice, Quot.sound
+West.decrease propext, Classical.choice, Quot.sound
+West.near_le propext, Classical.choice, Quot.sound
+West.first_moment propext, Classical.choice, Quot.sound
+West.legal_fraction propext, Classical.choice, Quot.sound
+West.orbit_average propext, Classical.choice, Quot.sound
+West.choose_perm propext, Classical.choice, Quot.sound
+West.wt_bound propext, Classical.choice, Quot.sound
+West.select_classes propext, Classical.choice, Quot.sound
+West.select_none propext, Classical.choice, Quot.sound
+West.realize propext, Classical.choice, Quot.sound
+West.mode_bound propext, Classical.choice, Quot.sound
+West.exact_slack propext
+West.exponential_test propext, Classical.choice, Quot.sound
+West.overhead propext, Classical.choice, Quot.sound
+West.bound33 propext, Classical.choice, Quot.sound
+LinearTransversals.every_k_from_33 propext, Classical.choice, Quot.sound
+West.compressed_slack propext
+West.scaled_classes propext, Classical.choice, Quot.sound
+West.upper_all propext, Quot.sound
+West.lower_all propext, Quot.sound
+West.large_certificate propext, Quot.sound
+West.short_range propext, Classical.choice, Quot.sound
+West.all_uniformities propext, Classical.choice, Quot.sound
+Exactly 25 recorded axiom checks, no nonstandard axioms.
+Arithmetic uses selected kernel reduction and has separate integer/rational receipt. No unsafe trust annotations.
+PASS

@@ -1,0 +1,19 @@
+2026-12-13T09:19:18+00:00
+g++ (Debian 14.2.0-19) 14.2.0
+49bf28faaebeeceadbff0f41da690947e4cb1d04b207b47f77ec19df19f5ef78  checks/recognize.cpp
++ g++ -O3 -std=c++17 -Wall -Wextra -Werror checks/recognize.cpp -o recognize
+0002354f1ab3344a2706626a037ad15367bf23a2163aa68f552c3a169ca9a036  graph8c.g6
+ad4fda3b6c7157e6711270cdc9cefdc06ac5154d7bd6ce295e1ac41808755c65  graph9c.g6
+ddabd151a69913720065bcbc09fcbcddc56f57f95c66a5728338177ec26fd56a  graph10c.g6.gz
++ { cat graph8c.g6 graph9c.g6; gzip -dc graph10c.g6.gz; } | ./recognize
+n,inputs,negative,tree,cycle,attached,theta,quasi,sharp_quasi
+2,1,0,1,0,0,0,0,0
+3,4,3,0,1,0,0,1,1
+4,38,38,0,0,0,0,21,0
+5,728,716,0,12,0,0,482,12
+6,26704,26284,360,60,0,0,12450,60
+7,1866256,1865896,0,360,0,0,372837,360
+8,11117,11117,0,0,0,0,573,0
+9,261080,261078,1,1,0,0,2392,1
+10,11716571,11716567,1,1,1,1,10315,3
+2026-12-13T09:21:08+00:00

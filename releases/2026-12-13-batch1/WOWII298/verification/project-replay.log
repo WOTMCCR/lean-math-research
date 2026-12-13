@@ -1,0 +1,15 @@
+2026-12-13T08:03:36Z
+replaying Solution
+replaying Cutoff
+replaying LowCut
+replaying Boundary
+replaying Frontiers
+replaying Weighted
+replaying Supports
+replaying GraphTools
+replaying TotalDomain
+replaying MixedCover
+replaying CoverPairs
+replaying CoverBasics
+all 12 proof modules replayed into their imported environments (not --fresh)
+2026-12-13T08:05:47Z

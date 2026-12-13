@@ -1,0 +1,169 @@
+2026-12-13T09:16:37+00:00
+Core 0cb3cd6cfe9046870ade3739f89ffe1d4af69702; empty local project build; exact temporary package cache from previous isolated build.
+mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+aesop 75d936c7af167cc93fac0d31237682fc2204591d
+Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+Cli 2842b9871b04862f944c032e34052cb9448ccb71
++ lake --no-cache build Challenge Solution Axioms
+✔ [1263/1270] Built TotalDomain (5.3s)
+⚠ [1265/1276] Built Challenge (7.1s)
+warning: Challenge.lean:183:8: declaration uses `sorry`
+warning: Challenge.lean:190:8: declaration uses `sorry`
+warning: Challenge.lean:197:8: declaration uses `sorry`
+warning: Challenge.lean:204:8: declaration uses `sorry`
+warning: Challenge.lean:213:8: declaration uses `sorry`
+✔ [1299/1319] Built CactusDefs (10s)
+✔ [1300/1319] Built CoverBasics (11s)
+✔ [1301/1319] Built GraphTools (10s)
+✔ [1302/1319] Built CoverPairs (9.6s)
+✔ [1303/1319] Built MixedCover (11s)
+✔ [1304/1319] Built Frontiers (13s)
+✔ [1305/1319] Built Supports (8.3s)
+✔ [1306/1319] Built LowCut (7.4s)
+✔ [1307/1319] Built Boundary (6.8s)
+✔ [1309/1349] Built Weighted (9.1s)
+✔ [1310/1349] Built Cutoff (7.3s)
+✔ [1311/1349] Built Sharp (3.8s)
+✔ [1312/1349] Built Local (5.8s)
+✔ [1313/1349] Built RingTools (5.4s)
+✔ [1314/1349] Built Spines (7.4s)
+✔ [1315/1349] Built Branches (7.7s)
+✔ [1316/1349] Built TreeEnd (8.4s)
+✔ [1317/1349] Built CactusEdges (10s)
+✔ [1318/1349] Built ThetaDefs (9.4s)
+✔ [1319/1349] Built RootGrowth (11s)
+✔ [1320/1349] Built Pruning (11s)
+✔ [1321/1349] Built ThetaGeometry (9.2s)
+✔ [1322/1349] Built ForestDual (11s)
+✔ [1323/1349] Built Gluing (12s)
+✔ [1324/1349] Built CycleBudget (9.1s)
+✔ [1325/1349] Built ThetaDegrees (7.4s)
+✔ [1326/1349] Built TreeCode (14s)
+✔ [1327/1349] Built ThetaEar (17s)
+✔ [1328/1349] Built ThetaDichotomy (9.3s)
+✔ [1329/1349] Built BinaryPatterns (12s)
+✔ [1330/1349] Built StepCounts (27s)
+✔ [1331/1349] Built Compression (15s)
+✔ [1332/1349] Built RingPatterns (44s)
+✔ [1333/1349] Built Expansion (14s)
+✔ [1334/1349] Built Classification (4.1s)
+✔ [1335/1349] Built CactusBridge (13s)
+✔ [1336/1349] Built CactusForms (9.9s)
+✔ [1337/1349] Built Paint (8.8s)
+✔ [1338/1349] Built FreeRings (11s)
+✔ [1339/1349] Built ThetaCycles (17s)
+✔ [1340/1349] Built ThetaPaint (13s)
+✔ [1341/1349] Built ThetaIsolation (12s)
+✔ [1342/1349] Built ThetaUpper (9.3s)
+✔ [1343/1349] Built ThetaWords (14s)
+✔ [1344/1349] Built AllGraphs (7.6s)
+✔ [1345/1349] Built QuasiDefs (2.9s)
+✔ [1346/1349] Built Solution (12s)
+ℹ [1348/1349] Built Axioms (7.7s)
+info: Axioms.lean:4:0: TotalExtremality.classification.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V)
+  [DecidableRel G.Adj] (h : G.Connected) (hn : 1 < Fintype.card V) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔
+    Equality.EdgeCactus G ∧ Equality.CactusForm G Finset.univ ∨ Equality.PureOneTheta G
+info: Axioms.lean:5:0: TotalExtremality.outside_cacti.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hc : ¬Equality.EdgeCactus G) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔ Equality.PureOneTheta G
+info: Axioms.lean:6:0: TotalExtremality.quasi_trees.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hq : Equality.NontrivialQuasi G) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔ Equality.OneRingForm G ∨ Equality.PureOneTheta G
+info: Axioms.lean:7:0: TotalExtremality.theta_values.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hp : Equality.PureOneTheta G) :
+  G.edgeFinset.card = Fintype.card V + 1 ∧
+    2 * G.totalDominationNumber = G.edgeFinset.card + 1 ∧ 2 * G.annihilationNumber + 1 = G.edgeFinset.card
+info: Axioms.lean:8:0: TotalExtremality.subgraph_obstruction.{u_1} {V : Type u_1} [Fintype V] (G : SimpleGraph V) :
+  Equality.EdgeCactus G ↔ ¬Nonempty (Equality.Theta G)
+info: Axioms.lean:9:0: 'Total.annihilation_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:10:0: 'Total.plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:11:0: 'Equality.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:12:0: 'Equality.strict_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:13:0: 'Equality.Ring.strict_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:14:0: 'Equality.tree_code_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:15:0: 'Equality.EdgeCactus.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:16:0: 'Equality.cactus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:17:0: 'Equality.Ring.proper_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:18:0: 'Equality.Theta.arc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:19:0: 'Equality.Theta.exact_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:20:0: 'Equality.Theta.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:21:0: 'Equality.Theta.move_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:22:0: 'Equality.Theta.spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:23:0: 'Equality.Theta.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:24:0: 'Equality.Theta.exclude_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:25:0: 'Equality.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:26:0: 'Equality.Theta.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:27:0: 'Equality.Theta.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:28:0: 'Equality.Ring.ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:29:0: 'Equality.Ring.outside_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:30:0: 'Equality.edge_cactus_of_no_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:31:0: 'Equality.Theta.not_cactus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:32:0: 'Equality.cactus_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:33:0: 'Equality.outside_cacti_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:34:0: 'Equality.all_graphs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:35:0: 'Equality.Ring.quasi_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:36:0: 'Equality.quasi_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:37:0: 'TotalExtremality.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:38:0: 'TotalExtremality.outside_cacti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:39:0: 'TotalExtremality.quasi_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:40:0: 'TotalExtremality.theta_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:41:0: 'TotalExtremality.subgraph_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1349 jobs).
++ lake env lean -j2 -DwarningAsError=true Axioms.lean
+TotalExtremality.classification.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V)
+  [DecidableRel G.Adj] (h : G.Connected) (hn : 1 < Fintype.card V) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔
+    Equality.EdgeCactus G ∧ Equality.CactusForm G Finset.univ ∨ Equality.PureOneTheta G
+TotalExtremality.outside_cacti.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hc : ¬Equality.EdgeCactus G) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔ Equality.PureOneTheta G
+TotalExtremality.quasi_trees.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hq : Equality.NontrivialQuasi G) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔ Equality.OneRingForm G ∨ Equality.PureOneTheta G
+TotalExtremality.theta_values.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hp : Equality.PureOneTheta G) :
+  G.edgeFinset.card = Fintype.card V + 1 ∧
+    2 * G.totalDominationNumber = G.edgeFinset.card + 1 ∧ 2 * G.annihilationNumber + 1 = G.edgeFinset.card
+TotalExtremality.subgraph_obstruction.{u_1} {V : Type u_1} [Fintype V] (G : SimpleGraph V) :
+  Equality.EdgeCactus G ↔ ¬Nonempty (Equality.Theta G)
+'Total.annihilation_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.strict_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.strict_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.tree_code_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.EdgeCactus.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.cactus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.proper_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.arc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.exact_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.move_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.exclude_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.outside_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.edge_cactus_of_no_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.not_cactus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.cactus_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.outside_cacti_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.all_graphs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.quasi_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.quasi_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.outside_cacti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.quasi_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.theta_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.subgraph_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+2026-12-13T09:23:02+00:00

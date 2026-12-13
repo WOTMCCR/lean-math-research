@@ -1,0 +1,11 @@
+Single proof/tool/config source difference: WestApply.lean
+byte-identical to audited 6e2a437: Solution.lean
+byte-identical to audited 6e2a437: Challenge.lean
+byte-identical to audited 6e2a437: Axioms.lean
+byte-identical to audited 6e2a437: WestAll.lean
+byte-identical to audited 6e2a437: WestBernoulli.lean
+byte-identical to audited 6e2a437: WestClaim.lean
+byte-identical to audited 6e2a437: WestCompression.lean
+byte-identical to audited 6e2a437: WestLarge.lean
+byte-identical to audited 6e2a437: WestScale.lean
+PASS

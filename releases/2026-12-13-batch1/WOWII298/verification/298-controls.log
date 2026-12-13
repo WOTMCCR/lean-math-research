@@ -1,0 +1,13 @@
+2026-12-13T08:08:26.913372+00:00
+Instrument check only; deliberate negative controls are not part of any Solution or Challenge.
+09162cb7161ff5aeefa83c5354a0d9554ca2f6ce04812a55c20396b519da6487 Challenge.ndjson
+587469e355213d3f9387f4ef41409671d998b83a22cf12523e601d78fc410b35 Solution.ndjson
+CONTROL 1: Change conclusion by adding one before the 4-cycle indicator. Same actual Solution.
+error: Challenge and solution theorem statement do not match: 'WrittenOnTheWallII.GraphConjecture298.conjecture298'
+
+exit 1
+CONTROL 2: Keep exact exports. Remove Classical.choice from the challenge permission list.
+error: Illegal axiom detected: 'Classical.choice'
+
+exit 1
+2026-12-13T08:08:43.720188+00:00

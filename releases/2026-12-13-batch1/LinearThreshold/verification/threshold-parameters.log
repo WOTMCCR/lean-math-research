@@ -1,0 +1,30 @@
+n/N,m/N,T/N,M/N,K = 5610 2720 246 170 34848
+strict ratio threshold 123/4165 excess over 1/34 1/8330
+full certificate 2*H^16*W^15 <= F^16*Q^15: PASS, unscaled ratio millionths floor 426883
+small-power independent factorization: PASS
+dyadic-window exponent intercept 44606056 slope 1115151 both smaller than 67108864
+first valid n, m, T: 376480727040 182536110080 16508780544
+PASS: exact diagnostics only. Neither a construction nor an exhaustive search.
+k,base classes size,base hitting threshold,degree,weight b
+34 15 22 17 37
+35 11 16 17 35
+36 15 22 18 36
+37 11 16 18 37
+38 4 6 19 39
+39 6 9 19 39
+40 2 3 20 40
+41 2 3 20 41
+42 2 3 21 42
+43 2 3 21 43
+44 2 3 22 44
+45 2 3 22 45
+46 2 3 23 46
+47 2 3 23 47
+48 2 3 24 48
+49 2 3 24 49
+50 2 3 25 50
+51 2 3 25 51
+52 2 3 26 52
+53 2 3 26 53
+54 2 3 26 54
+PASS: 34..51 finite certificates, first 3 large cases, Bernoulli bases and cubic induction constants.

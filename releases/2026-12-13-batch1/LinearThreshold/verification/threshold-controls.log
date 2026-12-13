@@ -1,0 +1,14 @@
+2026-12-13T12:31:01.763725+00:00
+Controls only: original exports unchanged; all modified data in temporary directories.
+Challenge.ndjson 0063dce572fa3925595b1523d46e133f34b28922ea2c6de24477db361ff563d9
+Solution.ndjson 18bdefbe0aa31e4e5d45ba6220a6bb73bd2c5f869244a944710460fbb786a406
+Alter the constant in the global lower bound.
+error: Challenge and solution theorem statement do not match: 'LinearTransversals.resolvable_33' exit 1
+Alter the codegree limit in the general criterion only.
+error: Challenge and solution theorem statement do not match: 'LinearTransversals.finite_criterion' exit 1
+Alter the claimed start of the infinite range.
+error: Challenge and solution theorem statement do not match: 'LinearTransversals.every_k_from_33' exit 1
+Changed permissions only: disallow classical choice.
+error: Illegal axiom detected: 'Classical.choice' exit 1
+PASS: all four altered inputs were rejected for the intended reason.
+2026-12-13T12:31:30.109213+00:00

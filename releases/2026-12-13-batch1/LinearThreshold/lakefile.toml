@@ -1,0 +1,70 @@
+name = "linear_threshold"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+
+[[lean_lib]]
+name = "WestBasics"
+
+[[lean_lib]]
+name = "WestSwitch"
+
+[[lean_lib]]
+name = "WestLegal"
+
+[[lean_lib]]
+name = "WestOrbit"
+
+[[lean_lib]]
+name = "WestWeights"
+
+[[lean_lib]]
+name = "WestSelect"
+
+[[lean_lib]]
+name = "WestMode"
+
+[[lean_lib]]
+name = "WestGeometry"
+
+[[lean_lib]]
+name = "WestNumbers"
+
+[[lean_lib]]
+name = "WestApply"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Axioms"
+
+[[lean_lib]]
+name = "WestBernoulli"
+
+[[lean_lib]]
+name = "WestScale"
+
+[[lean_lib]]
+name = "WestCompression"
+
+[[lean_lib]]
+name = "WestLarge"
+
+[[lean_lib]]
+name = "WestClaim"
+
+[[lean_lib]]
+name = "WestAll"

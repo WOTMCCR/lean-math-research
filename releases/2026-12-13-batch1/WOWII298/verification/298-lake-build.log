@@ -1,0 +1,112 @@
+Sun Dec 13 08:01:41 UTC 2026
+Copying exact pinned dependencies and cached compiled modules into independent temporary package directories.
+lake --no-cache build Challenge Solution Axioms
+✔ [1231/1239] Built Mathlib.Algebra.Order.Group.Action.Synonym (6.2s)
+✔ [1232/1241] Built Mathlib.Algebra.BigOperators.GroupWithZero.Action (11s)
+✔ [1233/1242] Built Mathlib.Algebra.Order.GroupWithZero.Synonym (7.6s)
+✔ [1234/1242] Built Mathlib.Algebra.Notation.Lemmas (7.2s)
+✔ [1235/1242] Built Mathlib.Algebra.Order.GroupWithZero.Action.Synonym (12s)
+✔ [1236/1247] Built Mathlib.Algebra.GroupWithZero.Action.Pi (15s)
+✔ [1237/1247] Built Mathlib.Algebra.Order.Pi (9.7s)
+✔ [1238/1247] Built Mathlib.Data.DFinsupp.Defs (36s)
+✔ [1239/1247] Built Mathlib.Algebra.Module.RingHom (8.3s)
+✔ [1240/1248] Built Mathlib.Algebra.Module.Pi (10s)
+✔ [1241/1248] Built Mathlib.Data.DFinsupp.Ext (8.1s)
+✔ [1242/1252] Built Mathlib.Algebra.Group.Pointwise.Set.ListOfFn (5.2s)
+✔ [1243/1256] Built Mathlib.Algebra.Order.Module.Defs (29s)
+✔ [1245/1287] Built Mathlib.Data.DFinsupp.BigOperators (21s)
+✔ [1289/1313] Built Mathlib.Data.Finset.NAry (15s)
+✔ [1290/1313] Built CoverBasics (9.1s)
+✔ [1291/1313] Built Mathlib.Algebra.Module.LinearMap.Defs (44s)
+✔ [1292/1313] Built CoverPairs (6.6s)
+✔ [1293/1313] Built Mathlib.Data.DFinsupp.Module (10s)
+✔ [1294/1313] Built MixedCover (11s)
+✔ [1295/1313] Built Mathlib.Data.DFinsupp.Order (17s)
+✔ [1296/1313] Built Mathlib.Data.DFinsupp.Multiset (11s)
+✔ [1297/1313] Built Mathlib.Algebra.Group.Pointwise.Finset.Basic (51s)
+✔ [1298/1313] Built Mathlib.Data.DFinsupp.Interval (4.7s)
+✔ [1299/1313] Built Mathlib.Data.Multiset.Interval (6.3s)
+✔ [1300/1313] Built TotalDomain (3.8s)
+⚠ [1301/1313] Built Challenge (7.0s)
+warning: Challenge.lean:66:8: declaration uses `sorry`
+warning: Challenge.lean:75:8: declaration uses `sorry`
+warning: Challenge.lean:81:8: declaration uses `sorry`
+warning: Challenge.lean:90:8: declaration uses `sorry`
+✔ [1303/1313] Built GraphTools (9.2s)
+✔ [1304/1313] Built Frontiers (6.1s)
+✔ [1305/1313] Built Supports (6.2s)
+✔ [1306/1313] Built LowCut (13s)
+✔ [1307/1313] Built Boundary (18s)
+✔ [1308/1313] Built Weighted (18s)
+✔ [1309/1313] Built Cutoff (14s)
+✔ [1310/1313] Built Solution (8.9s)
+ℹ [1312/1313] Built Axioms (3.6s)
+info: Axioms.lean:4:0: WrittenOnTheWallII.GraphConjecture298.conjecture298.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] (G : SimpleGraph α)
+  [DecidableRel G.Adj] (h : G.Connected) (hn : 2 < Fintype.card α) :
+  G.totalDominationNumber ≤
+    G.annihilationNumber +
+      if ∃ a b c d, a ≠ b ∧ a ≠ c ∧ a ≠ d ∧ b ≠ c ∧ b ≠ d ∧ c ≠ d ∧ G.Adj a b ∧ G.Adj b c ∧ G.Adj c d ∧ G.Adj d a then 0
+      else 1
+info: Axioms.lean:5:0: WrittenOnTheWallII.GraphConjecture298.total_domination_annihilation.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α]
+  (G : SimpleGraph α) [DecidableRel G.Adj] (h : G.Connected) (hn : 1 < Fintype.card α) :
+  G.totalDominationNumber ≤ G.annihilationNumber + 1
+info: Axioms.lean:6:0: WrittenOnTheWallII.GraphConjecture298.weighted_domination.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α]
+  (G : SimpleGraph α) [DecidableRel G.Adj] (h : G.Connected) (hn : 2 < Fintype.card α) :
+  6 * G.totalDominationNumber ≤ 3 * Fintype.card α + 2 * {v | G.degree v = 1}.card + {v | G.degree v = 2}.card
+info: Axioms.lean:7:0: WrittenOnTheWallII.GraphConjecture298.mixed_transversal.{u_2, u_3} {V : Type u_2} {ι : Type u_3} [DecidableEq V]
+  (X : Finset V) (I : Finset ι) (f : ι → Finset V) (h : ∀ i ∈ I, f i ⊆ X ∧ 2 ≤ (f i).card) :
+  ∃ D ⊆ X, (∀ i ∈ I, ∃ x ∈ D, x ∈ f i) ∧ 6 * D.card ≤ 2 * X.card + ∑ i ∈ I, if (f i).card = 2 then 2 else 1
+info: Axioms.lean:8:0: 'Mixed.pair_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:9:0: 'Mixed.regular_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:10:0: 'Mixed.indexed_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:11:0: 'Total.weighted_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:12:0: 'Total.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:13:0: 'Total.finish_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:14:0: 'Total.general_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:15:0: 'Total.square_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:16:0: 'Total.leaves_le_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:17:0: 'Total.small_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:18:0: 'Total.large_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:19:0: 'Total.annihilation_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:20:0: 'WrittenOnTheWallII.GraphConjecture298.conjecture298' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:21:0: 'WrittenOnTheWallII.GraphConjecture298.total_domination_annihilation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Axioms.lean:22:0: 'WrittenOnTheWallII.GraphConjecture298.weighted_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:23:0: 'WrittenOnTheWallII.GraphConjecture298.mixed_transversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1313 jobs).
+lake env lean Axioms.lean
+WrittenOnTheWallII.GraphConjecture298.conjecture298.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] (G : SimpleGraph α)
+  [DecidableRel G.Adj] (h : G.Connected) (hn : 2 < Fintype.card α) :
+  G.totalDominationNumber ≤
+    G.annihilationNumber +
+      if ∃ a b c d, a ≠ b ∧ a ≠ c ∧ a ≠ d ∧ b ≠ c ∧ b ≠ d ∧ c ≠ d ∧ G.Adj a b ∧ G.Adj b c ∧ G.Adj c d ∧ G.Adj d a then 0
+      else 1
+WrittenOnTheWallII.GraphConjecture298.total_domination_annihilation.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α]
+  (G : SimpleGraph α) [DecidableRel G.Adj] (h : G.Connected) (hn : 1 < Fintype.card α) :
+  G.totalDominationNumber ≤ G.annihilationNumber + 1
+WrittenOnTheWallII.GraphConjecture298.weighted_domination.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α]
+  (G : SimpleGraph α) [DecidableRel G.Adj] (h : G.Connected) (hn : 2 < Fintype.card α) :
+  6 * G.totalDominationNumber ≤ 3 * Fintype.card α + 2 * {v | G.degree v = 1}.card + {v | G.degree v = 2}.card
+WrittenOnTheWallII.GraphConjecture298.mixed_transversal.{u_2, u_3} {V : Type u_2} {ι : Type u_3} [DecidableEq V]
+  (X : Finset V) (I : Finset ι) (f : ι → Finset V) (h : ∀ i ∈ I, f i ⊆ X ∧ 2 ≤ (f i).card) :
+  ∃ D ⊆ X, (∀ i ∈ I, ∃ x ∈ D, x ∈ f i) ∧ 6 * D.card ≤ 2 * X.card + ∑ i ∈ I, if (f i).card = 2 then 2 else 1
+'Mixed.pair_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.regular_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.indexed_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.weighted_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.finish_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.general_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.square_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.leaves_le_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.small_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.large_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.annihilation_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenOnTheWallII.GraphConjecture298.conjecture298' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenOnTheWallII.GraphConjecture298.total_domination_annihilation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WrittenOnTheWallII.GraphConjecture298.weighted_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenOnTheWallII.GraphConjecture298.mixed_transversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sun Dec 13 08:05:50 UTC 2026

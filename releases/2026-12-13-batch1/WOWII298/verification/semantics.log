@@ -1,0 +1,33 @@
+PASS, normalized pinned published source vs both local copies: degreeMultiset Degrees.lean 38 39
+PASS, normalized pinned published source vs both local copies: IsTotalDominating Domination.lean 74 75
+PASS, normalized pinned published source vs both local copies: IsTotalNDominatingSet Domination.lean 78 81
+PASS, normalized pinned published source vs both local copies: totalDominationNumber Domination.lean 83 84
+PASS, normalized pinned published source vs both local copies: annihilationNumber AnnihilationNumber.lean 27 33
+PASS, pinned upstream namespace/type/context and theorem header vs both copies
+upstream normalized theorem header sha256: 04bc5061457e43df36ad5a35ec1159fe46e26520fe19daf6a6d33af8f0e928f0
+PASS, identical Challenge / Solution types and four Comparator targets
+trust token screen Axioms.lean []
+trust token screen Boundary.lean []
+trust token screen Challenge.lean ['sorry', 'sorry', 'sorry', 'sorry']
+trust token screen CoverBasics.lean []
+trust token screen CoverPairs.lean []
+trust token screen Cutoff.lean []
+trust token screen Frontiers.lean []
+trust token screen GraphTools.lean []
+trust token screen LowCut.lean []
+trust token screen MixedCover.lean []
+trust token screen Solution.lean []
+trust token screen Supports.lean []
+trust token screen TotalDomain.lean []
+trust token screen Weighted.lean []
+clean pinned dependency source mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+clean pinned dependency source plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+clean pinned dependency source LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+clean pinned dependency source importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+clean pinned dependency source proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+clean pinned dependency source aesop 75d936c7af167cc93fac0d31237682fc2204591d
+clean pinned dependency source Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+clean pinned dependency source batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+clean pinned dependency source Cli 2842b9871b04862f944c032e34052cb9448ccb71
+additional borrowed Mathlib object-cache modules 1096
+Challenge lines and bytes 96 4004

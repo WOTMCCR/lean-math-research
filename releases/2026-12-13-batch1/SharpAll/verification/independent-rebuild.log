@@ -1,0 +1,224 @@
+100644 blob 551f5f6dc30a4c802838f91aac4e28363229378e	AllGraphs.lean
+100644 blob 2537eea9c6f6b6213fc01e8f6a9c68b2acc1c204	Axioms.lean
+100644 blob 7ee0af09a78771e04ddc4f87c116a24217a11a6f	BinaryPatterns.lean
+100644 blob 316b8edb8032afcecb098c57e33cbf8fc5fee856	Boundary.lean
+100644 blob 77c65e92eb15d29e10e157183a93d2d22f837fab	Branches.lean
+100644 blob 4dec5cb9e33efca62cf0310fbde67fe3f29dbf2d	CactusBridge.lean
+100644 blob de991d8221442efcd565c6ca58c49a18dd1babc0	CactusDefs.lean
+100644 blob 33fefa5341bdc9706247676f300a9c74e9013255	CactusEdges.lean
+100644 blob cb8ffc75c396fe14e790f06965d8c0d0bc420970	CactusForms.lean
+100644 blob ed4dc166ab8eeb1b64c44af0e9ddecdb429782bc	Challenge.lean
+100644 blob 898335bd7d4391417e44e0fcee7db7c68b459dc1	Classification.lean
+100644 blob 9b89af4865b93d49b6ef2ce16df98ee440775628	Compression.lean
+100644 blob 66b74fdad455babc456c9ff2e6ba345a9b4fd365	CoverBasics.lean
+100644 blob 431d96291c4392c0ba8a8465f9a0c0cc3ecdccbb	CoverPairs.lean
+100644 blob 8b79bfe78e943c82e286ee31e976af9988b61392	Cutoff.lean
+100644 blob da0a19c90beff16f0a81cd2f3ae4815ce78e3c02	CycleBudget.lean
+100644 blob 6ee218b51b4a83a46c5464759abff8d4298e15e9	Expansion.lean
+100644 blob 76328a7ea7170dd9088e50c204b6279f63829453	ForestDual.lean
+100644 blob 8235121d38e6a136ee311a784a590c413d4a5ea2	FreeRings.lean
+100644 blob b48ab9f7cedc694231436d0095dfdead14c0ed36	Frontiers.lean
+100644 blob 57214f704c3faaf68d770e9ec2371b777f1e3005	Gluing.lean
+100644 blob a50abd96c2ffad388cfca469916322f8a6dc4917	GraphTools.lean
+100644 blob d645695673349e3947e8e5ae42332d0ac3164cd7	LICENSE
+100644 blob 81547d3fc407c6924822097309b964b867532706	Local.lean
+100644 blob 4a67202b6c4a2af0670ce269b06935b3af626cdf	LowCut.lean
+100644 blob 4f35751f7ed6e269b1606ee4aeb1febe5c9fd3ba	MixedCover.lean
+100644 blob db0d64e57a680340546494540aed2f3e594ca9ab	Paint.lean
+100644 blob f56f52c114934a487f298f5abf39e51cf39f8c87	Pruning.lean
+100644 blob ca7a88fba14855a483423d82f4633824450b20c4	QuasiDefs.lean
+100644 blob 25a5f24953bf1f53cb1bb07ebd8246a9ec6bd0df	RingPatterns.lean
+100644 blob 0b40fa2aaddde1a66cc4ba8f61fa137c8e7363d5	RingTools.lean
+100644 blob 8e8f68afcf83b896aa7a2e9e22755a1dfdfb196f	RootGrowth.lean
+100644 blob b819a4815ecb1a3e076ec2cea98de4c180ab4276	Sharp.lean
+100644 blob 59d1b271fbe6f773f0dc9a519b436cd3c8cef78f	Solution.lean
+100644 blob e3c732b733c0d971ec66e0e471bbcb6720ad076d	Spines.lean
+100644 blob 6fd39befa6bfc76c2cb18e9fbcfbfb2f33bc8cf2	StepCounts.lean
+100644 blob 473a524545214e1a86940257fc3d04a28fd8a720	Supports.lean
+100644 blob 1d6653647f76f6f803e16772da4afdc7bb53f428	ThetaCycles.lean
+100644 blob 691087bb9c9bcbf6cf6108563172ff7c22807e1c	ThetaDefs.lean
+100644 blob 5d0c40f9e779df06445e41857370442bf58e9cae	ThetaDegrees.lean
+100644 blob d623d96812e676dfbf80ee591d4c504bd55ad72d	ThetaDichotomy.lean
+100644 blob 86d92e3cb8d3145cc2beeb4e94f1a018a3b49b7f	ThetaEar.lean
+100644 blob 7b4e58a2fc337ecb2ca44f4fbddd5b748d0f27c6	ThetaGeometry.lean
+100644 blob dc8caa4ae7771a44de709672ee37c5caea8d4722	ThetaIsolation.lean
+100644 blob 4866ecb52c0e641846d4c0fd1208f9653b2dbf42	ThetaPaint.lean
+100644 blob 0f92e589b124165e12fa9a23435407db9dbb9f92	ThetaUpper.lean
+100644 blob 34f074b83c41c29710328b6976ad42bb58460dd7	ThetaWords.lean
+100644 blob 98809e7698ab6f5163c00de1ca347bce98fa622c	TotalDomain.lean
+100644 blob 82a8006b8b4a960df746879431cb1c7e1e959c52	TreeCode.lean
+100644 blob 98e0155c3e9fb9c35adf9f0e903a97bc75a27b88	TreeEnd.lean
+100644 blob 193bbb9b23891b048331bf2979c905ae35c00655	Weighted.lean
+100644 blob 9ecc3dd5d4da33e6b6245ab70a29e3d287115c2b	comparator.json
+100644 blob 8222edac7f466423c2aa4b08df0a6ada48d5a7d4	lake-manifest.json
+100644 blob 0b1132c674408bbc0646f53feaf51dec4ffd061e	lakefile.toml
+100644 blob acc704ffe6eefbbe8ec09452a276202748aac923	lean-toolchain
+040000 tree 2a1ae11142c276b365c8f2e2ca80f207b37e17df	scripts
+040000 tree 372e61fb5ae403ac9fe7ae1a1b38f27d2135d343	verification
+bfbaa2f18dc5b0bc7a43dbd994c5351846b319b7eca01fd23c93b12c6b2e8fb2  AllGraphs.lean
+a8491e49d29d25ce0f6c4f1f3b47ddcaa6aa9fe69abbee60feae5b274d8ec9d6  Axioms.lean
+85fba3fff96bcc7608149c5ae9f30a6d1d9f4a4a39df0719cdc459abc0b3858a  BinaryPatterns.lean
+3e653f43462345742b8968442d090b8c784fae10cb9747d5a771c5b2f9847b43  Boundary.lean
+13a8c065b646caf8ad36177e64fc0bf1cc7e13a5e8f21f9bbd75e80c039bd4bf  Branches.lean
+7c691b2ad19c1816721f374ea9ab6c6eae66cc7a79a8aa0cf6430f1da550ea3f  CactusBridge.lean
+9936932c4a8947cc128e31991909d11f3b38210eb4bdecca7bdd5fe225a50fd1  CactusDefs.lean
+36cb3a55852916168bda2071452862656808d724b6772f0a78dd8e3a3e2dde3a  CactusEdges.lean
+4c6a427fa7c82092b365ed646d092b6616f083d4d9940f53ee6505911fbe4845  CactusForms.lean
+8b56f33c86155eb456b52fcdee7e74e150fe6373568524b926f8eaae488a53b1  Challenge.lean
+279330d142c586fd9d649a0234bcd482897179f705c481791d187bea1ae9ad92  Classification.lean
+e0945bb4daf830601214ad2c6f76e3ad5fe92947e35175eb2a2c5586c3de6ddb  Compression.lean
+5a8f31a796f0135f8cd9a2f9dbceca9836ba4b6c19e5e6fc4779164cdc6c8339  CoverBasics.lean
+81bfa1f2505f45e801c3ae879dfc48c0f9b2c0cb3fa95d869d56c795db2a6592  CoverPairs.lean
+7c364dcaad3e34fad5f31809a050bcd045bb7288b392ab578649ad96fdbdad87  Cutoff.lean
+b7a88c001fae5096acaf6601e10359a78db10ddb8a5dbc9a574a9792298ece78  CycleBudget.lean
+e84e5a428edbeff5e973739a1c0704e873aec55f9cf66edc7df45833bd43b3d6  Expansion.lean
+a9fed4f6944662a7cf347d134ff63849313240535b5a5d919c4c5dc89fcbbc5d  ForestDual.lean
+b0a5bca498b9a693817c1c6e6652988138edf54c4d55c3048e4935fe0965d539  FreeRings.lean
+bbb17e6ab75ee8b229a354e3cad35fd22cb703ff7b9f01cf50c9d6df665b1120  Frontiers.lean
+736b5b3cd6f92f81bd5a349b0cd3333a3b56a0beddda7229797d7e51cdccb83f  Gluing.lean
+feb7c4ee414e05415d102b3ac616ff0cf383e8cf70df5147b6478d6f7562406b  GraphTools.lean
+f0d442f056bc6c90d0627df46a356f5db9296b59d20e968b94d2fcf08c1911bc  Local.lean
+7832606c6428a577be36578371fb144ed3819935e9a6cd8d4a38674424ff15db  LowCut.lean
+a5b988e4e54247cb42d62134e33ad9b7990d3ce4d847ff0c689c6f8ae0309245  MixedCover.lean
+3a532bdb3ddc410c1e4332107871df7386eab166c77c062cdddfc0a85af99958  Paint.lean
+8b45505c80cf6dd7d0666f0dfe09d00b6f4e881ea6c21ff21acd3d437a076ba4  Pruning.lean
+6ca5ae9b7d754a7b92e08bf0450c83a375627d5bef81febf9e75784c731aee5d  QuasiDefs.lean
+bed9059c718fe4476c3326f332cee6068826f92c288a6fdeb7cdc0bf61febddc  RingPatterns.lean
+8882f87805cab15870b0f27989b5412547bed905d9368089a1d745e4a43aca8b  RingTools.lean
+894eda5ed6f59a725349b5916365bdad695c84051a7c2a0ca521d6ca80db0937  RootGrowth.lean
+ed13f5109665a8560df8ffa67534ef37156c0fb4d359e9a08cc72311561c4d61  Sharp.lean
+b4e03a40b1fd1db5c77112956593bf4284ed89c28d6e016263e1346ea6889fbf  Solution.lean
+2414c2bddccb3618152fbc119c855c7ced7161f26e17664cc30e85efa7401f1d  Spines.lean
+8fe743ee07f8978c75212b7242ffc92c587dc97e7a8880e2560e52dc3dd1a800  StepCounts.lean
+d94ac77e9306a126f3a25eadc7b3eed66a8410c8092e24267fcdef64fb6a12db  Supports.lean
+36390bbfe77e6514c8f7a0e9673c96b78316c4b71c8281152603bb7016e20040  ThetaCycles.lean
+09c99ee33c13d433e1fc9e6c2233dafb2a9d6b2aa2fd76966a3354e17f044e4e  ThetaDefs.lean
+3e455d38bb44236e4b5abf7679c348f7095c3aaef504ccf4da7caee621bd0902  ThetaDegrees.lean
+04ccdc7bee0e1e4298d2c6b3b43655ab6e51be2ff988ffc2c7c5a98b61298bb8  ThetaDichotomy.lean
+c3d700fba51ad50ac1b98ad29eac7228790c84536daa8557b499f3aaed492924  ThetaEar.lean
+01509d24e2e39a20fb6fe3fd3be398dcca1ff1bc62ac1bf40c55c8c044ad28ca  ThetaGeometry.lean
+6b5fa649f4a63f3a7c4d10e86d75c4efe92802678082b6433b8b8bc541e1163b  ThetaIsolation.lean
+eaf1ccfc172242c1f6f57bd5d729836d7288b147f33886fc3dcab2562edb6a72  ThetaPaint.lean
+9b689cbc081b59291846f376e8d405d0dbad618b2b42bc882dcbc8c01d491f0e  ThetaUpper.lean
+e08163ef50e70ee66eb0b2e0c92bb994029ad55c9ae5b08d1386730a3de5e81b  ThetaWords.lean
+bee7f303b93bf9acfa5127bbedc5fa9c0b61bb18454cb6134b9963a266b35075  TotalDomain.lean
+88aad6da4f1c79e1dafa0face11a904ecc3587340813a099f86bc78775cc0f38  TreeCode.lean
+19e45253dc7e392c0a21fcf1454926f9df628798be8d57ac64a7cdac117ff88d  TreeEnd.lean
+0d951f21eefed5b77f67a8a0172e40f4ddfd59791b76de904632e229b2159ea0  Weighted.lean
+a1336c6e1c26da765d4305d9cc93d1a63f51d5d1d39f81231de31fa27159bcd6  comparator.json
+2550ee15f1b1540dc6498bc8d0d6f899c7a7f09997726e0e0d3ceed355853a18  lake-manifest.json
+ab95a9d177e1603b46b3e8647dad4589e279fc1e0441bf472ef328fd59a4e2f2  lakefile.toml
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a  lean-toolchain
+cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  LICENSE
+2026-12-13T09:16:38Z
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+Build CoverBasics at 2026-12-13T09:16:43Z
+Build CoverPairs at 2026-12-13T09:16:50Z
+Build MixedCover at 2026-12-13T09:16:59Z
+Build TotalDomain at 2026-12-13T09:17:03Z
+Build GraphTools at 2026-12-13T09:17:13Z
+Build Supports at 2026-12-13T09:17:23Z
+Build Weighted at 2026-12-13T09:17:36Z
+Build Frontiers at 2026-12-13T09:17:44Z
+Build Boundary at 2026-12-13T09:17:51Z
+Build LowCut at 2026-12-13T09:17:57Z
+Build Cutoff at 2026-12-13T09:18:02Z
+Build Sharp at 2026-12-13T09:18:05Z
+Build CactusDefs at 2026-12-13T09:18:11Z
+Build Local at 2026-12-13T09:18:16Z
+Build RingTools at 2026-12-13T09:18:23Z
+Build Branches at 2026-12-13T09:18:34Z
+Build RootGrowth at 2026-12-13T09:18:44Z
+Build Gluing at 2026-12-13T09:18:56Z
+Build BinaryPatterns at 2026-12-13T09:19:08Z
+Build RingPatterns at 2026-12-13T09:19:28Z
+Build Pruning at 2026-12-13T09:20:15Z
+Build CycleBudget at 2026-12-13T09:20:29Z
+Build StepCounts at 2026-12-13T09:20:45Z
+Build Compression at 2026-12-13T09:21:05Z
+Build Expansion at 2026-12-13T09:21:13Z
+Build Spines at 2026-12-13T09:21:19Z
+Build TreeEnd at 2026-12-13T09:21:24Z
+Build Classification at 2026-12-13T09:21:30Z
+Build CactusEdges at 2026-12-13T09:21:34Z
+Build CactusBridge at 2026-12-13T09:21:50Z
+Build ForestDual at 2026-12-13T09:21:59Z
+Build TreeCode at 2026-12-13T09:22:07Z
+Build CactusForms at 2026-12-13T09:22:23Z
+Build Paint at 2026-12-13T09:22:28Z
+Build FreeRings at 2026-12-13T09:22:34Z
+Build ThetaDefs at 2026-12-13T09:22:44Z
+Build ThetaGeometry at 2026-12-13T09:22:49Z
+Build ThetaDegrees at 2026-12-13T09:22:58Z
+Build ThetaCycles at 2026-12-13T09:23:03Z
+Build ThetaPaint at 2026-12-13T09:23:20Z
+Build ThetaIsolation at 2026-12-13T09:23:27Z
+Build ThetaUpper at 2026-12-13T09:23:29Z
+Build ThetaWords at 2026-12-13T09:23:34Z
+Build ThetaEar at 2026-12-13T09:23:38Z
+Build ThetaDichotomy at 2026-12-13T09:23:43Z
+Build AllGraphs at 2026-12-13T09:23:49Z
+Build QuasiDefs at 2026-12-13T09:23:55Z
+Build Solution at 2026-12-13T09:23:59Z
+Build Axioms at 2026-12-13T09:24:04Z
+TotalExtremality.classification.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V)
+  [DecidableRel G.Adj] (h : G.Connected) (hn : 1 < Fintype.card V) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔
+    Equality.EdgeCactus G ∧ Equality.CactusForm G Finset.univ ∨ Equality.PureOneTheta G
+TotalExtremality.outside_cacti.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hc : ¬Equality.EdgeCactus G) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔ Equality.PureOneTheta G
+TotalExtremality.quasi_trees.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hq : Equality.NontrivialQuasi G) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔ Equality.OneRingForm G ∨ Equality.PureOneTheta G
+TotalExtremality.theta_values.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hp : Equality.PureOneTheta G) :
+  G.edgeFinset.card = Fintype.card V + 1 ∧
+    2 * G.totalDominationNumber = G.edgeFinset.card + 1 ∧ 2 * G.annihilationNumber + 1 = G.edgeFinset.card
+TotalExtremality.subgraph_obstruction.{u_1} {V : Type u_1} [Fintype V] (G : SimpleGraph V) :
+  Equality.EdgeCactus G ↔ ¬Nonempty (Equality.Theta G)
+'Total.annihilation_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.strict_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.strict_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.tree_code_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.EdgeCactus.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.cactus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.proper_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.arc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.exact_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.move_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.exclude_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.outside_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.edge_cactus_of_no_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.not_cactus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.cactus_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.outside_cacti_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.all_graphs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.quasi_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.quasi_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.outside_cacti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.quasi_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.theta_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalExtremality.subgraph_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build Challenge at 2026-12-13T09:24:06Z
+Challenge.lean:183:8: warning: declaration uses `sorry`
+Challenge.lean:190:8: warning: declaration uses `sorry`
+Challenge.lean:197:8: warning: declaration uses `sorry`
+Challenge.lean:204:8: warning: declaration uses `sorry`
+Challenge.lean:213:8: warning: declaration uses `sorry`
+All 50 exact source modules rebuilt successfully
+2026-12-13T09:24:08Z
+Fresh transitive Lean kernel replay:
+replaying Solution with --fresh
+Kernel fresh exit=0
+2026-12-13T09:32:25Z

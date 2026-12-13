@@ -1,0 +1,22 @@
+theta (1, 5, 5) n,m,g,a= 10 11 6 5
+theta (5, 5, 5) n,m,g,a= 14 15 8 7
+theta (1, 5, 9) n,m,g,a= 14 15 8 7
+theta (5, 9, 9) n,m,g,a= 22 23 12 11
+theta (1, 9, 13) n,m,g,a= 22 23 12 11
+theta (5, 13, 17) n,m,g,a= 34 35 18 17
+theta (3, 3, 3) n,m,g,a= 8 9 4 4
+theta (3, 7, 11) n,m,g,a= 20 21 10 10
+theta (7, 11, 11) n,m,g,a= 28 29 14 14
+{
+  "bridge-tested": 27744,
+  "cacti": 7103,
+  "connected": 302263,
+  "distinct-arm-triples": 165,
+  "graph6-fixtures": 272197,
+  "pure-theta-formula": 7,
+  "quasi-sharp": 82,
+  "quasi-tree": 16699,
+  "single-added-edge": 1665,
+  "single-attachment": 172,
+  "terminal-certificate-step": 96
+}

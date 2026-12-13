@@ -1,0 +1,88 @@
+2026-12-13T12:17:20+00:00
+Core 3bc6f9c05b6fe4f52838be254cc23ab8e9c0a183; new project output and separate pinned dependency cache; no source modifications.
+mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+aesop 75d936c7af167cc93fac0d31237682fc2204591d
+Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+Cli 2842b9871b04862f944c032e34052cb9448ccb71
++ lake --no-cache build Challenge Solution Axioms
+⚠ [1112/1133] Built Challenge (5.0s)
+warning: Challenge.lean:15:8: declaration uses `sorry`
+warning: Challenge.lean:31:8: declaration uses `sorry`
+warning: Challenge.lean:47:8: declaration uses `sorry`
+✔ [1114/1133] Built WestBasics (7.9s)
+✔ [1115/1133] Built WestCompression (10s)
+✔ [1116/1133] Built WestMode (13s)
+✔ [1117/1133] Built WestSwitch (13s)
+✔ [1118/1133] Built WestBernoulli (14s)
+✔ [1119/1133] Built WestLegal (12s)
+✔ [1120/1133] Built WestOrbit (8.2s)
+✔ [1121/1133] Built WestNumbers (12s)
+✔ [1122/1133] Built WestWeights (11s)
+✔ [1123/1133] Built WestSelect (12s)
+✔ [1124/1133] Built WestGeometry (9.5s)
+✔ [1125/1133] Built WestApply (9.7s)
+✔ [1126/1133] Built WestScale (5.9s)
+✔ [1127/1133] Built WestLarge (9.3s)
+✔ [1128/1133] Built WestClaim (8.4s)
+✔ [1129/1133] Built WestAll (4.9s)
+✔ [1130/1133] Built Solution (7.4s)
+ℹ [1132/1133] Built Axioms (6.6s)
+info: Axioms.lean:3:0: 'LinearTransversals.resolvable_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:4:0: 'LinearTransversals.finite_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:5:0: 'West.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:6:0: 'West.near_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:7:0: 'West.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:8:0: 'West.legal_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:9:0: 'West.orbit_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:10:0: 'West.choose_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:11:0: 'West.wt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:12:0: 'West.select_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:13:0: 'West.select_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:14:0: 'West.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:15:0: 'West.mode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:16:0: 'West.exact_slack' depends on axioms: [propext]
+info: Axioms.lean:17:0: 'West.exponential_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:18:0: 'West.overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:19:0: 'West.bound33' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:20:0: 'LinearTransversals.every_k_from_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:21:0: 'West.compressed_slack' depends on axioms: [propext]
+info: Axioms.lean:22:0: 'West.scaled_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:23:0: 'West.upper_all' depends on axioms: [propext, Quot.sound]
+info: Axioms.lean:24:0: 'West.lower_all' depends on axioms: [propext, Quot.sound]
+info: Axioms.lean:25:0: 'West.large_certificate' depends on axioms: [propext, Quot.sound]
+info: Axioms.lean:26:0: 'West.short_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:27:0: 'West.all_uniformities' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1133 jobs).
++ lake env lean Axioms.lean
+'LinearTransversals.resolvable_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearTransversals.finite_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.near_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.legal_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.orbit_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.choose_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.wt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.select_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.select_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.mode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.exact_slack' depends on axioms: [propext]
+'West.exponential_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.bound33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearTransversals.every_k_from_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.compressed_slack' depends on axioms: [propext]
+'West.scaled_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.upper_all' depends on axioms: [propext, Quot.sound]
+'West.lower_all' depends on axioms: [propext, Quot.sound]
+'West.large_certificate' depends on axioms: [propext, Quot.sound]
+'West.short_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'West.all_uniformities' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+2026-12-13T12:20:08+00:00
