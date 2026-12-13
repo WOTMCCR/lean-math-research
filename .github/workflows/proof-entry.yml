@@ -1,0 +1,33 @@
+name: Proof entry format
+
+"on":
+  pull_request:
+    paths:
+      - "contributions/**"
+
+permissions:
+  contents: read
+
+jobs:
+  format:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Get checker and reference example from the PR base
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+          sparse-checkout: |
+            tools
+            examples
+      - name: Get proposed entries as data
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: ${{ github.sha }}
+          path: candidate
+          persist-credentials: false
+          sparse-checkout: contributions
+      - name: Check format only (no Lean, Lake or submitted scripts)
+        run: python3 -I -B base/tools/proof.py check --incoming candidate
