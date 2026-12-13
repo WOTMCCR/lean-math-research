@@ -1,0 +1,16 @@
+PASS Domain bytes and SHA-256 1934 6aee73361f7338562709f6d63e61cedba740d0739477add65250820fd8d151a3
+PASS identical full statement: cyclomatic_bound 71d8556db6ea529c929f6cee874dfc319da4c76556a1d7c83bdadaaceb5db940
+PASS identical full statement: attainment 181ced50427bce1549ae024feda182d3bb6a8b2aa97b9156fbf824872663041c
+PASS identical full statement: degree_cap bedbf67f60e358180b5c17125706a2d1204099a5635b43d1270944107165050d
+PASS identical full statement: leaf_edge a9e97e0a8b5f1e2205151ad8260264a663dcf1fabab54b0495dfaab4b4caa298
+PASS identical full statement: cutoff_refinement d3150b86d68e30d33015e9cbfe4999dcee7eca2b3b102f05249adce86aaeac52
+PASS: 17 modules, five theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Formal Conjectures source revision 8d74a57aadafa82413b97f04af34c2b363427eef
+Domination.lean 280c9718798d667f2e08836455f16e61821f2002b17a84c8d5f4f58020c53b34
+PASS: exact source including body: IsKDominating lines 124 through 125
+PASS: exact source including body: Decidable lines 127 through 129
+PASS: exact source including body: kDominationNumber lines 132 through 133
+Degrees.lean 0513b1ca92d4b81334f9ab14d7be8966758a0f87716b275cdad31b95d093c01f
+PASS: exact source including body: degreeMultiset lines 43 through 44
+AnnihilationNumber.lean a15dd8645d5bffab9bc921dec0dfec1fbc4048dc40fdb10deed65f8d52b9bd2f
+PASS: exact source including body: annihilationNumber lines 31 through 38

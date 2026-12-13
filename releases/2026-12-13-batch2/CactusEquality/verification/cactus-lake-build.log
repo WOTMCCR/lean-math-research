@@ -1,0 +1,140 @@
+2026-12-13T08:45:14+00:00
+Core 4e0400fafc9688740d1c1f19909f6cf11426d41e; empty local project build; exact temporary package cache from previous isolated build.
+mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+aesop 75d936c7af167cc93fac0d31237682fc2204591d
+Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+Cli 2842b9871b04862f944c032e34052cb9448ccb71
++ lake --no-cache build Challenge Solution Axioms
+✔ [1254/1258] Built TotalDomain (5.8s)
+⚠ [1255/1288] Built Challenge (7.0s)
+warning: Challenge.lean:162:8: declaration uses `sorry`
+warning: Challenge.lean:170:8: declaration uses `sorry`
+warning: Challenge.lean:179:8: declaration uses `sorry`
+warning: Challenge.lean:186:8: declaration uses `sorry`
+warning: Challenge.lean:195:8: declaration uses `sorry`
+✔ [1299/1308] Built CactusDefs (4.8s)
+✔ [1300/1315] Built CoverBasics (6.4s)
+✔ [1301/1315] Built GraphTools (7.6s)
+✔ [1302/1315] Built CoverPairs (8.6s)
+✔ [1303/1315] Built Frontiers (5.5s)
+✔ [1304/1315] Built MixedCover (5.2s)
+✔ [1305/1318] Built LowCut (6.1s)
+✔ [1307/1336] Built Boundary (6.3s)
+✔ [1308/1336] Built Supports (5.2s)
+✔ [1309/1336] Built Weighted (7.3s)
+✔ [1310/1336] Built Cutoff (12s)
+✔ [1311/1336] Built Sharp (4.4s)
+✔ [1312/1336] Built Local (5.6s)
+✔ [1313/1336] Built Hexagons (7.2s)
+✔ [1314/1336] Built RingTools (9.1s)
+✔ [1315/1336] Built Spines (6.4s)
+✔ [1316/1336] Built Branches (8.7s)
+✔ [1317/1336] Built TreeEnd (11s)
+✔ [1318/1336] Built CactusEdges (11s)
+✔ [1319/1336] Built RootGrowth (7.0s)
+✔ [1320/1336] Built Pruning (8.0s)
+✔ [1321/1336] Built ForestDual (8.7s)
+✔ [1322/1336] Built CycleBudget (5.5s)
+✔ [1323/1336] Built Gluing (11s)
+✔ [1324/1336] Built TreeCode (7.9s)
+✔ [1325/1336] Built BinaryPatterns (9.0s)
+✔ [1326/1336] Built StepCounts (11s)
+✔ [1327/1336] Built Compression (8.1s)
+✔ [1328/1336] Built RingPatterns (21s)
+✔ [1329/1336] Built Expansion (9.2s)
+✔ [1330/1336] Built Classification (6.2s)
+✔ [1331/1336] Built CactusBridge (6.5s)
+✔ [1332/1336] Built CactusForms (3.2s)
+✔ [1333/1336] Built Solution (5.2s)
+ℹ [1335/1336] Built Axioms (5.9s)
+info: Axioms.lean:4:0: CactusExtremality.cactus.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 1 < Fintype.card V) (hc : Equality.EdgeCactus G) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔ Equality.CactusForm G Finset.univ
+info: Axioms.lean:5:0: CactusExtremality.block_graph.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 3 < Fintype.card V)
+  (hb : ∀ (u : V) (p : G.Walk u u), p.IsCycle → ∀ x ∈ p.support, ∀ y ∈ p.support, x ≠ y → G.Adj x y)
+  (hc : ∃ u p, p.IsCycle) : G.totalDominationNumber ≤ G.annihilationNumber
+info: Axioms.lean:6:0: CactusExtremality.triangle.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 3 < Fintype.card V) {a b c : V} (hab : G.Adj a b) (hbc : G.Adj b c) (hca : G.Adj c a) :
+  G.totalDominationNumber ≤ G.annihilationNumber
+info: Axioms.lean:7:0: CactusExtremality.criterion.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 2 < Fintype.card V) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔
+    G.edgeFinset.card + {v | G.degree v = 1}.card < 2 * G.totalDominationNumber
+info: Axioms.lean:8:0: CactusExtremality.identified_hexagons :
+  Equality.Hexagons.G.Connected ∧
+    Equality.Hexagons.G.edgeFinset.card = 12 ∧
+      Equality.Hexagons.G.annihilationNumber = 6 ∧ Equality.Hexagons.G.totalDominationNumber = 6
+info: Axioms.lean:9:0: 'Total.annihilation_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:10:0: 'Total.plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:11:0: 'Equality.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:12:0: 'Equality.block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:13:0: 'Equality.root_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:14:0: 'Equality.pattern_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:15:0: 'Equality.strict_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:16:0: 'Equality.Ring.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:17:0: 'Equality.Ring.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:18:0: 'Equality.Ring.strict_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:19:0: 'Equality.tree_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:20:0: 'Equality.forest_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:21:0: 'Equality.tree_code_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:22:0: 'Equality.reduction_of_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:23:0: 'Equality.Reduction.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:24:0: 'Equality.EdgeCactus.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:25:0: 'Equality.cactus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:26:0: 'Equality.Hexagons.exact_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:27:0: 'CactusExtremality.cactus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:28:0: 'CactusExtremality.block_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:29:0: 'CactusExtremality.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:30:0: 'CactusExtremality.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:31:0: 'CactusExtremality.identified_hexagons' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1336 jobs).
++ lake env lean -DwarningAsError=true Axioms.lean
+CactusExtremality.cactus.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 1 < Fintype.card V) (hc : Equality.EdgeCactus G) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔ Equality.CactusForm G Finset.univ
+CactusExtremality.block_graph.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 3 < Fintype.card V)
+  (hb : ∀ (u : V) (p : G.Walk u u), p.IsCycle → ∀ x ∈ p.support, ∀ y ∈ p.support, x ≠ y → G.Adj x y)
+  (hc : ∃ u p, p.IsCycle) : G.totalDominationNumber ≤ G.annihilationNumber
+CactusExtremality.triangle.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 3 < Fintype.card V) {a b c : V} (hab : G.Adj a b) (hbc : G.Adj b c) (hca : G.Adj c a) :
+  G.totalDominationNumber ≤ G.annihilationNumber
+CactusExtremality.criterion.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 2 < Fintype.card V) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔
+    G.edgeFinset.card + {v | G.degree v = 1}.card < 2 * G.totalDominationNumber
+CactusExtremality.identified_hexagons :
+  Equality.Hexagons.G.Connected ∧
+    Equality.Hexagons.G.edgeFinset.card = 12 ∧
+      Equality.Hexagons.G.annihilationNumber = 6 ∧ Equality.Hexagons.G.totalDominationNumber = 6
+'Total.annihilation_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.root_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.pattern_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.strict_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.strict_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.tree_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.forest_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.tree_code_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.reduction_of_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Reduction.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.EdgeCactus.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.cactus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Hexagons.exact_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusExtremality.cactus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusExtremality.block_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusExtremality.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusExtremality.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusExtremality.identified_hexagons' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lake build and axiom inspection exited 0
+2026-12-13T08:48:32+00:00

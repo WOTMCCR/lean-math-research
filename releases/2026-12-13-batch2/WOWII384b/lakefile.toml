@@ -1,0 +1,57 @@
+name = "wowii_triangle_spectrum"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[lean_lib]]
+name = "TriangleDomain"
+
+[[lean_lib]]
+name = "RandomSelection"
+
+[[lean_lib]]
+name = "TriangleBound"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "PairCount"
+
+[[lean_lib]]
+name = "Layout"
+
+[[lean_lib]]
+name = "ClusterGraph"
+
+[[lean_lib]]
+name = "Progressions"
+
+[[lean_lib]]
+name = "OrderedCounts"
+
+[[lean_lib]]
+name = "Distinct"
+
+[[lean_lib]]
+name = "TwoDom"
+
+[[lean_lib]]
+name = "Cubic"
+
+[[lean_lib]]
+name = "Padded"
+
+[[lean_lib]]
+name = "Axioms"

@@ -1,0 +1,27 @@
+2026-12-13T15:13:04Z
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: parse done: 8811 fold records — 8803 declarations after the 8 built-in prelude records (7 stream copies of prelude records dropped) t=0.974s (parse 0.974s)
+con-ron: install 0/8811 basis t=0.975s
+con-ron: install 1000/8811 thm Nat.dvd_refl t=20.497s
+con-ron: install 2000/8811 thm Set.instDistribLattice._proof_11 t=21.230s
+con-ron: install 3000/8811 thm Bool.and_eq_true_iff t=21.857s
+con-ron: install 4000/8811 thm inf_le_of_right_le t=24.085s
+con-ron: install 5000/8811 thm Finset.coe_subset t=24.258s
+con-ron: install 6000/8811 thm Multiset.foldl_cons t=26.361s
+con-ron: install 7000/8811 thm Multiset.rel_cons_left t=26.577s
+con-ron: install 8000/8811 thm Lean.Grind.CommRing.instBEqPoly.beq.eq_2 t=26.719s
+con-ron: install done: 8811/8811 declarations installed, 8455 checks pending t=44.041s (install 43.067s)
+con-ron: check 1000/8455 theorem Lean.Omega.IntList.dot_nil_right t=45.196s
+con-ron: check 2000/8455 definition Lean.Data.AC.insert.match_1 t=45.807s
+con-ron: check 3000/8455 theorem Std.instLawfulOrderMinOfIsLinearPreorderOfLawfulOrderLeftLeaningMin t=47.595s
+con-ron: check 4000/8455 theorem _private.Init.Data.List.Perm.0.List.Perm.pmap._simp_1_2 t=49.170s
+con-ron: check 5000/8455 theorem CGap.Block.closed t=51.720s
+con-ron: check 6000/8455 definition iInf t=54.421s
+con-ron: check 7000/8455 theorem CGap.Ring.root_filter t=62.113s
+con-ron: check 8000/8455 theorem Int.natAbs_pos t=66.923s
+con-ron: check done: 8455/8455 t=79.405s (check 35.364s)
+con-ron: done: parse 0.974s, install 43.067s, check 35.364s, 1 worker t=79.406s
+con-ron: accepted 8780 declarations (--verified)
+direct-con-ron exit=0
+2026-12-13T15:14:23Z

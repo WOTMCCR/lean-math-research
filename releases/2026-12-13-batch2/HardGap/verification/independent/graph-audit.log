@@ -1,0 +1,9 @@
+same n=3,r=2 [] w,g,a 1 308 306 degree multiset [(1, 204), (3, 229), (4, 2), (9, 3), (13, 2), (68, 1)]
+same n=3,r=2 [(0, 1), (0, 2)] w,g,a 2 307 306 degree multiset [(1, 204), (3, 229), (4, 2), (9, 3), (13, 2), (68, 1)]
+same n=3,r=2 [(0, 1), (0, 2), (1, 2)] w,g,a 3 306 306 degree multiset [(1, 204), (3, 229), (4, 2), (9, 3), (13, 2), (68, 1)]
+binary threshold outside [0,n] checked separately; no giant graph instantiated
+clique reductions 82
+full independent graph optima 177
+order-only padded profiles 41
+rank>=3 genuinely not 2-degenerate 2
+PASS

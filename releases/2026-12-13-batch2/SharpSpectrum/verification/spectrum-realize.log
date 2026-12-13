@@ -1,0 +1,8 @@
+2026-12-13T10:13:56+00:00
+Python 3.12.16
+ce3b5e075396b4f992b437ae963fa95e16259e23e2f159a96013df200281c982  checks/realize.py
++ python3 checks/realize.py
+Full small profile grid, followed by direct witness optimization: 59278 multisets, 11 positive
+Host degree partitions, ranks, extension lengths: 2931 witnesses structurally checked; n<=14 optimized
+PASS: rank formula and maximum through order 1024
+2026-12-13T10:13:57+00:00

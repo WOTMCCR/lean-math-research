@@ -1,0 +1,39 @@
+Observed 2026-12-13 UTC (Linux x86-64, prebuilt dependency cache); first export attempt omitted kernel primitives. Corrected replay below.
+$ lake comparator --config "$STAGE/local.json"    # source mode, private staging
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+Troubleshooting only: initial selected-declaration export omitted primitive declarations and returned code 1.
+error: Const not found in challenge 'semiOutParam'
+Corrected using the complete targets of Lake.CLI.Check.compareIt; comparator.json has no definition holes.
+$ leanexport {Challenge,Solution} -- [exact vector below]
+Quot Quot.mk Quot.lift Quot.ind TriangleDistinctExtremal.triangle_distinct_upper TriangleDistinctExtremal.triangle_distinct_lower TriangleDistinctExtremal.defect_cube TriangleDistinctExtremal.linear_bound TriangleDistinctExtremal.large_spectrum propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+406c1e8fe33479dadce9157b08b758acc50e276c86f85593ca60182ecd47b5cb  Challenge.ndjson
+80f93d37d2ebfc14da20f5611dd2bd59de8cb3dfff37711789c7812f280e7a75  Solution.ndjson
+$ lake comparator --config "$STAGE/local.json" --challenge-from-export "$STAGE/Challenge.ndjson" --solution-from-export "$STAGE/Solution.ndjson"
+Running con-ron kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+con-ron kernel rejected the solution
+Running nanoda kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+nanoda kernel rejected the solution
+Running Lean default kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+error: con-ron exited with 1
+Lean default kernel rejected the solution
+exit 1
+The code path in Lake/CLI/Check.lean:verifyMatch runs compareAt and checkAxioms before invoking any kernel.
+Direct checker runs on the same verified Solution.ndjson, 2026-12-13 07:01:13 to 07:01:56 UTC (not a sandboxed pass):
+{"use_stdin": false, "export_file_path": "$STAGE/Solution.ndjson", "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"], "unpermitted_axiom_hard_error": true, "num_threads": 4, "nat_extension": true, "string_extension": true}
+$ leanchecker --from-export Solution.ndjson
+Lean default kernel accepts the solution
+exit 0
+$ con-ron Solution.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 10903 declarations (--verified)
+exit 0
+$ nanoda_bin nanoda.json
+exit 0
+No sandbox override used. The direct checks are not an end-to-end Palomar Comparator verdict.

@@ -1,5 +1,7 @@
 # Lean Mathematics Research
 
+**Research closeout:** [13 December 2026 closing batch](releases/2026-12-13-batch2) · exact results, scoped partial results and reproducible Lean proofs.
+
 Lean 4 proofs and counterexamples for public research problems in graph theory, combinatorics and number theory. Each result pairs a formal statement with a readable argument and a way to replay the proof.
 
 **Looking up a paper?** [Browse results by source, author or DOI](catalog/README.md) · [JSON catalog](catalog/proofs.json)

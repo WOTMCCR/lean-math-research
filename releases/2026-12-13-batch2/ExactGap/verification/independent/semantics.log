@@ -1,0 +1,21 @@
+Challenge/Solution six normalized exact headers matched; only deliberate Challenge holes.
+Comparator configuration: {'challenge_module': 'Challenge', 'solution_module': 'Solution', 'theorem_names': ['ExactGap.order_bound', 'ExactGap.order_maximum', 'ExactGap.sparsest_witness', 'ExactGap.fixed_budget_iff', 'ExactGap.minimal_graphs', 'ExactGap.marked_rigidity'], 'definition_names': [], 'permitted_axioms': ['propext', 'Classical.choice', 'Quot.sound'], 'enable_nanoda': True}
+Identical normalized declaration to pinned upstream in both copies: IsKDominating
+Identical normalized declaration to pinned upstream in both copies: kDominationNumber
+Identical normalized declaration to pinned upstream in both copies: degreeMultiset
+Identical normalized declaration to pinned upstream in both copies: annihilationNumber
+clean pinned dependency: mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+clean pinned dependency: plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+clean pinned dependency: LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+clean pinned dependency: importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+clean pinned dependency: proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+clean pinned dependency: aesop 75d936c7af167cc93fac0d31237682fc2204591d
+clean pinned dependency: Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+clean pinned dependency: batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+clean pinned dependency: Cli 2842b9871b04862f944c032e34052cb9448ccb71
+Exactly 66 named, distinct recorded axiom checks, no nonstandard axioms.
+PASS
+All 14 Gap*.lean copies match the independent TwoGap core byte for byte.
+PASS source inheritance
+All 26 O*.lean copies match independently rebuilt OrderGap, and trusted finite tactics are standard decide +kernel in EPad and ESmall only.
+PASS complete inheritance

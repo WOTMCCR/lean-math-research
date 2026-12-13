@@ -1,0 +1,31 @@
+# Verification record
+
+**Private research only.** This package has exact Lean proofs, two fresh transitive Lean kernel replays, separate three-kernel checks of the same export, and an independent automated mathematical/source review. **The protected end-to-end Comparator did not pass in this environment.** No registry or upstream submission was made.
+
+## Scope and reproducibility
+
+* Audited proof revision: e0ebca21a8f1df3e3265236a2c82cde2b01dd0b5, project OrderGap. Added documentation and receipts do not change Lean source, build configuration, dependency lock or comparator.json. Check [the audited hashes](verification/independent/source-sha256.txt) against files here.
+* Lean 4.35.0-rc2 at 11acb17ec6b07a8f9e9173e6845197929540936b, Linux x86-64. Mathlib at 065356127b1dc0016f66b7283ce0ce2c4055aa55. [Separate Lake build](verification/ordergap-lake-build.log) verifies the nine dependency source heads, then builds Challenge, Solution and Axioms with empty project outputs and a local dependency cache. It exited 0 on 13 December 2026 at 13:41:51 UTC.
+* [Source alignment](verification/ordergap-align.log) checks that all five declarations have byte-identical statement text. The Challenge alone has five theorem placeholders. The four exact invariant definitions and one decision instance match the pinned upstream bodies on both sides. No placeholder, native decision oracle, unsafe declaration, custom axiom or Challenge import was found on the proof side.
+* [Primary strict rebuild and replay](verification/ordergap-replay-full.log): 43 modules, warnings fatal except in Challenge; 37 actual axiom lists, all subsets of propext, Classical.choice and Quot.sound. The five endpoints use just these three. Whole-import replay by leanchecker --fresh Solution exited 0 at 13:51:36 UTC. Fresh kernel replay is not the same as rebuilding Mathlib sources.
+* [Independent automated report](verification/independent/review-final.md), SHA-256 32b30503da0890866b7091ca99a073d7dfbde819436180eaa16ef859489f0281. The reviewer independently [matched the statements and axiom sets](verification/independent/semantics.log), [tested the marked packing, charged reductions and three joint budgets](verification/independent/marked-and-budget.log), and [rebuilt the 43 modules and replayed the whole import closure](verification/independent/rebuild.log) with exit 0 at 13:51:36 UTC. All 31 entries in the original independent manifest (SHA-256 9e91cc7ea475a1c349d64ee72bed0b8f21c49930251c2e39c4c97a3a0e091815) were verified before packaging. Only a portable subset of these files is bundled; [its checksums](verification/independent/SHA256SUMS) are taken without modifying the files. The two large exports are reproducible, not bundled.
+
+## Comparator and direct checks
+
+Independent and primary exports agree exactly.
+
+| Export | Bytes | SHA-256 |
+|---|---:|---|
+| Challenge.ndjson | 24,868,512 | b1ab1a79fcf879b49fc45d61259c2e3e3509f6bd1074ed2df8f1941db6e0cde4 |
+| Solution.ndjson | 53,506,217 | f79e50fbdd336df17c001ad3e50148e820061fcd77c58e3ba29ebd4b23360421 |
+
+1. [Static checks](verification/ordergap-static.log) passed for the exported target types and permitted proof dependencies, using Lake.Check.compareAt and Lake.Check.checkAxioms in the pinned Linux library. The [independent static check](verification/independent/static-comparator-core.log) also passed.
+2. Six [negative controls](verification/ordergap-controls.log) separately changed the upper additive constant, one side of the edge budget equivalence, the capacity premise, 2-domination predicate, annihilation predicate, or whitelist for classical choice. All six were rejected for the intended reason.
+3. **Direct kernels:** Lean default, con-ron in verified mode with one job (9,088 declarations accepted), and NanoDa all exited 0 on the same solution export. See [commands and results](verification/ordergap-replay-full.log). The independent direct receipts are [Lean](verification/independent/direct-lean-export.log), [con-ron](verification/independent/direct-con-ron.log), and [NanoDa](verification/independent/direct-nanoda.log).
+4. **Protected path blocked:** the [source-mode attempt](verification/ordergap-source-comparator.log) stopped at dependency resolution when bubblewrap could not create /root on a read-only filesystem. The [export-mode attempt](verification/ordergap-replay-full.log) exited 1; bubblewrap was denied a NETLINK_ROUTE socket before isolated checkers could run. The [independent command](verification/independent/official-export-comparator.log) encountered the same restriction. The command's rejection text refers to failed isolated launches. No sandbox was weakened. A compatible protected host and the owner's authorization are still needed before any public submission.
+
+## Supplementary evidence
+
+The primary [small graph screen](verification/ordergap-graphs.log) covered 11,988,768 connected graphs of orders 8 through 10. A separate automated reviewer tested [orders 2–7](verification/independent/marked-and-budget.log), [orders 8–10 and the relevant caps](verification/independent/order-finite.log); see the independent report for exact scopes. These are diagnostics, not dependencies of Lean or evidence of novelty. One tested stronger simplification, $4q\ge2h+t$, has explicit failures; it is not used. The [marked exploratory table](verification/ordergap-marked.log) records near-extremal counts at orders 8 and 9 for positive initial weight; columns are $n,m$, number marked, potential, number of cases, first graph6 witness and bitmask. It uses the stricter trial rule of at most one selected neighbor for **all** unmarked vertices, including degrees above three. This is a diagnostic search, not a general lemma. [Draft metadata](verification/ordergap-metadata.log) was checked against v0.4.schema.json (SHA-256 25ff6b25ca4511635aff4443cf20480c15e59dddf19591c730950b442ea54fce), arxiv-codes.json (3b339cf140a914c50bab39b1c44df2437ce3984bd09bb2150fcb0edd60eda776) and msc.json (b4de69f1f562da01e0f4580cecc0ab36098f5297bb7cdd669c8ec3b0d3606060). The [registry index screen](verification/ordergap-palomar.log), revision 2642, and [literature notes](SOURCES.md) are bounded checks, not proof of novelty.
+
+See [offline commands and module map](README.md).

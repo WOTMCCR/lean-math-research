@@ -521,6 +521,477 @@
           ]
         }
       ]
+    },
+    {
+      "path": "releases/2026-12-13-batch2/CactusEquality",
+      "problem": "CactusEquality",
+      "title": "Sharp cacti and block graphs",
+      "theorems": [
+        "CactusExtremality.cactus",
+        "CactusExtremality.block_graph",
+        "CactusExtremality.triangle",
+        "CactusExtremality.criterion",
+        "CactusExtremality.identified_hexagons"
+      ],
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "claim": "Cactus and block graph equality, published Problems 5.1 and 5.2.",
+      "scope": "Builds on WOWII298. Answers 5.1/5.2, not two separate discoveries from the later generalization. Do not impute the draft example issue to the published article.",
+      "aliases": [
+        "sharp graphs",
+        "total-domination equality graphs"
+      ],
+      "sources": [
+        {
+          "role": "problem",
+          "title": "Relating the total domination number and the annihilation number of cactus graphs and block graphs",
+          "url": "https://doi.org/10.26493/1855-3974.1378.11d",
+          "authors": [
+            "Csilla Bujtás",
+            "Marko Jakovac"
+          ],
+          "ids": [
+            "10.26493/1855-3974.1378.11d",
+            "Problems 5.1 and 5.2"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "releases/2026-12-13-batch2/CactusGap",
+      "problem": "CactusGap",
+      "title": "Which cacti satisfy the additive-one bound?",
+      "theorems": [
+        "CactusGap.reduce",
+        "CactusGap.class_51",
+        "CactusGap.class_53",
+        "CactusGap.score",
+        "CactusGap.excess",
+        "CactusGap.rare_bound",
+        "CactusGap.rare_sharp"
+      ],
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "claim": "Yue et al. 5.1, 5.3 for cacti: charged-color reduction decides ordinary 2-domination vs annihilation inequality and equality; sharp 1+floor(B/3) bound counting only qualifying cycles.",
+      "scope": "Repaired coalesced-definition core only. Connected cacti n>=2 only, not general 5.2 or general 5.3. Same paper already has a matching family for B not divisible by three.",
+      "aliases": [
+        "two-domination gap",
+        "2-domination annihilation",
+        "square-chain counterexamples",
+        "cactus graphs",
+        "hot cycles",
+        "rare cycles",
+        "Problem 5.1",
+        "Problem 5.3"
+      ],
+      "sources": [
+        {
+          "role": "problem",
+          "title": "The annihilation number does not bound the 2-domination number from the above",
+          "url": "https://arxiv.org/abs/1904.12141",
+          "authors": [
+            "Jun Yue",
+            "Shizhen Zhang",
+            "Yiping Zhu",
+            "Sandi Klavžar",
+            "Yongtang Shi"
+          ],
+          "ids": [
+            "arXiv:1904.12141",
+            "10.1016/j.disc.2019.111707"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "releases/2026-12-13-batch2/CoverGap",
+      "problem": "CoverGap",
+      "title": "High girth and identical neighborhood messages do not determine the gap",
+      "theorems": [
+        "CoverGap.capacity",
+        "CoverGap.transfer",
+        "CoverGap.recognition",
+        "CoverGap.shape",
+        "CoverGap.indistinguishable",
+        "CoverGap.girth"
+      ],
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "claim": "Exact independence transfer, girth and all-round anonymous-state invariance under permutation changes, jointly on bipartite graphs with degree set contained in {1,3}, connected when the source is. The report derives reductions with girth at least U^(1−ε) for any fixed rational 0<ε<1 and long consecutive intervals.",
+      "scope": "Combines sparse and anonymous mechanisms. Lean checks the six finite transformations; the source preprocessing, integer-growth and NP/DP consequences and the concrete interval families are ordinary mathematical deductions. No planarity, higher-dimensional WL or general structural classification claim.",
+      "aliases": [
+        "1-WL",
+        "color refinement",
+        "high girth",
+        "large girth",
+        "anonymous message passing",
+        "perfect matching cover",
+        "degrees 1 and 3"
+      ],
+      "sources": [
+        {
+          "role": "problem",
+          "title": "The annihilation number does not bound the 2-domination number from the above",
+          "url": "https://arxiv.org/pdf/1904.12141#page=13",
+          "authors": [
+            "Jun Yue",
+            "Shizhen Zhang",
+            "Yiping Zhu",
+            "Sandi Klavžar",
+            "Yongtang Shi"
+          ],
+          "ids": [
+            "arXiv:1904.12141",
+            "10.1016/j.disc.2019.111707"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "releases/2026-12-13-batch2/ExactGap",
+      "problem": "ExactGap",
+      "title": "ExactGap: how one extra vertex can destroy a gap",
+      "theorems": [
+        "ExactGap.order_bound",
+        "ExactGap.order_maximum",
+        "ExactGap.sparsest_witness",
+        "ExactGap.fixed_budget_iff",
+        "ExactGap.minimal_graphs",
+        "ExactGap.marked_rigidity"
+      ],
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "claim": "Positive gap spectrum at exact order; maximum floor((n+16)/18) minus one at 21,39,57,...; minimum edge and rank costs; classification at minimum order.",
+      "scope": "Stronger fixed-order extension of TwoGap and OrderGap. Minimum-order classification for r>=1 does not classify all graphs at other orders or answer all of Yue et al.",
+      "aliases": [
+        "two-domination gap",
+        "2-domination annihilation",
+        "square-chain counterexamples",
+        "fixed order",
+        "exact maximum at n vertices",
+        "minimum cyclomatic number",
+        "four-cycle bridge trees"
+      ],
+      "sources": [
+        {
+          "role": "problem",
+          "title": "The annihilation number does not bound the 2-domination number from the above",
+          "url": "https://arxiv.org/abs/1904.12141",
+          "authors": [
+            "Jun Yue",
+            "Shizhen Zhang",
+            "Yiping Zhu",
+            "Sandi Klavžar",
+            "Yongtang Shi"
+          ],
+          "ids": [
+            "arXiv:1904.12141",
+            "10.1016/j.disc.2019.111707"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "releases/2026-12-13-batch2/HardGap",
+      "problem": "HardGap",
+      "title": "Annihilation is easy to compute. Is comparing 2-domination to it easy?",
+      "theorems": [
+        "HardGap.transfer",
+        "HardGap.recognition",
+        "HardGap.shape",
+        "HardGap.coding",
+        "HardGap.common_profile",
+        "HardGap.from_clique"
+      ],
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "claim": "Hitting-set and exact Clique recognition transfer for ordinary 2-domination vs annihilation in connected bipartite 2-degenerate radius-at-most-four graphs with a common output degree profile.",
+      "scope": "Recognition obstruction for Yue 5.2 and the general question following 5.3, not a structural characterization. NP/DP-completeness uses standard source theorems and polynomial-time accounting in the report, beyond the formalized finite reduction.",
+      "aliases": [
+        "same degree multiset",
+        "hitting set reduction",
+        "exact clique",
+        "NP-completeness",
+        "DP-completeness"
+      ],
+      "sources": [
+        {
+          "role": "problem",
+          "title": "The annihilation number does not bound the 2-domination number from the above",
+          "url": "https://arxiv.org/pdf/1904.12141#page=13",
+          "authors": [
+            "Jun Yue",
+            "Shizhen Zhang",
+            "Yiping Zhu",
+            "Sandi Klavžar",
+            "Yongtang Shi"
+          ],
+          "ids": [
+            "arXiv:1904.12141",
+            "10.1016/j.disc.2019.111707"
+          ]
+        },
+        {
+          "title": "The Complexity of Facets (and Some Facets of Complexity)",
+          "url": "https://doi.org/10.1016/0022-0000(84)90068-0",
+          "ids": [],
+          "authors": [
+            "Christos H. Papadimitriou",
+            "Mihalis Yannakakis"
+          ],
+          "role": "related"
+        }
+      ]
+    },
+    {
+      "path": "releases/2026-12-13-batch2/OrderGap",
+      "problem": "OrderGap",
+      "title": "OrderGap: three simultaneous minima for ordinary 2-domination minus annihilation",
+      "theorems": [
+        "TwoGapOrder.order_bound",
+        "TwoGapOrder.minimum_parameters",
+        "TwoGapOrder.joint_attainment",
+        "TwoGapOrder.budget_iff",
+        "TwoGapOrder.critical_capacity"
+      ],
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "claim": "For gap >=r+1, joint minima 18r+2 vertices, 21r+1 edges and rank 3r are attained together; exact upper-budget criterion.",
+      "scope": "Extends TwoGap. Upper budgets, not a fixed-order result. r=1 yields the smallest counterexample, not the first disproof.",
+      "aliases": [
+        "two-domination gap",
+        "2-domination annihilation",
+        "square-chain counterexamples",
+        "smallest counterexample",
+        "order size and rank budgets"
+      ],
+      "sources": [
+        {
+          "role": "problem",
+          "title": "The annihilation number does not bound the 2-domination number from the above",
+          "url": "https://arxiv.org/abs/1904.12141",
+          "authors": [
+            "Jun Yue",
+            "Shizhen Zhang",
+            "Yiping Zhu",
+            "Sandi Klavžar",
+            "Yongtang Shi"
+          ],
+          "ids": [
+            "arXiv:1904.12141",
+            "10.1016/j.disc.2019.111707"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "releases/2026-12-13-batch2/RefineGap",
+      "problem": "RefineGap",
+      "title": "Three different answers on graphs that look identical to color refinement",
+      "theorems": [
+        "RefineGap.coding",
+        "RefineGap.balance",
+        "RefineGap.shape",
+        "RefineGap.recognition",
+        "RefineGap.indistinguishable",
+        "RefineGap.interval"
+      ],
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "claim": "Exact balanced CLIQUE transfer and all-round anonymous multiset invariance on connected bipartite 2-degenerate radius-at-most-four graphs. One class of order 375s+24 realizes every ordinary 2-domination minus annihilation gap from 1−s to 1+s.",
+      "scope": "Strengthens the fixed-profile construction of HardGap. No higher-order or uniquely labeled message model. The full parametric interval is Lean-checked; the complexity classes, preliminary padding and estimation implications are separate mathematical consequences.",
+      "aliases": [
+        "1-WL",
+        "color refinement",
+        "equitable quotient",
+        "anonymous message passing",
+        "tree homomorphism counts"
+      ],
+      "sources": [
+        {
+          "role": "problem",
+          "title": "The annihilation number does not bound the 2-domination number from the above",
+          "url": "https://arxiv.org/pdf/1904.12141#page=13",
+          "authors": [
+            "Jun Yue",
+            "Shizhen Zhang",
+            "Yiping Zhu",
+            "Sandi Klavžar",
+            "Yongtang Shi"
+          ],
+          "ids": [
+            "arXiv:1904.12141",
+            "10.1016/j.disc.2019.111707"
+          ]
+        },
+        {
+          "title": "Lovász Meets Weisfeiler and Leman",
+          "url": "https://arxiv.org/abs/1802.08876",
+          "ids": [
+            "arXiv:1802.08876"
+          ],
+          "authors": [
+            "Holger Dell",
+            "Martin Grohe",
+            "Gaurav Rattan"
+          ],
+          "role": "related"
+        }
+      ]
+    },
+    {
+      "path": "releases/2026-12-13-batch2/SharpSpectrum",
+      "problem": "SharpSpectrum",
+      "title": "Which degree sequences admit equality?",
+      "theorems": [
+        "SharpSpectrum.degree_sequence",
+        "SharpSpectrum.parameters",
+        "SharpSpectrum.sizes",
+        "SharpSpectrum.maximum",
+        "SharpSpectrum.wowii299"
+      ],
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "claim": "Exact existential degree-multiset, size and order spectra; maximum edge count; WOW II #299 corollary.",
+      "scope": "Extends SharpAll. Not graph recognition from degrees. #299 is a short corollary, not a separate major result. No enumeration or asymptotic claims.",
+      "aliases": [
+        "sharp graphs",
+        "total-domination equality graphs",
+        "degree multiset",
+        "maximum edges",
+        "WOW II #299"
+      ],
+      "sources": [
+        {
+          "role": "problem",
+          "title": "Relating the total domination number and the annihilation number of cactus graphs and block graphs",
+          "url": "https://doi.org/10.26493/1855-3974.1378.11d",
+          "authors": [
+            "Csilla Bujtás",
+            "Marko Jakovac"
+          ],
+          "ids": [
+            "10.26493/1855-3974.1378.11d",
+            "Problems 5.1 and 5.2"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "releases/2026-12-13-batch2/SparseGap",
+      "problem": "SparseGap",
+      "title": "Two domination tests remain hard even with very long cycles",
+      "theorems": [
+        "SparseGap.capacity",
+        "SparseGap.transfer",
+        "SparseGap.recognition",
+        "SparseGap.shape",
+        "SparseGap.common_profile",
+        "SparseGap.girth"
+      ],
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "claim": "Exact independence transfer and long-girth comparison tests in connected bipartite graphs of degrees one and three. The threshold reduction also allows planarity.",
+      "scope": "Recognition barrier, not structural classification. Lean proves the finite board, multiplicities and 6R-2 induced minimum-degree bound. Planarity, size-dependent stride and complexity deductions are mathematical corollaries in the report.",
+      "aliases": [
+        "dissociation sets",
+        "high girth",
+        "bipartite graphs",
+        "subcubic",
+        "degrees 1 and 3",
+        "complexity"
+      ],
+      "sources": [
+        {
+          "role": "problem",
+          "title": "The annihilation number does not bound the 2-domination number from the above",
+          "url": "https://arxiv.org/pdf/1904.12141#page=13",
+          "authors": [
+            "Jun Yue",
+            "Shizhen Zhang",
+            "Yiping Zhu",
+            "Sandi Klavžar",
+            "Yongtang Shi"
+          ],
+          "ids": [
+            "arXiv:1904.12141",
+            "10.1016/j.disc.2019.111707"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "releases/2026-12-13-batch2/TwoGap",
+      "problem": "TwoGap",
+      "title": "TwoGap: the exact gap at every cycle rank",
+      "theorems": [
+        "TwoDomination.cyclomatic_bound",
+        "TwoDomination.attainment",
+        "TwoDomination.degree_cap",
+        "TwoDomination.leaf_edge",
+        "TwoDomination.cutoff_refinement"
+      ],
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "claim": "At every specified cycle rank c, exact maximum of ordinary 2-domination minus annihilation: 1+floor(c/3).",
+      "scope": "Not total domination. Yue et al. already refuted the +1 conjecture; slope 1/3 known as lower bound. Does not classify equality graphs.",
+      "aliases": [
+        "two-domination gap",
+        "2-domination annihilation",
+        "square-chain counterexamples",
+        "fixed cycle rank",
+        "cyclomatic number"
+      ],
+      "sources": [
+        {
+          "role": "problem",
+          "title": "The annihilation number does not bound the 2-domination number from the above",
+          "url": "https://arxiv.org/abs/1904.12141",
+          "authors": [
+            "Jun Yue",
+            "Shizhen Zhang",
+            "Yiping Zhu",
+            "Sandi Klavžar",
+            "Yongtang Shi"
+          ],
+          "ids": [
+            "arXiv:1904.12141",
+            "10.1016/j.disc.2019.111707"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "releases/2026-12-13-batch2/WOWII384b",
+      "problem": "WOWII384b",
+      "title": "Sharp order of growth for 2-domination in triangle-distinct graphs",
+      "theorems": [
+        "TriangleDistinctExtremal.triangle_distinct_upper",
+        "TriangleDistinctExtremal.triangle_distinct_lower",
+        "TriangleDistinctExtremal.defect_cube",
+        "TriangleDistinctExtremal.linear_bound",
+        "TriangleDistinctExtremal.large_spectrum"
+      ],
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "claim": "Sharp growth Theta(n^(2/3)) of maximum ordinary 2-domination in connected triangle-distinct graphs, with witnesses at each n>=1621. Partial result for the original question only: spectrum >=60 or even >=56.",
+      "scope": "Do not call it a complete solution of #384b. Older sampling/alteration predates this proof. Source-only archive; independent evidence separately indexed.",
+      "aliases": [
+        "triangle spectrum",
+        "K3-irregular",
+        "triangle-distinct",
+        "2-domination extremal exponent"
+      ],
+      "sources": [
+        {
+          "role": "problem",
+          "title": "Written on the Wall II: #384b",
+          "url": "https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/WrittenOnTheWallII/GraphConjecture384b/",
+          "authors": [],
+          "ids": [
+            "WOW II #384b"
+          ]
+        },
+        {
+          "title": "Triangle-degree and triangle-distinct graphs",
+          "url": "https://arxiv.org/abs/2308.10978",
+          "ids": [
+            "10.1016/j.disc.2023.113695",
+            "arXiv:2308.10978"
+          ],
+          "authors": [],
+          "role": "related"
+        }
+      ]
     }
   ]
 }

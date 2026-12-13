@@ -1,0 +1,184 @@
+2026-12-13T16:27:51Z
+EXACT COMMIT 904bb9f627bdfdce2906a7ad8490d17427e92dc6
+545b994d81692d1b81ba3276c14a63f80b63f851d83b05eed889c1f17d477804  Axioms.lean
+d94c45e56afbd0e2ad0c5f07d5a036844a2000ab94a69e194db1d6c0a4022119  Challenge.lean
+67806e024bc11af9035576c4cfc82e180bd53102b499d337ca66af659f00aaae  SAccount.lean
+35b26a8ce03d35dbcca31280a9bad72eb00f337c39b2767a2bc3dd146dc46a4b  SAnnihilate.lean
+cb2b1d5de45563227a16848f3ce7c3d8fc3809eec41a7b83d779ea30b4328e36  SComplete.lean
+2cc3f2739de10f8db2272f358af321ed654b431d58662c4f49ae64301c1beb1a  SConnect.lean
+e02e3bfb68b5ea604d64c3352aa9bea0de5ce1a42b54b9670433e0864b1e8def  SDiss.lean
+ead2ecc944aedda3c56973d6b0d16ca81b6a93068a43cd5be203c58c0b3a897f  SDomain.lean
+685049cd8de707d7f8fccded62b5e24a884fe0e7499a2b35acbefed63c380cd2  SGirth.lean
+e9cd3fc32da8184bb0a628d44f68c12a98255bf444da6e60136ab3dd2ef82e9f  SHigh.lean
+7a7e73d18f5fe5fb8d11677e5cf1b123437345b91e165162f61b86e06b7782be  SLift.lean
+014e278b1e4066fe22b87d851d879c642fd1513ed7aa22c94665536373d47cb6  SLocal.lean
+fc0cc17a17261decf53a59196022f0c8ed2cbc288ff16bed3af7f7c4f154514c  SPick.lean
+757a08a7cf03af13eeaa5de3f9783b76fc8fafbb0cb9b0efcc317322cab5e607  SPort.lean
+268a0e5a2531766e3d4e538db99894fc27ce78b1b12761fdb758ae93b122f1d9  SRing.lean
+e8a391d07f6310e8a25feabd212696977d194b3cced5ea58e123517e36d27718  SRows.lean
+a2c8f7897b8c9242bbcea3837a94dc19ccd5b7b360849613f788203dd1c37143  SScores.lean
+0cdb75ba879030f831f3618856c0f80cd43bff41b0c9a07259948b68b01f970c  SSegment.lean
+d77f002baec1950f79f9ff5bd52997d7cf21843907b11d665a6216efbe5f1a49  SSize.lean
+ba2b0c5119bd3e791160eb88cc0ffab2fa99114573a8f4b8df087c4c89fb2e2c  SWords.lean
+0ff243a2b6416bd6a6073b2c5eb39fa9d4aa2230fb3087ce55db62629a599454  Solution.lean
+8e75b25e2968f0e154a5263f609476a44951eb7abf242022790b744a572a8bf6  lakefile.toml
+d4ddfb40e4f8263339f001b8395cb96133394c6df1db1937fb51fe4e19810419  comparator.json
+36724a565135d205bcfc50ff259ecf7a6153fdb443bea2eb43fcef4e29db3dbe  lake-manifest.json
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a  lean-toolchain
+cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  LICENSE
+f9805b03bb947c4aa4bf568fd9d526565855e375af076b6234b1a3cecede5429  scripts/align.py
+b75dc028559d638f4930cb232a1a7777a59c138b70d6acbf0d0aa63306b4c4c6  scripts/comparator_core.py
+fac7d6fcbb5c4dab47e36a18e60fb19930cb6044b390489e1a00cca1f76d6b4b  scripts/controls.py
+30aa56ddaa632e1ed00118f708752def8b2507c0f7b310e533da4f85386c7668  scripts/metadata.py
+6412cedbee138882bd035658b2632480cd20dcb856f41f3d98c2758fef557511  scripts/registry.py
+820f870037276749c14f21a335c972cadeea71c5420c201a8641126e8b6de38e  scripts/replay.py
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+Build Challenge at 2026-12-13T16:28:03Z
+Challenge.lean:197:8: warning: declaration uses `sorry`
+Challenge.lean:203:8: warning: declaration uses `sorry`
+Challenge.lean:211:8: warning: declaration uses `sorry`
+Challenge.lean:218:8: warning: declaration uses `sorry`
+Challenge.lean:226:8: warning: declaration uses `sorry`
+Challenge.lean:233:8: warning: declaration uses `sorry`
+Build SDomain at 2026-12-13T16:28:13Z
+Build SLocal at 2026-12-13T16:28:21Z
+Build SWords at 2026-12-13T16:28:28Z
+Build SRows at 2026-12-13T16:28:33Z
+Build SScores at 2026-12-13T16:29:02Z
+Build SComplete at 2026-12-13T16:29:08Z
+Build SConnect at 2026-12-13T16:29:13Z
+Build SHigh at 2026-12-13T16:29:17Z
+Build SSegment at 2026-12-13T16:29:20Z
+Build SSize at 2026-12-13T16:29:28Z
+Build SAccount at 2026-12-13T16:29:40Z
+Build SAnnihilate at 2026-12-13T16:29:49Z
+Build SLift at 2026-12-13T16:29:54Z
+Build SPick at 2026-12-13T16:29:59Z
+Build SPort at 2026-12-13T16:30:07Z
+Build SRing at 2026-12-13T16:30:15Z
+Build SDiss at 2026-12-13T16:30:19Z
+Build SGirth at 2026-12-13T16:30:24Z
+Build Solution at 2026-12-13T16:30:28Z
+Build Axioms at 2026-12-13T16:30:32Z
+'SparseGap.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseGap.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseGap.recognition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseGap.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseGap.common_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseGap.girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.separate' depends on axioms: [propext, Quot.sound]
+'SG.slot_start' depends on axioms: [propext, Quot.sound]
+'SG.slot_finish' depends on axioms: [propext, Quot.sound]
+'SG.start_inj' depends on axioms: [propext, Quot.sound]
+'SG.finish_inj' depends on axioms: [propext, Quot.sound]
+'SG.start_end' depends on axioms: [propext, Quot.sound]
+'SG.determined' depends on axioms: [propext]
+'SG.next_unique' depends on axioms: [propext]
+'SG.prev_unique' depends on axioms: [propext, Quot.sound]
+'SG.step_parity' depends on axioms: [propext, Quot.sound]
+'SG.step_no_reverse' depends on axioms: [propext, Quot.sound]
+'SG.arc_parity' depends on axioms: [propext, Quot.sound]
+'SG.inside_out' depends on axioms: [propext, Quot.sound]
+'SG.reverse_forbidden' depends on axioms: [propext, Quot.sound]
+'SG.adjacent' depends on axioms: [propext, Quot.sound]
+'SG.colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.row_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.row_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.link_unique' depends on axioms: [propext, Quot.sound]
+'SG.partition_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.subcubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.path_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.ring_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.crossed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.card_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.card_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.trio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.duo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.exact_trios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.path_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.path_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.path_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.ring_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.occ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.occ_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.occ_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.no_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.line_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.hoop_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.hoop_back' depends on axioms: [propext, Quot.sound]
+'SG.hoop_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.split_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.filled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.independent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.independent_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.line_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.linear_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.selected_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.picked_diss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.bit_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.lscore_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.hscore_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.count_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.diss_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.tot_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.deg_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.deg_tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.m_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.lift_reach' does not depend on any axioms
+'SG.lift_chain' depends on axioms: [propext, Quot.sound]
+'SG.along' depends on axioms: [propext, Quot.sound]
+'SG.around' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.link_reach' depends on axioms: [propext, Quot.sound]
+'SG.lift_edge' depends on axioms: [propext, Quot.sound]
+'SG.lift_input' depends on axioms: [propext, Quot.sound]
+'SG.lift_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.core_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.full_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.full_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.annihilation_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.bag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.exact_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.all_tips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.lift_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.lift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.exact_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.count_degs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.leaf_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.count_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.same_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.balance' depends on axioms: [propext, Quot.sound]
+'SG.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.one_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.two_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.long_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.top_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.top_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.any_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.native_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.native_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.far_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.no_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.no_tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SG.high_girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 21 exact modules rebuilt
+2026-12-13T16:30:37Z
+Fresh transitive Lean kernel replay:
+replaying Solution with --fresh
+Kernel fresh exit=0
+2026-12-13T16:46:23Z

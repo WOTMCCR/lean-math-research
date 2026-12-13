@@ -1,0 +1,146 @@
+version: v0.4
+project:
+  name: Ordinary 2-domination versus annihilation at high girth and degrees one or three
+  description: An exact reduction on path and cycle boards completed by leaves. The report derives complexity
+    consequences for connected, bipartite graphs of very large girth and a planar threshold variant.
+  authors:
+  - CCR (WOTMCCR)
+  responsible_maintainers:
+  - CCR (WOTMCCR)
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C69
+  - 05C85
+  - 68Q25
+sources:
+- title: Ordinary 2-domination versus annihilation at high girth and degrees one or three
+  type: original-proof
+  relationship: other
+  note: Quantitative recognition reductions, not a structural classification. No claim of absolute historical
+    priority.
+- title: The annihilation number does not bound the 2-domination number from the above
+  type: paper
+  id: arXiv:1904.12141
+  location: https://arxiv.org/pdf/1904.12141#page=13
+  authors:
+  - Jun Yue
+  - Shizhen Zhang
+  - Yiping Zhu
+  - Sandi Klavžar
+  - Yongtang Shi
+  relationship: background
+  note: 'Question source: Section 5, Problem 5.2 and the general question following Problem 5.3. Section 2 already uses decorated
+    squares.'
+  author_endorsement: not-contacted
+- title: Reducibility among Combinatorial Problems
+  type: paper
+  id: https://doi.org/10.1007/978-1-4684-2001-2_9
+  location: https://doi.org/10.1007/978-1-4684-2001-2_9
+  authors:
+  - Richard M. Karp
+  relationship: background
+  note: NP-completeness of CLIQUE and NODE COVER.
+  author_endorsement: not-contacted
+- title: The Complexity of Facets (and Some Facets of Complexity)
+  type: paper
+  id: https://doi.org/10.1016/0022-0000(84)90068-0
+  location: https://doi.org/10.1016/0022-0000(84)90068-0
+  authors:
+  - Christos H. Papadimitriou
+  - Mihalis Yannakakis
+  relationship: background
+  note: 'Theorem 1: Exact Clique is DP-complete.'
+  author_endorsement: not-contacted
+- title: The Rectilinear Steiner Tree Problem is NP-Complete
+  type: paper
+  id: https://doi.org/10.1137/0132071
+  location: https://doi.org/10.1137/0132071
+  authors:
+  - M. R. Garey
+  - D. S. Johnson
+  relationship: background
+  note: Lemma 1, planar ordinary vertex cover in maximum degree three.
+  author_endorsement: not-contacted
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/tree/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjecturesForMathlib/Combinatorics/SimpleGraph
+  relationship: builds-on
+  note: The four invariant definitions in SDomain and Challenge reproduce the pinned Apache 2.0 sources. The
+    six reduction statements are not attributed to upstream.
+status:
+  scope: Six theorems in Solution.lean prove the finite transformations and graph properties. Machine complexity,
+    geometric embeddings, asymptotic power bounds, preliminary source padding, the auxiliary Python program
+    and historical priority are outside Lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: autonomous
+    models:
+    - OpenAI GPT-6.3 Astra
+    framework: Persistent research agent
+    tool_setup: Autonomous mathematical argument, primary-source triage, arithmetic diagnostics, Lean proof
+      development, traditional kernel replays and local Comparator checks.
+    cost:
+      wall_time: Proof core fixed at 16:18 UTC on 13 December 2026 within the multi-target research window
+        begun at 05:37 UTC, with interruption. Verification and packaging separate.
+      spend_usd: not tracked
+      hardware: Cloud Linux x86-64, pinned Lean and Mathlib dependency cache
+    prompting_notes: Autonomous mathematical research with primary-source checks, formal verification, and
+      no unsupported priority claims.
+  spend_usd: not tracked
+  notes: The human commissioned and scoped the research. The autonomous model selected the target, derived
+    the mathematical arguments, wrote the formalization and prose and ran the checks. Additional automated
+    mathematical reviewers tested the argument and recounted the source alignment. No human mathematical authorship
+    or human review of the proof is implied.
+fidelity:
+  divergences: Ordinary 2-domination requires two neighbors only outside the set. Degree multiplicities are
+    counted. Recognition complexity concerns rather than fully characterizes the classes asked for by Yue
+    et al. No polynomial-time structural classification follows.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Separate automated proof and statement review within the same research project
+  notes: Independent automated semantic, source, proof and finite-instance review. Not human peer review or
+    registry review.
+alignment:
+  namespace: SparseGap
+  statements:
+  - source: Report, Theorem 1
+    lean: SparseGap.capacity
+    module: Solution
+    status: proved
+    note: Core dissociation and counts.
+  - source: Report, Theorem 1
+    lean: SparseGap.transfer
+    module: Solution
+    status: proved
+    note: Transfer to the two invariants.
+  - source: Report, Theorem 1
+    lean: SparseGap.recognition
+    module: Solution
+    status: proved
+    note: Whole comparison reduction at calibrated t.
+  - source: Report, Theorem 2
+    lean: SparseGap.shape
+    module: Solution
+    status: proved
+    note: Structural restrictions and connectivity.
+  - source: Report, Theorem 2
+    lean: SparseGap.common_profile
+    module: Solution
+    status: proved
+    note: Exact common degree list.
+  - source: Report, Theorem 2
+    lean: SparseGap.girth
+    module: Solution
+    status: proved
+    note: Minimum size of induced subgraphs of minimum degree at least two.
+acknowledgements: Lean and Mathlib contributors, and the mathematical sources identified in SOURCES.md. The
+  proof is independent of the diagnostic scripts.

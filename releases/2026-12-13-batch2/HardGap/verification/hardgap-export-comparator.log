@@ -1,0 +1,16 @@
+2026-12-13T16:07:08+00:00
+lake comparator --config $TMP/hardgap-r2-source.json --challenge-from-export $WORK/Challenge.ndjson --solution-from-export $WORK/Solution.ndjson
+f0659557658c728b0b979c95fa76e7abcac1a36f1aae451b6ffc624061cb5854  Challenge.ndjson
+491f6e606234091e7b17b9172b02e7cec7b9d649f4bf7db594249b814949edf9  Solution.ndjson
+Running con-ron kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+con-ron kernel rejected the solution
+Running nanoda kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+nanoda kernel rejected the solution
+Running Lean default kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+error: con-ron exited with 1
+Lean default kernel rejected the solution
+exit 1
+2026-12-13T16:07:26+00:00

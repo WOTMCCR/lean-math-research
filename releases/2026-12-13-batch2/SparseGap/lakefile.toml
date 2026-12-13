@@ -1,0 +1,76 @@
+name = "sparse_gap"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+
+[[lean_lib]]
+name = "SDomain"
+
+[[lean_lib]]
+name = "SLocal"
+
+[[lean_lib]]
+name = "SRows"
+
+[[lean_lib]]
+name = "SSize"
+
+[[lean_lib]]
+name = "SWords"
+
+[[lean_lib]]
+name = "SScores"
+
+[[lean_lib]]
+name = "SHigh"
+
+[[lean_lib]]
+name = "SPick"
+
+[[lean_lib]]
+name = "SDiss"
+
+[[lean_lib]]
+name = "SComplete"
+
+[[lean_lib]]
+name = "SConnect"
+
+[[lean_lib]]
+name = "SAnnihilate"
+
+[[lean_lib]]
+name = "SLift"
+
+[[lean_lib]]
+name = "SAccount"
+
+[[lean_lib]]
+name = "SSegment"
+
+[[lean_lib]]
+name = "SRing"
+
+[[lean_lib]]
+name = "SPort"
+
+[[lean_lib]]
+name = "SGirth"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Axioms"
+
+[[lean_lib]]
+name = "Challenge"

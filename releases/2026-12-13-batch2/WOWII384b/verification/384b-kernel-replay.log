@@ -1,0 +1,31 @@
+2026-12-13T06:56:24Z
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+'TriangleSpectrum.alteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.spectrum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.large_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.adaptive_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.parametric_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.cubic_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.defect_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.triangle_distinct_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.Layout.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.Layout.triangle_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.Layout.γ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.triangle_distinct_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleDistinctExtremal.triangle_distinct_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleDistinctExtremal.triangle_distinct_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleDistinctExtremal.defect_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleDistinctExtremal.linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleDistinctExtremal.large_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Challenge.lean:46:8: warning: declaration uses `sorry`
+Challenge.lean:53:8: warning: declaration uses `sorry`
+Challenge.lean:61:8: warning: declaration uses `sorry`
+Challenge.lean:68:8: warning: declaration uses `sorry`
+Challenge.lean:76:8: warning: declaration uses `sorry`
+replaying Solution with --fresh
+
+real	5m12.451s
+user	5m8.310s
+sys	0m3.286s
+PASS: fresh kernel replay completed.
+2026-12-13T07:01:45Z

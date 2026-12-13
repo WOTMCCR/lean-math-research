@@ -1,0 +1,40 @@
+module
+import Solution
+
+#print axioms TwoGapOrder.order_bound
+#print axioms TwoGapOrder.minimum_parameters
+#print axioms TwoGapOrder.joint_attainment
+#print axioms TwoGapOrder.budget_iff
+#print axioms TwoGapOrder.critical_capacity
+#print axioms Gap.upper
+#print axioms Gap.Chain.complete
+#print axioms Gap.Chain.ann
+#print axioms Gap.Chain.lower
+#print axioms Gap.cap_bound
+#print axioms Gap.edge_bound
+#print axioms Gap.Order.half
+#print axioms Gap.Order.phi_choose
+#print axioms Gap.Order.Three.bridge
+#print axioms Gap.Order.Three.forced
+#print axioms Gap.Order.Three.selected_isolated
+#print axioms Gap.Order.Three.marker
+#print axioms Gap.Order.Three.near
+#print axioms Gap.Order.Three.bound
+#print axioms Gap.Order.Three.cut_bound
+#print axioms Gap.Order.Mid.IH.nonfree
+#print axioms Gap.Order.Mid.IH.labels
+#print axioms Gap.Order.Mid.IH.triangle
+#print axioms Gap.Order.Mid.IH.center
+#print axioms Gap.Order.Mid.Star.rebuild
+#print axioms Gap.Order.Mid.IH.finish
+#print axioms Gap.Order.Mid.bound
+#print axioms Gap.Order.high_d
+#print axioms Gap.Order.critical
+#print axioms Gap.Order.middle
+#print axioms Gap.Order.local_target
+#print axioms Gap.Order.cutoff
+#print axioms Gap.Order.upper
+#print axioms Gap.Order.cost
+#print axioms Gap.Order.realize
+#print axioms Gap.Order.joint
+#print axioms Gap.Order.degree_capacity

@@ -1,0 +1,253 @@
+Core 4e0400fafc9688740d1c1f19909f6cf11426d41e, empty object tree; prebuilt dependencies at pinned revisions only
+2026-12-13T08:44:46+00:00
+2026-12-13T08:44:46.506406+00:00
++ lean --version
+exit 0
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+0559c46bf2268aaa6d9ad6d60a45cf0abce7f39bdc661f2f2e1b2ac08ae265ec Axioms.lean
+85fba3fff96bcc7608149c5ae9f30a6d1d9f4a4a39df0719cdc459abc0b3858a BinaryPatterns.lean
+3e653f43462345742b8968442d090b8c784fae10cb9747d5a771c5b2f9847b43 Boundary.lean
+13a8c065b646caf8ad36177e64fc0bf1cc7e13a5e8f21f9bbd75e80c039bd4bf Branches.lean
+7c691b2ad19c1816721f374ea9ab6c6eae66cc7a79a8aa0cf6430f1da550ea3f CactusBridge.lean
+9936932c4a8947cc128e31991909d11f3b38210eb4bdecca7bdd5fe225a50fd1 CactusDefs.lean
+36cb3a55852916168bda2071452862656808d724b6772f0a78dd8e3a3e2dde3a CactusEdges.lean
+4c6a427fa7c82092b365ed646d092b6616f083d4d9940f53ee6505911fbe4845 CactusForms.lean
+da48cb4556ba244d838a70f940fe49900323f2be370fe6a2eea1a21704b67846 Challenge.lean
+279330d142c586fd9d649a0234bcd482897179f705c481791d187bea1ae9ad92 Classification.lean
+e0945bb4daf830601214ad2c6f76e3ad5fe92947e35175eb2a2c5586c3de6ddb Compression.lean
+5a8f31a796f0135f8cd9a2f9dbceca9836ba4b6c19e5e6fc4779164cdc6c8339 CoverBasics.lean
+81bfa1f2505f45e801c3ae879dfc48c0f9b2c0cb3fa95d869d56c795db2a6592 CoverPairs.lean
+7c364dcaad3e34fad5f31809a050bcd045bb7288b392ab578649ad96fdbdad87 Cutoff.lean
+b7a88c001fae5096acaf6601e10359a78db10ddb8a5dbc9a574a9792298ece78 CycleBudget.lean
+e84e5a428edbeff5e973739a1c0704e873aec55f9cf66edc7df45833bd43b3d6 Expansion.lean
+a9fed4f6944662a7cf347d134ff63849313240535b5a5d919c4c5dc89fcbbc5d ForestDual.lean
+bbb17e6ab75ee8b229a354e3cad35fd22cb703ff7b9f01cf50c9d6df665b1120 Frontiers.lean
+736b5b3cd6f92f81bd5a349b0cd3333a3b56a0beddda7229797d7e51cdccb83f Gluing.lean
+feb7c4ee414e05415d102b3ac616ff0cf383e8cf70df5147b6478d6f7562406b GraphTools.lean
+5f2a426bafb33b7de5dacc6492c7bc74a07eacadf614308febd34926ae1558ca Hexagons.lean
+f0d442f056bc6c90d0627df46a356f5db9296b59d20e968b94d2fcf08c1911bc Local.lean
+7832606c6428a577be36578371fb144ed3819935e9a6cd8d4a38674424ff15db LowCut.lean
+a5b988e4e54247cb42d62134e33ad9b7990d3ce4d847ff0c689c6f8ae0309245 MixedCover.lean
+8b45505c80cf6dd7d0666f0dfe09d00b6f4e881ea6c21ff21acd3d437a076ba4 Pruning.lean
+bed9059c718fe4476c3326f332cee6068826f92c288a6fdeb7cdc0bf61febddc RingPatterns.lean
+8882f87805cab15870b0f27989b5412547bed905d9368089a1d745e4a43aca8b RingTools.lean
+894eda5ed6f59a725349b5916365bdad695c84051a7c2a0ca521d6ca80db0937 RootGrowth.lean
+ed13f5109665a8560df8ffa67534ef37156c0fb4d359e9a08cc72311561c4d61 Sharp.lean
+4ea26c9dfae3c2ea66885ce420ac62005b6208594cc875abe6dfeaeb625eee12 Solution.lean
+2414c2bddccb3618152fbc119c855c7ced7161f26e17664cc30e85efa7401f1d Spines.lean
+8fe743ee07f8978c75212b7242ffc92c587dc97e7a8880e2560e52dc3dd1a800 StepCounts.lean
+d94ac77e9306a126f3a25eadc7b3eed66a8410c8092e24267fcdef64fb6a12db Supports.lean
+bee7f303b93bf9acfa5127bbedc5fa9c0b61bb18454cb6134b9963a266b35075 TotalDomain.lean
+88aad6da4f1c79e1dafa0face11a904ecc3587340813a099f86bc78775cc0f38 TreeCode.lean
+19e45253dc7e392c0a21fcf1454926f9df628798be8d57ac64a7cdac117ff88d TreeEnd.lean
+0d951f21eefed5b77f67a8a0172e40f4ddfd59791b76de904632e229b2159ea0 Weighted.lean
+87f97067d2bca102dade068b9f11aa6cd8617dbc5292b0ff2b84c05b6d954c36 comparator.json
+f73bdab28e2a3b024eab9f886406c5430edb2c8c0349e8cf1682f124e643f053 lake-manifest.json
+e99dca1494a96ecb8cf51f85b167df7db0894a66ebe7716057bcc713442fa60f lakefile.toml
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a lean-toolchain
++ python3 scripts/align.py
+PASS public definitions: CactusDefs 538 dbeb289008bd9fbd131722c2e3aede962fff2041a6f2055fb04cda2f41957ae0
+PASS public definitions: CactusDefs 1009 b63f99f6614acf508e1a62e0f9118a1e8a07335f4164229705892c810d577840
+PASS public definitions: CactusEdges 552 3ad3a5edebe51c96f8dcdb92fa8ddc0199c3024179bc85f519c90ce82d963a09
+PASS public definitions: TreeCode 403 b302a4b1709f1e957744eea527c8097b44aa0560a9a3f066f5319fe677cf8883
+PASS public definitions: CactusForms 577 61d87d6496a23f0c9277bc00dd51fbb7c97d6e78fc6aa6ecbba5ae1035d66a02
+PASS public definitions: Hexagons 595 7a4271af5fc46a95c9132735af15b622e5e21e1ea919c372ce5d9144dd1844c8
+PASS identical full statement: cactus 74e768c1913113dec56bf2ac74553bb7c9611d22874041aa33bfe9d037889f80
+PASS identical full statement: block_graph c7cbc0506dbe48aa13c62e3e3d2ec4e978d02057e17b2fb4238267cac503a444
+PASS identical full statement: triangle b9a9dc142ab0e9d028e116cbb83bc46ab1154d70c1e5369985d5c4de85c761b7
+PASS identical full statement: criterion acad5b4cff26e348105835af90f42845f645f3386521bd8b48a3ee50e6d80af7
+PASS identical full statement: identified_hexagons 278d0309e109dd928a2d8173d097116336d2ce70fba59dc1b2fe64fd7672c000
+PASS: 37 modules, five theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Optional upstream source comparison omitted. See README for the three files.
+exit 0
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/CoverBasics.olean CoverBasics.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/CoverPairs.olean CoverPairs.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/MixedCover.olean MixedCover.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/TotalDomain.olean TotalDomain.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GraphTools.olean GraphTools.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Supports.olean Supports.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Weighted.olean Weighted.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Frontiers.olean Frontiers.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Boundary.olean Boundary.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/LowCut.olean LowCut.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Cutoff.olean Cutoff.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Sharp.olean Sharp.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Hexagons.olean Hexagons.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/CactusDefs.olean CactusDefs.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Local.olean Local.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/RingTools.olean RingTools.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Branches.olean Branches.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/RootGrowth.olean RootGrowth.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Gluing.olean Gluing.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/BinaryPatterns.olean BinaryPatterns.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/RingPatterns.olean RingPatterns.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Pruning.olean Pruning.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/CycleBudget.olean CycleBudget.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/StepCounts.olean StepCounts.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Compression.olean Compression.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Expansion.olean Expansion.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Spines.olean Spines.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/TreeEnd.olean TreeEnd.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Classification.olean Classification.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/CactusEdges.olean CactusEdges.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/CactusBridge.olean CactusBridge.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ForestDual.olean ForestDual.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/TreeCode.olean TreeCode.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/CactusForms.olean CactusForms.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Solution.olean Solution.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Axioms.olean Axioms.lean
+exit 0
+CactusExtremality.cactus.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 1 < Fintype.card V) (hc : Equality.EdgeCactus G) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔ Equality.CactusForm G Finset.univ
+CactusExtremality.block_graph.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 3 < Fintype.card V)
+  (hb : ∀ (u : V) (p : G.Walk u u), p.IsCycle → ∀ x ∈ p.support, ∀ y ∈ p.support, x ≠ y → G.Adj x y)
+  (hc : ∃ u p, p.IsCycle) : G.totalDominationNumber ≤ G.annihilationNumber
+CactusExtremality.triangle.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 3 < Fintype.card V) {a b c : V} (hab : G.Adj a b) (hbc : G.Adj b c) (hca : G.Adj c a) :
+  G.totalDominationNumber ≤ G.annihilationNumber
+CactusExtremality.criterion.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 2 < Fintype.card V) :
+  G.totalDominationNumber = G.annihilationNumber + 1 ↔
+    G.edgeFinset.card + {v | G.degree v = 1}.card < 2 * G.totalDominationNumber
+CactusExtremality.identified_hexagons :
+  Equality.Hexagons.G.Connected ∧
+    Equality.Hexagons.G.edgeFinset.card = 12 ∧
+      Equality.Hexagons.G.annihilationNumber = 6 ∧ Equality.Hexagons.G.totalDominationNumber = 6
+'Total.annihilation_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.root_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.pattern_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.strict_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.strict_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.tree_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.forest_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.tree_code_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.reduction_of_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Reduction.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.EdgeCactus.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.cactus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Hexagons.exact_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusExtremality.cactus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusExtremality.block_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusExtremality.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusExtremality.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusExtremality.identified_hexagons' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 23 axiom audits, exactly the allowed three in each.
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=false -o $WORK/Challenge.olean Challenge.lean
+exit 0
+Challenge.lean:162:8: warning: declaration uses `sorry`
+Challenge.lean:170:8: warning: declaration uses `sorry`
+Challenge.lean:179:8: warning: declaration uses `sorry`
+Challenge.lean:186:8: warning: declaration uses `sorry`
+Challenge.lean:195:8: warning: declaration uses `sorry`
++ leanchecker -v --fresh Solution
+replaying Solution with --fresh
+exit 0
+2026-12-13T08:57:51.513003+00:00
++ leanexport Challenge -- Quot Quot.mk Quot.lift Quot.ind CactusExtremality.cactus CactusExtremality.block_graph CactusExtremality.triangle CactusExtremality.criterion CactusExtremality.identified_hexagons propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Challenge.ndjson
+25112944 c720e46335dd3bcd791363861a8c588d0c14809fb7497c9696ab9ce0f03f45fe Challenge.ndjson
++ leanexport Solution -- Quot Quot.mk Quot.lift Quot.ind CactusExtremality.cactus CactusExtremality.block_graph CactusExtremality.triangle CactusExtremality.criterion CactusExtremality.identified_hexagons propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Solution.ndjson
+52806108 72babb3be5eb9aa7a9df10c6f22277ec21cccde63b30c50aab8cf31653db9b2d Solution.ndjson
+Direct checker runs below are distinct from the subsequent sandboxed Lake command.
++ leanchecker --from-export $WORK/Solution.ndjson
+Lean default kernel accepts the solution
+exit 0
++ con-ron $WORK/Solution.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 9075 declarations (--verified)
+exit 0
++ nanoda_bin $WORK/nanoda.json
+exit 0
+PASS: direct Lean default, con-ron and NanoDa checks.
+2026-12-13T08:59:32.838242+00:00
++ lake comparator --config $WORK/local-comparator.json --challenge-from-export $WORK/Challenge.ndjson --solution-from-export $WORK/Solution.ndjson
+exit 1
+Running con-ron kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+con-ron kernel rejected the solution
+Running nanoda kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+nanoda kernel rejected the solution
+Running Lean default kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+error: con-ron exited with 1
+Lean default kernel rejected the solution
+Sandboxed export-mode Comparator exit code: 1
+2026-12-13T08:59:38.492482+00:00

@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ExactGap.order_bound",
+    "ExactGap.order_maximum",
+    "ExactGap.sparsest_witness",
+    "ExactGap.fixed_budget_iff",
+    "ExactGap.minimal_graphs",
+    "ExactGap.marked_rigidity"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

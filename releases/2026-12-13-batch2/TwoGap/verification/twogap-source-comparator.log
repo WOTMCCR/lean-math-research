@@ -1,0 +1,9 @@
+2026-12-13T13:00:46+00:00
+lake comparator --config $TMP/twogap-final-source.json
+Standard sandbox; ephemeral toolchain kernel list derived from comparator.json
+e2cce1b9a011975c293f728ef33200be93fcd6be06e042c1fef4bda652157d36  comparator.json
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+2026-12-13T13:00:46+00:00

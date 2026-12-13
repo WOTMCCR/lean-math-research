@@ -1,0 +1,29 @@
+2026-12-13T14:17:43Z
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: parse done: 9946 fold records — 9938 declarations after the 8 built-in prelude records (7 stream copies of prelude records dropped) t=1.893s (parse 1.893s)
+con-ron: install 0/9946 basis t=1.898s
+con-ron: install 1000/9946 thm Nat.dvd_refl t=21.454s
+con-ron: install 2000/9946 thm Function.Injective.preorder._proof_1 t=21.699s
+con-ron: install 3000/9946 thm Multiset.mem_add t=21.853s
+con-ron: install 4000/9946 thm Lean.Grind.CommRing.Poly.denote_pow t=22.028s
+con-ron: install 5000/9946 thm Lean.Grind.eqRec_heq t=22.231s
+con-ron: install 6000/9946 thm Lean.Grind.or_of_and_eq_false t=22.429s
+con-ron: install 7000/9946 thm Gap.Color.free t=22.635s
+con-ron: install 8000/9946 thm _private.OSplit.0.Gap.Order.discharge_splits._proof_1_2 t=23.235s
+con-ron: install 9000/9946 thm _private.EClass.0.Gap.Order.Three.threshold._proof_1_2 t=24.097s
+con-ron: install done: 9946/9946 declarations installed, 9562 checks pending t=47.364s (install 45.471s)
+con-ron: check 1000/9562 theorem Lean.Omega.IntList.dot_nil_right t=48.309s
+con-ron: check 2000/9562 definition Lean.Data.AC.EvalInformation.evalOp t=49.690s
+con-ron: check 3000/9562 definition cond.match_1 t=54.678s
+con-ron: check 4000/9562 theorem Int.instLawfulOrderLeftLeaningMin t=59.329s
+con-ron: check 5000/9562 theorem DFinsupp.mem_support_iff t=62.680s
+con-ron: check 6000/9562 theorem Finset.val_eq_zero t=64.930s
+con-ron: check 7000/9562 theorem AddCommGroup.add_comm t=68.733s
+con-ron: check 8000/9562 theorem _private.OMid.0.Gap.Order.Mid.loss._proof_1_54 t=80.520s
+con-ron: check 9000/9562 theorem _private.GapShape.0.Gap.Chain.leaves_card._proof_1_4 t=132.077s
+con-ron: check done: 9562/9562 t=143.530s (check 96.166s)
+con-ron: done: parse 1.893s, install 45.471s, check 96.166s, 1 worker t=143.531s
+con-ron: accepted 9915 declarations (--verified)
+direct-con-ron exit=0
+2026-12-13T14:20:07Z

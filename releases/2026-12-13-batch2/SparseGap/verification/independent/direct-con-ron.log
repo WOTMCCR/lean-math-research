@@ -1,0 +1,26 @@
+2026-12-13T16:31:08Z
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: parse done: 8054 fold records — 8046 declarations after the 8 built-in prelude records (7 stream copies of prelude records dropped) t=1.723s (parse 1.723s)
+con-ron: install 0/8054 basis t=1.723s
+con-ron: install 1000/8054 thm Nat.dvd_zero t=26.003s
+con-ron: install 2000/8054 def AddZeroClass.toAdd t=26.876s
+con-ron: install 3000/8054 thm _private.Init.Data.List.Pairwise.0.List.pairwise_pmap._simp_1_4 t=27.631s
+con-ron: install 4000/8054 opaque Lean.opaqueId t=28.782s
+con-ron: install 5000/8054 def nsmul_zero._f t=29.281s
+con-ron: install 6000/8054 thm Order.lt_succ_iff_of_not_isMax t=29.839s
+con-ron: install 7000/8054 def AddSubmonoid.instSetLike t=31.051s
+con-ron: install 8000/8054 def Fin.instMax t=31.516s
+con-ron: install done: 8054/8054 declarations installed, 7712 checks pending t=50.808s (install 49.085s)
+con-ron: check 1000/7712 theorem Lean.Omega.IntList.dot_nil_right t=51.581s
+con-ron: check 2000/7712 theorem Finset.product._proof_1 t=53.442s
+con-ron: check 3000/7712 definition Finset.decidableDExistsFinset t=55.614s
+con-ron: check 4000/7712 theorem Lean.Grind.CommRing.Poly.num.injEq t=58.425s
+con-ron: check 5000/7712 definition Monoid.toSemigroup t=64.386s
+con-ron: check 6000/7712 theorem Multiset.rel_zero_left._simp_1 t=69.628s
+con-ron: check 7000/7712 theorem _private.Mathlib.Data.Multiset.Pi.0.Multiset.mem_pi._simp_1_4 t=74.092s
+con-ron: check done: 7712/7712 t=77.059s (check 26.251s)
+con-ron: done: parse 1.723s, install 49.085s, check 26.251s, 1 worker t=77.059s
+con-ron: accepted 8023 declarations (--verified)
+direct-con-ron exit=0
+2026-12-13T16:32:26Z

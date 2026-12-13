@@ -1,0 +1,12 @@
+2026-12-13T14:17:43.782495+00:00
+Static checks only. Not an isolated end-to-end result.
+Targets: ExactGap.order_bound ExactGap.order_maximum ExactGap.sparsest_witness ExactGap.fixed_budget_iff ExactGap.minimal_graphs ExactGap.marked_rigidity
+Legal axioms: propext Classical.choice Quot.sound
+Primitive targets: Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Challenge.ndjson f3393fb74e1733635300b43689aff70ff71016c7b13438fa8d87f34b19f7abce
+Solution.ndjson ac2bc80bcc9a4a5b6d05a08a0f9b4cd08a157b2e1c733f466089e8d8395a2109
+libLake_shared.so 3a90c61f6819ae03f2bb4e9564207812f68639fac13449caf843d44d73e5d7b1
+PASS Lake.Check.compareAt: exported theorem targets and transitive statement constants.
+PASS Lake.Check.checkAxioms: exported proof dependencies under the configured whitelist.
+exit 0
+2026-12-13T14:18:14.243044+00:00

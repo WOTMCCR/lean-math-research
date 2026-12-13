@@ -1,0 +1,19 @@
+PASS: the independent definitions in Challenge and the entire CactusDefs module are byte-aligned.
+PASS Domain bytes and SHA-256 12496 dd90610e5d1ef07f10f4f9b343ce1067367b81264a3566d6af67b191b1e946d4
+PASS identical full statement: reduce 3f25ada83a1f9918a0837fcfddbcb814ccd832f5b8c3b363c638b37012904ddd
+PASS identical full statement: class_51 0cddceb57b9e37244b27b70c1eafdf41cd5df3a5da18b2a86b732f0ad02ec980
+PASS identical full statement: class_53 48aa200b8d110b429cc26c98eaf3f081d9e3c523636ffb36740066ed0d71e39d
+PASS identical full statement: score 82e8eaf4cbe11d50949a75f20aed67560d3eb90457c4906020f95ba7e510b3d5
+PASS identical full statement: excess efd3a67df55e1114725795ab11f248179c05f86938330422471c18bbcd5119d9
+PASS identical full statement: rare_bound 642047ed7c1b62ad60a6c2119197221d4117bf269cee0873317a7759eb0500db
+PASS identical full statement: rare_sharp a1c1421b24dfe13b0436303d2a80ce9063d6df3ef61577cf3ac2bb2656e4618f
+PASS: 39 modules, seven theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Formal Conjectures source revision 8d74a57aadafa82413b97f04af34c2b363427eef
+Domination.lean 280c9718798d667f2e08836455f16e61821f2002b17a84c8d5f4f58020c53b34
+PASS: exact source including body: IsKDominating lines 124 through 125
+PASS: exact source including body: Decidable lines 127 through 129
+PASS: exact source including body: kDominationNumber lines 132 through 133
+Degrees.lean 0513b1ca92d4b81334f9ab14d7be8966758a0f87716b275cdad31b95d093c01f
+PASS: exact source including body: degreeMultiset lines 43 through 44
+AnnihilationNumber.lean a15dd8645d5bffab9bc921dec0dfec1fbc4048dc40fdb10deed65f8d52b9bd2f
+PASS: exact source including body: annihilationNumber lines 31 through 38

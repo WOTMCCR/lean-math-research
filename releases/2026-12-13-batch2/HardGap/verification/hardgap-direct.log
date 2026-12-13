@@ -1,0 +1,173 @@
+2026-12-13T15:53:11.916509+00:00
++ lean --version
+exit 0
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+e4faa355fb32e5f94cecfdac644a59083e0b46b8444147dd9ee2cef3c1901632 Axioms.lean
+3ef69ba3900c55d12d3e2a8e1536bde43a5dbd4bc750db266f5bf01d3b1dcfe7 Challenge.lean
+63dabdf767dbc01fb327b4237f6bde1f1e4cea1cd7b9dfb52f136af678b75658 HAnn.lean
+9a01916f275fdd77675a9aaf30a8cea073460392f3e8149c847a543d0b8c1d95 HBalance.lean
+5bba556ba9147ef7d6e7c9306ddb31a994662dff981c3e67006f470a6b1138e2 HCounts.lean
+8169a8785d1ab1ae45e968a478bf9fa6117b5a5d99162c858148e72dec89d8b8 HDomain.lean
+09bdf431091a2d020f7b802ed9e8e186c1c93947ad96633e11571f0467bf2f71 HGeo.lean
+19592e5a4b20abdcb81c396a2c8bc8b1d0b6c5cd479cb4ae4912d515db77437d HHit.lean
+d081dc7152f7908fdb0e7ab8217e2dce46a765d18bb0cd8b7d3d737d4b5d0b7f HLower.lean
+31accf4a26f0cdc8f5953ef3308a5efc91d2d683ca861172b20d5e2d3a0ffe14 HProfile.lean
+c0d1ce9f44c7b9c328b57e2babebcdf4058809978333d384e8dc5b3c77b045b3 HRead.lean
+2ece3c4a331fe60ca0fcaee2ef0ce8051036cc567c42f334bd84aa04e6921fa8 HSparse.lean
+03d5a53253f6f860db7d48f9bd965e672c182c7da3d3bcb9d44aaac8f88a4c65 HSum.lean
+49524ceab1a4dbb5df9d73444f27251d55469ba3eff5864fdd5dccd3fd4117e3 HSwitch.lean
+258c1415275545dc66fb2c30cc6c45168f7b5d5b108d866355de170377110a37 HUpper.lean
+3b60101922a3f9c519191437144b72b96ff82459af87f7dc9771cb32313f6d1d HWeights.lean
+c2fa7f017f6d3fafc79515e4ec6f9ddb7449306fdb0c00d58b5ad8e7bb5d1620 Solution.lean
+fd61099b34c884616f9e4ab20d75bacfc58156a4e0f28502e26f663802bdd487 comparator.json
+cb92b2c355836136f84f8611aae7696301572e4df45b0aec53b6d17c923e33b4 lake-manifest.json
+3bcca7449d3e4ccbc37fa09769ac5f114968d06212fe73e6eb0f96e02d5d94b9 lakefile.toml
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a lean-toolchain
++ python3 scripts/align.py
+PASS: the independent definitions in Challenge and the entire HDomain module are byte-aligned.
+PASS Domain bytes and SHA-256 10141 8169a8785d1ab1ae45e968a478bf9fa6117b5a5d99162c858148e72dec89d8b8
+PASS identical full statement: transfer 91f319f6272d79721dbc2af7f62b529015f0856c90fa96f6bd9f18e52bb3cf77
+PASS identical full statement: recognition ceff3475bac2f9c5f8a19262a8d3b1e04141dcca4d05bf380ffa7c66f5031216
+PASS identical full statement: shape d5d11dd48b0b5271894433c78539cad27358a95a642144f01b1094d5d42ff2b1
+PASS identical full statement: coding d261387ebfce3795529cd9b63847180bf8c41c2369158d831e94439765232d96
+PASS identical full statement: common_profile 14b0bfacff088efd017496a9cac00a5ef113a100aa6d4368b10d703d9d90c0b6
+PASS identical full statement: from_clique 4bdee3c0d6f9661a92aeafb401c212057f8341998037ac5f8c59fc5cf5bc82a0
+PASS: 17 modules, six theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Optional upstream source comparison omitted. See README for the three files.
+exit 0
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HDomain.olean HDomain.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HSum.olean HSum.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HWeights.olean HWeights.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HGeo.olean HGeo.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HCounts.olean HCounts.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HSparse.olean HSparse.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HAnn.olean HAnn.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HHit.olean HHit.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HLower.olean HLower.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HUpper.olean HUpper.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HRead.olean HRead.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HSwitch.olean HSwitch.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HBalance.olean HBalance.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HProfile.olean HProfile.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Solution.olean Solution.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Axioms.olean Axioms.lean
+exit 0
+'HardGap.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardGap.recognition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardGap.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardGap.coding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardGap.common_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardGap.from_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.point_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.dummy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.conn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.ind_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.count_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.count_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.degen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.annihilation_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.bag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.exact_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.lower_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.dom_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.lite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.tile_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.exact_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.exactly_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.greatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.read_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.lift_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.tick_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.c_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.total_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.count_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.same_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 63 axiom audits, no axioms outside the three allowed.
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=false -o $WORK/Challenge.olean Challenge.lean
+exit 0
+Challenge.lean:305:8: warning: declaration uses `sorry`
+Challenge.lean:311:8: warning: declaration uses `sorry`
+Challenge.lean:317:8: warning: declaration uses `sorry`
+Challenge.lean:325:8: warning: declaration uses `sorry`
+Challenge.lean:332:8: warning: declaration uses `sorry`
+Challenge.lean:338:8: warning: declaration uses `sorry`
++ leanexport Challenge -- Quot Quot.mk Quot.lift Quot.ind HardGap.transfer HardGap.recognition HardGap.shape HardGap.coding HardGap.common_profile HardGap.from_clique propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Challenge.ndjson
+28245420 f0659557658c728b0b979c95fa76e7abcac1a36f1aae451b6ffc624061cb5854 Challenge.ndjson
++ leanexport Solution -- Quot Quot.mk Quot.lift Quot.ind HardGap.transfer HardGap.recognition HardGap.shape HardGap.coding HardGap.common_profile HardGap.from_clique propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Solution.ndjson
+38347871 491f6e606234091e7b17b9172b02e7cec7b9d649f4bf7db594249b814949edf9 Solution.ndjson
+Direct checker runs below are distinct from the subsequent sandboxed Lake command.
++ leanchecker --from-export $WORK/Solution.ndjson
+Lean default kernel accepts the solution
+exit 0
++ con-ron --verified --jobs=1 $WORK/Solution.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7827 declarations (--verified)
+exit 0
++ nanoda_bin $WORK/nanoda.json
+exit 0
+PASS: direct Lean default, con-ron and NanoDa checks.
+2026-12-13T15:58:12.911436+00:00
+Comparator not requested. This is not a full Palomar preflight.

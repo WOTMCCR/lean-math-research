@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "HardGap.transfer",
+    "HardGap.recognition",
+    "HardGap.shape",
+    "HardGap.coding",
+    "HardGap.common_profile",
+    "HardGap.from_clique"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

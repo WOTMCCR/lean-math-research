@@ -1,0 +1,11 @@
+additional complete schedules 1114
+gap <=0 242
+gap =1 28
+gap >1 20
+graphs checked 290
+intact cycles 911
+mutated chain strict excess 18
+order maximum 26
+rare cycles >=3 50
+sharp chain strict excess 2
+PASS

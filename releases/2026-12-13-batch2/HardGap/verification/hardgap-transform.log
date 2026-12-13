@@ -1,0 +1,4 @@
+PASS labeled graphs n=0..4, all admissible thresholds: 361
+PASS preliminary order-only degree profile check n=1..3: 40
+PASS separate empty or repeated/non-pair families: 3
+r - clique number histogram: [(-4, 1), (-3, 24), (-2, 71), (-1, 75), (0, 76), (1, 71), (2, 42), (3, 1)]

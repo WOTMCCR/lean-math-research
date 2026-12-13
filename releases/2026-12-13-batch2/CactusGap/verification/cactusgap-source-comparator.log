@@ -1,0 +1,9 @@
+2026-12-13T15:11:36+00:00
+lake comparator --config $TMP/cactusgap-aligned-source.json
+Standard sandbox; ephemeral toolchain kernel list derived from comparator.json
+90695aa662f83e526408b97e851424eba0fe8e6306e0d06377c046611263f8e2  comparator.json
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+2026-12-13T15:11:36+00:00

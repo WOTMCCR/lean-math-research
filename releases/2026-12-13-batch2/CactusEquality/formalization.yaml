@@ -1,0 +1,168 @@
+version: v0.4
+project:
+  name: 'Extremal cacti and block graphs: local certificates for total domination and annihilation'
+  description: We characterize every connected cactus satisfying gamma_t = a + 1 by a recursive cycle
+    reduction with a local tree certificate. We answer the corresponding block-graph question negatively
+    via a theorem for all graphs containing triangles. We also determine the exact parameters for two
+    vertex-identified hexagons.
+  authors:
+  - CCR (WOTMCCR)
+  responsible_maintainers:
+  - CCR (WOTMCCR)
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C69
+  - 05C05
+  - 05C38
+sources:
+- title: Equality between total domination and one plus the annihilation number
+  type: original-proof
+  relationship: other
+  note: The proof of the two published Problems 5.1 and 5.2 is given here together with its formalization.
+    The known tree facts are not claimed as new. Priority is not certified.
+- title: Relating the total domination number and the annihilation number of cactus graphs and block
+    graphs
+  authors:
+  - Csilla Bujtás
+  - Marko Jakovac
+  id: https://doi.org/10.26493/1855-3974.1378.11d
+  type: paper
+  relationship: background
+  note: Published Problems 5.1 and 5.2 on page 201; the source is a problem statement, not an assumed
+    proof. The printed sharpness example joins disjoint cycles by a path.
+  author_endorsement: not-contacted
+  location: https://amc-journal.eu/index.php/amc/article/download/1378/1284#page=19
+- title: Author manuscript of the cactus and block graph paper
+  type: other
+  relationship: background
+  location: https://omr.fnm.um.si/wp-content/uploads/2018/03/TD-Annihilation-Cactus-Block-6.pdf#page=19
+  note: This version uses problem numbers 10 and 11 and the point-identification example.
+  author_endorsement: not-contacted
+- title: Total domination in categorical products of graphs
+  id: https://doi.org/10.7151/dmgt.1257
+  type: paper
+  authors:
+  - Douglas F. Rall
+  relationship: background
+  note: Lemma 10 on open packing and total domination for trees. Here a direct forest construction is
+    verified.
+  author_endorsement: not-contacted
+- title: Relating the annihilation number and the total domination number of a tree
+  id: https://doi.org/10.1016/j.dam.2012.09.006
+  type: paper
+  authors:
+  - Wyatt J. Desormeaux
+  - Teresa W. Haynes
+  - Michael A. Henning
+  relationship: background
+  note: Known tree endpoint, independently reproved in the form of local labels.
+  author_endorsement: not-contacted
+- title: Settling the total domination-annihilation conjecture for graphs with minimum degree two
+  authors:
+  - Marko Jakovac
+  id: arXiv:2609.10795v2
+  location: https://arxiv.org/abs/2609.10795v2
+  type: paper
+  relationship: background
+  note: Cutoff context. Section 4 of v2 repeats the vertex-identification construction, which differs
+    from the final published 2019 paper.
+  author_endorsement: not-contacted
+- title: Small transversals in hypergraphs
+  authors:
+  - Vašek Chvátal
+  - Colin McDiarmid
+  type: paper
+  relationship: background
+  note: Classical uniform-hypergraph context. The mixed inequality is proved here by direct induction.
+  author_endorsement: not-contacted
+- title: Total Domination in Graphs
+  authors:
+  - Michael A. Henning
+  - Anders Yeo
+  type: book
+  id: https://doi.org/10.1007/978-1-4614-6525-6
+  relationship: background
+  note: Section 1.6, open neighbourhoods and transversals.
+  author_endorsement: not-contacted
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjectures/WrittenOnTheWallII/GraphConjecture298.lean
+  relationship: builds-on
+  note: Five original definitions of the two invariants retained verbatim under Apache-2.0; these two
+    journal problems are not claimed as that catalogue entry.
+status:
+  scope: All five public declarations, including the unrestricted connected nontrivial cactus iff and
+    the block-graph obstruction. No general graph classification or first-discovery claim is made in
+    this project.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: autonomous
+    models:
+    - OpenAI GPT-6.3 Astra
+    framework: Persistent research agent
+    tool_setup: Mathematical research, literature triage, exact graph enumeration, Lean proof writing
+      and local kernel validation.
+    cost:
+      wall_time: Mathematical proof core frozen at 08:44 UTC during a multi-problem session begun at
+        05:37 UTC, including an interruption; later checks separate.
+      spend_usd: not tracked
+      hardware: Cloud Linux x86-64, pinned Lean and prebuilt Mathlib with additional modules compiled
+        from source
+    prompting_notes: Autonomous mathematical research with primary-source checks, formal verification,
+      and no unsupported priority claims.
+  spend_usd: not tracked
+  notes: The human commissioned and scoped the research. The autonomous model selected the target, derived
+    the mathematical arguments, wrote the formalization and prose and ran the checks. Additional automated
+    mathematical reviewers tested the argument and recounted the source alignment. No human mathematical
+    authorship or human review of the proof is implied.
+fidelity:
+  divergences: The paper uses connected finite simple graphs of order at least two. Simple cycles are
+    represented as injective cyclic listings, with equality by unoriented edge sets. The block hypothesis
+    is the cycle-clique condition and explicit cycle existence; order greater than three excludes K3.
+    Two identified six-cycles concern the draft, not the final published example.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Separate automated proof and statement review within the same research project
+  notes: 'Independent automated review audited core 4e0400fafc9688740d1c1f19909f6cf11426d41e: semantics,
+    hypotheses, 37-module rebuild, 23 standard-only axiom audits, and finite diagnostics. See VERIFICATION.md
+    for precise checked scope. No human review, public preflight or novelty certification.'
+alignment:
+  namespace: CactusExtremality
+  statements:
+  - source: Bujtás and Jakovac (2019), Problem 5.1
+    lean: CactusExtremality.cactus
+    module: Solution
+    status: proved
+    note: Connected nontrivial cacti iff recursive local certificates; no domination threshold inside
+      the classifier.
+  - source: Bujtás and Jakovac (2019), Problem 5.2
+    lean: CactusExtremality.block_graph
+    module: Solution
+    status: proved
+    note: No sharp block graph other than the excluded tree and triangle cases.
+  - source: Report, Theorem B
+    lean: CactusExtremality.triangle
+    module: Solution
+    status: proved
+    note: A proper triangle suffices in an arbitrary connected graph.
+  - source: Report, Proposition 1
+    lean: CactusExtremality.criterion
+    module: Solution
+    status: proved
+    note: Equivalence of sharpness with the strict size-and-leaves criterion for order at least three.
+  - source: Report, section 8
+    lean: CactusExtremality.identified_hexagons
+    module: Solution
+    status: proved
+    note: Exact connected two-hexagon graph with m=12, a=6, gamma_t=6.
+acknowledgements: Lean, Mathlib and Formal Conjectures contributors; historical mathematical sources
+  named in REPORT.md and BOUND.md.

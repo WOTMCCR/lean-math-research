@@ -1,0 +1,28 @@
+Exact graph families checked n=8,9,10: 11117 261080 11716571, total 11988768
+Every graph verified connected; relevant exact cap/graph pairs: 67870767
+Cutoffs <=2 and >=3: 3304 11985464; d=2 check 11988768
+bicyclic n=8 count 236 max gap 1 witness G?AELw
+n=8, c=0, max gap 1 witness G??CFw
+n=8, c=1, max gap 1 witness G??CF{
+n=8, c=2, max gap 1 witness G?AELw
+n=8, c=3, max gap 1 witness G?`vF?
+n=8, c=4, max gap 1 witness G?`vFO
+n=8, c=5, max gap 0 witness G?BDN{
+n=8, c=6, max gap 0 witness G?`vfo
+bicyclic n=9 count 797 max gap 1 witness H??CEE}
+n=9, c=0, max gap 1 witness H???CB}
+n=9, c=1, max gap 1 witness H???CB~
+n=9, c=2, max gap 1 witness H??CEE}
+n=9, c=3, max gap 1 witness H?ABbRc
+n=9, c=4, max gap 0 witness H??E@fn
+n=9, c=5, max gap 1 witness H?BeeQF
+n=9, c=6, max gap 0 witness H?ABvbs
+bicyclic n=10 count 2678 max gap 1 witness I???CB@no
+n=10, c=0, max gap 1 witness I????A?~o
+n=10, c=1, max gap 1 witness I????A?~w
+n=10, c=2, max gap 1 witness I???CB@no
+n=10, c=3, max gap 1 witness I??CB`gx_
+n=10, c=4, max gap 1 witness I??FEbG@w
+n=10, c=5, max gap 1 witness I?ABbQS{?
+n=10, c=6, max gap 0 witness I??CCEB~w
+PASS

@@ -1,0 +1,51 @@
+Direct keyword screen of public Palomar results. Scope-limited, not proof of absence.
+2026-12-13T10:11:17.919422+00:00 https://data.palomar-registry.org/api/v1/results?q=299
+sha256 f6b1b369ca7f250dcbcd984cc4169d7db445c3cf9283f3763fa8230e236f039b revision 2629 release ed428d3992b1218b9b62b943912ea0ed5278901284fab358065818fe4a4fcc1f count 3 next? False dropped []
+  PALOMAR-2026-12-06-000007 Noncommutative Matrix Multinomial Bounds, Zhang's Majorization Conjectures, and Exact Jordan-Split NC-SOS Inequalities
+  PALOMAR-2026-10-19-000005 Exact db2 cascade norms and an optimal uniform constant
+  PALOMAR-2026-09-05-000004 Exact four-dimensional projection quality of the OneTwo Sobol' table at 65,536 points
+2026-12-13T10:11:21.208322+00:00 https://data.palomar-registry.org/api/v1/results?q=total%20domination
+sha256 74a4157af3247410bdde3da2393f93146abbf2c8380092c2da90a9c50828e71a revision 2629 release ed428d3992b1218b9b62b943912ea0ed5278901284fab358065818fe4a4fcc1f count 12 next? False dropped []
+  PALOMAR-2026-12-08-000060 A sharp distance bound for total domination
+  PALOMAR-2026-11-28-000041 Written on the Wall II, Conjecture 268: total domination and the average distance between centres
+  PALOMAR-2026-11-27-000090 Written on the Wall II, Conjecture 377: total domination of trees, isolated maximum-degree vertices and the upper median degree
+  PALOMAR-2026-11-27-000089 Written on the Wall II, Conjecture 380: total domination, even degrees and the eccentricity of the centre of a tree
+  PALOMAR-2026-11-26-000021 Written on the Wall II Conjecture 372: total domination, vertex covers and path covers of trees
+  PALOMAR-2026-11-27-000025 Chen's total-domination conjecture for the delta complement
+  PALOMAR-2026-11-27-000022 A proof of Written on the Wall II Conjecture 261
+  PALOMAR-2026-11-27-000011 WOWII 第 255、256 题的最小反例
+  PALOMAR-2026-11-27-000006 WOWII 第 255、256 题的最优系数
+  PALOMAR-2026-11-26-000034 Written on the Wall II Conjecture 372: Sharp Additive Tree Bound in Lean 4
+  PALOMAR-2026-11-13-000012 WOWII Conjecture 291 is false (a 12-vertex counterexample)
+  PALOMAR-2026-10-04-000001 Distance-Shell Tomography: Geometric Certificates for Fault-Tolerant Sensing, Moment Compression, and Hypercube Equalization
+2026-12-13T10:11:24.012413+00:00 https://data.palomar-registry.org/api/v1/results?q=annihilation
+sha256 9a2a84176f1fa0f8e6a44faffadf08337d01e9c71a08907b45b1d38bac9f6a47 revision 2629 release ed428d3992b1218b9b62b943912ea0ed5278901284fab358065818fe4a4fcc1f count 4 next? False dropped []
+  PALOMAR-2026-12-05-000073 TxGraffiti Conjecture 1: independence number, annihilation number and residue
+  PALOMAR-2026-11-29-000018 Disproof of the Eventual Tightness Conjecture, Exact Odd-Market Thresholds, and Tight Asymptotic Bounds for Approximate Stable Roommates
+  PALOMAR-2026-11-20-000023 Annihilation and finite-comb classification from finite lower density on one ray
+  PALOMAR-2026-10-06-000009 A Lean 4 formalization of Catalan's conjecture (Mihăilescu's theorem)
+2026-12-13T10:11:37.674700+00:00 https://data.palomar-registry.org/api/v1/results?q=degree%20sequence
+sha256 0ea9678643fbfc0e92c1874705d7ca503ed250ba7ce0243f5fdb068168f3c3aa revision 2629 release ed428d3992b1218b9b62b943912ea0ed5278901284fab358065818fe4a4fcc1f count 23 next? False dropped []
+  PALOMAR-2026-12-13-000030 Lean 4 disproof and repaired bound for WOWII Conjecture 399c
+  PALOMAR-2026-12-13-000026 Graffiti.pc Conjecture 66 (Written on the Wall II): a 37-vertex counterexample
+  PALOMAR-2026-12-13-000011 Induced Subgraphs, Perfect Difference Sets, Non-Dividing Sets, and Analysis
+  PALOMAR-2026-12-13-000001 List Chromatic Number, Critical Graphs, Perfect Rulers (Restricted Difference Bases), and Discrete Geometry
+  PALOMAR-2026-12-05-000076 A fixed-order asymptotic upper bound for greedy B_h sequences
+  PALOMAR-2026-12-05-000048 A Sharpened Degree–Size Relation for Resolution over Parities
+  PALOMAR-2026-12-04-000008 Clique decompositions of multipartite graphs and completion of mutually orthogonal Latin squares
+  PALOMAR-2026-12-03-000012 The asymptotic dual Smale constant equals 1
+  PALOMAR-2026-11-30-000012 Counterexamples to Mahajan's conjectures on the cd-index of the Boolean lattice: Conjecture 2 and three infinite families
+  PALOMAR-2026-11-29-000117 Two conjectures on the cd-index of the Boolean lattice are false
+  PALOMAR-2026-09-02-000003 Salem's theorem: every Pisot number is a two-sided limit of Salem numbers, with the rate of approach
+  PALOMAR-2026-11-27-000090 Written on the Wall II, Conjecture 377: total domination of trees, isolated maximum-degree vertices and the upper median degree
+  PALOMAR-2026-11-26-000036 Written on the Wall II, Conjecture 61: f(G) ≥ residue(G) + ⌈diam(G)/3⌉
+  PALOMAR-2026-11-26-000035 Written on the Wall II Conjecture 61: Induced Forest, Residue, and Diameter Bound in Lean 4
+  PALOMAR-2026-11-23-000036 WOWII Conjecture 213 holds (a Hamiltonian path)
+  PALOMAR-2026-11-22-000017 Integral zero-sum incidence identities and Davenport constants in rank three
+  PALOMAR-2026-11-12-000007 Graphs whose core has maximum degree two: Hilton–Zhao structure and the Cariolaro–Cariolaro theorem
+  PALOMAR-2026-10-29-000041 Low-discrepancy quasi-uniform digital sequences in every dimension (Halton-type failure and residue sequences)
+  PALOMAR-2026-10-18-000001 Chvátal's and Pósa's degree conditions for Hamiltonian cycles
+  PALOMAR-2026-10-16-000017 Graphic sequences: the Erdős–Gallai and Havel–Hakimi theorems
+  PALOMAR-2026-10-12-000009 Hilbert functions of chopped ideals of general plane points
+  PALOMAR-2026-10-01-000018 An Exponent of 1.043 for the Unit Distance Problem: Lean formalization at exponent 1.04315, conditional on one zeta inequality
+  PALOMAR-2026-10-06-000007 The Schur degree of block sums: L(4) = 16 and L(5) ≥ 49

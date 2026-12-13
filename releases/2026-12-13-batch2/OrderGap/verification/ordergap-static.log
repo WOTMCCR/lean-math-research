@@ -1,0 +1,12 @@
+2026-12-13T13:53:46.932504+00:00
+Static checks only. Not an isolated end-to-end result.
+Targets: TwoGapOrder.order_bound TwoGapOrder.minimum_parameters TwoGapOrder.joint_attainment TwoGapOrder.budget_iff TwoGapOrder.critical_capacity
+Legal axioms: propext Classical.choice Quot.sound
+Primitive targets: Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Challenge.ndjson b1ab1a79fcf879b49fc45d61259c2e3e3509f6bd1074ed2df8f1941db6e0cde4
+Solution.ndjson f79e50fbdd336df17c001ad3e50148e820061fcd77c58e3ba29ebd4b23360421
+libLake_shared.so 3a90c61f6819ae03f2bb4e9564207812f68639fac13449caf843d44d73e5d7b1
+PASS Lake.Check.compareAt: exported theorem targets and transitive statement constants.
+PASS Lake.Check.checkAxioms: exported proof dependencies under the configured whitelist.
+exit 0
+2026-12-13T13:53:55.086525+00:00

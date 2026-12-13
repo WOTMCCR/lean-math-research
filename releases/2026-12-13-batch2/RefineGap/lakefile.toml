@@ -1,0 +1,89 @@
+name = "refine_gap"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+
+[[lean_lib]]
+name = "HDomain"
+
+[[lean_lib]]
+name = "HSum"
+
+[[lean_lib]]
+name = "HWeights"
+
+[[lean_lib]]
+name = "HGeo"
+
+[[lean_lib]]
+name = "HCounts"
+
+[[lean_lib]]
+name = "HSparse"
+
+[[lean_lib]]
+name = "HAnn"
+
+[[lean_lib]]
+name = "HHit"
+
+[[lean_lib]]
+name = "HLower"
+
+[[lean_lib]]
+name = "HUpper"
+
+[[lean_lib]]
+name = "HRead"
+
+
+[[lean_lib]]
+name = "WDomain"
+
+[[lean_lib]]
+name = "WPairs"
+
+[[lean_lib]]
+name = "WHit"
+
+[[lean_lib]]
+name = "WFreq"
+
+[[lean_lib]]
+name = "WRegular"
+
+[[lean_lib]]
+name = "WQuot"
+
+[[lean_lib]]
+name = "WMessages"
+
+[[lean_lib]]
+name = "WBlind"
+
+[[lean_lib]]
+name = "WSix"
+
+[[lean_lib]]
+name = "WCost"
+
+[[lean_lib]]
+name = "WRange"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Axioms"
+
+[[lean_lib]]
+name = "Challenge"

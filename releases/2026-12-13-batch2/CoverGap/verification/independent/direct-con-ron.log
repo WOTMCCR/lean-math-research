@@ -1,0 +1,25 @@
+2026-12-13T16:56:52Z
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: parse done: 8128 fold records — 8120 declarations after the 8 built-in prelude records (7 stream copies of prelude records dropped) t=4.250s (parse 4.250s)
+con-ron: install 0/8128 basis t=4.250s
+con-ron: install 1000/8128 def _private.Init.Data.Int.Order.0.Int.lt_iff_le_and_not_ge.match_1_1 t=16.652s
+con-ron: install 2000/8128 thm Finset.mem_univ._simp_1 t=18.018s
+con-ron: install 3000/8128 thm List.mem_attach t=18.739s
+con-ron: install 4000/8128 def Prod.lex t=19.417s
+con-ron: install 5000/8128 thm Finset.disjiUnion._proof_1 t=19.788s
+con-ron: install 6000/8128 thm Order.max_of_succ_le t=20.014s
+con-ron: install 7000/8128 def AddSubmonoid.casesOn t=20.315s
+con-ron: install 8000/8128 thm SG.one_in t=20.505s
+con-ron: install done: 8128/8128 declarations installed, 7783 checks pending t=36.341s (install 32.091s)
+con-ron: check 1000/7783 definition _private.Init.Data.Int.DivMod.Bootstrap.0.Int.natAbs_dvd_natAbs.match_1_1 t=37.567s
+con-ron: check 2000/7783 theorem _private.Init.Data.List.Pairwise.0.List.pairwise_flatten._simp_1_2 t=39.203s
+con-ron: check 3000/7783 theorem Multiset.mem_attach t=41.594s
+con-ron: check 4000/7783 theorem Lean.Grind.CommRing.Mon.grevlex_k_eq_grevlex t=43.335s
+con-ron: check 5000/7783 definition Nat.instMulZeroClass t=48.654s
+con-ron: check 6000/7783 theorem Multiset.sum_le_sum_of_rel_le t=53.277s
+con-ron: check 7000/7783 theorem Function.Embedding.coeFn_mk t=65.335s
+con-ron: check done: 7783/7783 t=75.247s (check 38.906s)
+con-ron: done: parse 4.250s, install 32.091s, check 38.906s, 1 worker t=75.247s
+con-ron: accepted 8097 declarations (--verified)
+direct-con-ron exit=0
+2026-12-13T16:58:07Z

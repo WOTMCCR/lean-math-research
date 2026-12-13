@@ -1,0 +1,12 @@
+2026-12-13T08:52:40.640460+00:00
+Controls only: original exports unchanged; all modified data in temporary directories.
+Challenge.ndjson c720e46335dd3bcd791363861a8c588d0c14809fb7497c9696ab9ce0f03f45fe
+Solution.ndjson 72babb3be5eb9aa7a9df10c6f22277ec21cccde63b30c50aab8cf31653db9b2d
+Changed theorem: require the cactus to have order at least three instead of two.
+error: Challenge and solution theorem statement do not match: 'CactusExtremality.cactus' exit 1
+Changed transitive definition body: allow a marked degree-three vertex, preserving theorem text.
+error: Const does not match between challenge and target 'Equality.LeafCode' exit 1
+Changed permissions only: disallow classical choice.
+error: Illegal axiom detected: 'Classical.choice' exit 1
+PASS: all three altered inputs were rejected for the intended reason.
+2026-12-13T08:53:35.780968+00:00

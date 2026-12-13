@@ -1,0 +1,9 @@
+2026-12-13T16:55:36+00:00
+lake comparator --config $TMP/covergap-final-source.json
+Standard sandbox; ephemeral toolchain kernel list derived from comparator.json
+b09f026f49a21c33cd5f5dae5147acbda2c2e42ebf3245d9cb0807f70c2610c3  comparator.json
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+2026-12-13T16:55:37+00:00

@@ -1,0 +1,4 @@
+graph,n,m,degree_histogram,cycles,rare,g,a,score
+one 23 25 [(1, 9), (2, 1), (3, 13)] 3 3 16 14 3
+two 23 25 [(1, 9), (2, 1), (3, 13)] 3 3 15 14 0
+PASS

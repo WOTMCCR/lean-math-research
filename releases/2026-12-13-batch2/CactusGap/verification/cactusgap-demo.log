@@ -1,0 +1,15 @@
+chain 0 {'n': 2, 'm': 1, 'eligible': 0, 'hot': 0, 'L3': 0, 'net': 0, 'holds': True, 'equality': True, 'gap_if_positive': 1}
+chain 1 {'n': 8, 'm': 8, 'eligible': 1, 'hot': 1, 'L3': 0, 'net': 1, 'holds': True, 'equality': True, 'gap_if_positive': 1}
+chain 2 {'n': 14, 'm': 15, 'eligible': 2, 'hot': 2, 'L3': 0, 'net': 2, 'holds': True, 'equality': True, 'gap_if_positive': 1}
+chain 3 {'n': 20, 'm': 22, 'eligible': 3, 'hot': 3, 'L3': 0, 'net': 3, 'holds': False, 'equality': False, 'gap_if_positive': 2}
+chain 6 {'n': 38, 'm': 43, 'eligible': 6, 'hot': 6, 'L3': 0, 'net': 6, 'holds': False, 'equality': False, 'gap_if_positive': 3}
+move [6] letters B to 3 sig one ticks 0 hot 0 root B->C
+move [5] letters B to 2 sig one ticks 0 hot 0 root B->C
+move [4] letters B to 1 sig one ticks 0 hot 0 root B->C
+move [3, 2, 1] letters CCC to 0 sig zero ticks 2 hot 1 root B->B
+move [5] letters B to 2 sig one ticks 0 hot 0 root B->C
+move [6] letters B to 3 sig one ticks 0 hot 0 root B->C
+move [2, 3, 0] letters CCB to 1 sig force ticks 2 hot 0 root B->A
+move [4] letters B to 1 sig one ticks 0 hot 0 root A->A
+same cactus, two roots: {'n': 7, 'm': 7, 'eligible': 1, 'hot': 1, 'L3': 1, 'net': 0, 'holds': True, 'equality': True, 'gap_if_positive': 1} {'n': 7, 'm': 7, 'eligible': 1, 'hot': 0, 'L3': 0, 'net': 0, 'holds': True, 'equality': True, 'gap_if_positive': 1}
+PASS: square chains c=0..100; differing hot counts; disconnected, non-cactus and duplicate rejected.

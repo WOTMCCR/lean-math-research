@@ -1,0 +1,133 @@
+version: v0.4
+project:
+  name: The sharp cyclomatic envelope for the 2-domination number minus the annihilation number
+  description: Over all connected finite simple graphs of order at least two and cyclomatic rank c, the largest
+    difference is exactly 1 + floor(c/3). The upper bound, attainment for each c, and three auxiliary estimates
+    are formally proved.
+  authors:
+  - CCR (WOTMCCR)
+  responsible_maintainers:
+  - CCR (WOTMCCR)
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C69
+  - 05C07
+  - 05C35
+sources:
+- title: The sharp cyclomatic envelope for the 2-domination number minus the annihilation number
+  type: original-proof
+  relationship: other
+  note: The envelope is an independent extremal follow-up to a previously refuted conjecture. No claim of
+    absolute historical priority.
+- title: The annihilation number does not bound the 2-domination number from the above
+  type: paper
+  id: arXiv:1904.12141
+  location: https://arxiv.org/abs/1904.12141
+  authors:
+  - Jun Yue
+  - Shizhen Zhang
+  - Yiping Zhu
+  - Sandi Klavžar
+  - Yongtang Shi
+  relationship: background
+  note: The earlier counterexamples establish the same asymptotic slope. Lemma 3.2(i) already addresses low
+    cutoff. We do not solve the classification questions in Section 5.
+  author_endorsement: not-contacted
+- title: Relating the annihilation number and the 2-domination number of a tree
+  type: paper
+  id: https://www.sciencedirect.com/science/article/pii/S0012365X13004792
+  location: https://www.sciencedirect.com/science/article/pii/S0012365X13004792
+  authors:
+  - W. J. Desormeaux
+  - Michael A. Henning
+  - Douglas F. Rall
+  - Anders Yeo
+  relationship: background
+  note: Tree case.
+  author_endorsement: not-contacted
+- title: Relating the annihilation number and the 2-domination number for unicyclic graphs
+  type: paper
+  id: https://doi.org/10.2298/FIL2402637H
+  location: https://journal.pmf.ni.ac.rs/filomat/index.php/filomat/article/view/20290
+  authors:
+  - Xinying Hua
+  relationship: background
+  note: Unicyclic case.
+  author_endorsement: not-contacted
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/tree/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjecturesForMathlib/Combinatorics/SimpleGraph
+  relationship: builds-on
+  note: The four graph-invariant definitions in GapDomain and Challenge reproduce the pinned Apache 2.0 sources.
+    No upstream theorem statement is attributed to this project.
+status:
+  scope: Five public theorems in Solution.lean. The enumeration, literature searches, and historical priority
+    are not formalized.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: autonomous
+    models:
+    - OpenAI GPT-6.3 Astra
+    framework: Persistent research agent
+    tool_setup: Autonomous mathematical argument, primary-source triage, arithmetic diagnostics, Lean proof
+      development, traditional kernel replays and local Comparator checks.
+    cost:
+      wall_time: Mathematical core frozen 12:58 UTC on 13 December 2026 within the multi-target research window
+        begun at 05:37 UTC, with interruption. Further verification and packaging separate.
+      spend_usd: not tracked
+      hardware: Cloud Linux x86-64, pinned Lean and Mathlib dependency cache
+    prompting_notes: Autonomous mathematical research with primary-source checks, formal verification, and
+      no unsupported priority claims.
+  spend_usd: not tracked
+  notes: The human commissioned and scoped the research. The autonomous model selected the target, derived
+    the mathematical arguments, wrote the formalization and prose and ran the checks. Additional automated
+    mathematical reviewers tested the argument and recounted the source alignment. No human mathematical authorship
+    or human review of the proof is implied.
+fidelity:
+  divergences: The independently formulated statements give a rank-wise maximum, not the original false universal
+    inequality or a classification. k-domination quantifies only over vertices outside the set. Degree submultisets
+    retain multiplicities. The natural-number subtraction for m+1 minus n is exact by connectivity.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Separate automated proof and statement review within the same research project
+  notes: Independent automated checking of graph semantics, exact small instances, mathematical proof, prior
+    art, axiom lists and kernel replay. Not human peer review or registry review.
+alignment:
+  namespace: TwoDomination
+  statements:
+  - source: Report, Theorem 1, upper bound
+    lean: TwoDomination.cyclomatic_bound
+    module: Solution
+    status: proved
+    note: Rank-wise upper bound for all connected finite simple graphs of order at least two.
+  - source: Report, Theorem 1, sharpness
+    lean: TwoDomination.attainment
+    module: Solution
+    status: proved
+    note: Witness at each rank c of order 6c+2 and size 7c+1.
+  - source: Report, Lemma 2
+    lean: TwoDomination.degree_cap
+    module: Solution
+    status: proved
+    note: Universal degree-excess estimate at every cap at least two.
+  - source: Report, Lemma 3
+    lean: TwoDomination.leaf_edge
+    module: Solution
+    status: proved
+    note: Edge and leaf estimate for ordinary 2-domination.
+  - source: Report, Lemma 4
+    lean: TwoDomination.cutoff_refinement
+    module: Solution
+    status: proved
+    note: Sharper high-cutoff inequality for a lowest-degree prefix of size a+1.
+acknowledgements: Lean and Mathlib contributors, and the mathematical sources identified in SOURCES.md. The
+  proof is independent of the diagnostic scripts.

@@ -1,0 +1,78 @@
+diff --git a/work/2026-12-13/projects/HardGap/Challenge.lean b/work/2026-12-13/projects/HardGap/Challenge.lean
+index 124b5c8..5032a88 100644
+--- a/work/2026-12-13/projects/HardGap/Challenge.lean
++++ b/work/2026-12-13/projects/HardGap/Challenge.lean
+@@ -69,6 +69,7 @@ def tips (P : Input) (k : ℕ) : ℕ := 2*(P.n+3*k)+P.m+2+3*tiles P
+ 
+ abbrev Point (P : Input) (k : ℕ) := Fin P.n ⊕ Fin (3*k)
+ 
++set_option deriving.decEq.linear_construction_threshold 100 in
+ inductive Node (P : Input) (k : ℕ)
+   | hub
+   | fst
+@@ -175,7 +176,7 @@ def graph (P : Input) (k : ℕ) : SimpleGraph (Node P k) where
+       intro v w h
+       cases v with
+       | hub =>
+-        simp only [nbr, mem_union, mem_insert, mem_singleton, mem_image] at h
++        rw [nbr, mem_union, mem_union, mem_insert, mem_singleton, mem_image, mem_image] at h
+         rcases h with ((rfl | rfl) | ⟨_, _, rfl⟩) | ⟨_, _, rfl⟩ <;> simp [nbr]
+       | fst =>
+         simp [nbr] at h
+@@ -184,7 +185,7 @@ def graph (P : Input) (k : ℕ) : SimpleGraph (Node P k) where
+         simp [nbr] at h
+         rcases h with rfl; simp [nbr]
+       | x u =>
+-        simp only [nbr, mem_union, mem_insert, mem_singleton, mem_image] at h
++        rw [nbr, mem_union, mem_insert, mem_insert, mem_singleton, mem_image] at h
+         rcases h with (rfl | rfl | rfl) | ⟨j,hj,rfl⟩
+         · exact mem_union_left _ (mem_union_right _ (mem_image.mpr ⟨u,mem_univ _,rfl⟩))
+         · simp [nbr]
+@@ -197,7 +198,7 @@ def graph (P : Input) (k : ℕ) : SimpleGraph (Node P k) where
+         simp [nbr] at h
+         rcases h with rfl; simp [nbr]
+       | y j =>
+-        simp only [nbr, mem_insert, mem_image] at h
++        rw [nbr, mem_insert, mem_image] at h
+         rcases h with rfl | ⟨u,hu,rfl⟩
+         · simp [nbr]
+         · exact mem_union_right _ (mem_image.mpr ⟨j,mem_filter.mpr ⟨mem_univ _,hu⟩,rfl⟩)
+diff --git a/work/2026-12-13/projects/HardGap/HDomain.lean b/work/2026-12-13/projects/HardGap/HDomain.lean
+index 65f5479..5190c0d 100644
+--- a/work/2026-12-13/projects/HardGap/HDomain.lean
++++ b/work/2026-12-13/projects/HardGap/HDomain.lean
+@@ -69,6 +69,7 @@ def tips (P : Input) (k : ℕ) : ℕ := 2*(P.n+3*k)+P.m+2+3*tiles P
+ 
+ abbrev Point (P : Input) (k : ℕ) := Fin P.n ⊕ Fin (3*k)
+ 
++set_option deriving.decEq.linear_construction_threshold 100 in
+ inductive Node (P : Input) (k : ℕ)
+   | hub
+   | fst
+@@ -175,7 +176,7 @@ def graph (P : Input) (k : ℕ) : SimpleGraph (Node P k) where
+       intro v w h
+       cases v with
+       | hub =>
+-        simp only [nbr, mem_union, mem_insert, mem_singleton, mem_image] at h
++        rw [nbr, mem_union, mem_union, mem_insert, mem_singleton, mem_image, mem_image] at h
+         rcases h with ((rfl | rfl) | ⟨_, _, rfl⟩) | ⟨_, _, rfl⟩ <;> simp [nbr]
+       | fst =>
+         simp [nbr] at h
+@@ -184,7 +185,7 @@ def graph (P : Input) (k : ℕ) : SimpleGraph (Node P k) where
+         simp [nbr] at h
+         rcases h with rfl; simp [nbr]
+       | x u =>
+-        simp only [nbr, mem_union, mem_insert, mem_singleton, mem_image] at h
++        rw [nbr, mem_union, mem_insert, mem_insert, mem_singleton, mem_image] at h
+         rcases h with (rfl | rfl | rfl) | ⟨j,hj,rfl⟩
+         · exact mem_union_left _ (mem_union_right _ (mem_image.mpr ⟨u,mem_univ _,rfl⟩))
+         · simp [nbr]
+@@ -197,7 +198,7 @@ def graph (P : Input) (k : ℕ) : SimpleGraph (Node P k) where
+         simp [nbr] at h
+         rcases h with rfl; simp [nbr]
+       | y j =>
+-        simp only [nbr, mem_insert, mem_image] at h
++        rw [nbr, mem_insert, mem_image] at h
+         rcases h with rfl | ⟨u,hu,rfl⟩
+         · simp [nbr]
+         · exact mem_union_right _ (mem_image.mpr ⟨j,mem_filter.mpr ⟨mem_univ _,hu⟩,rfl⟩)

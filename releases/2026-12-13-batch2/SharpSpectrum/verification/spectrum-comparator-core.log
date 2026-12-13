@@ -1,0 +1,12 @@
+2026-12-13T10:04:24.324439+00:00
+Static checks only. Not an isolated end-to-end result.
+Targets: SharpSpectrum.degree_sequence SharpSpectrum.parameters SharpSpectrum.sizes SharpSpectrum.maximum SharpSpectrum.wowii299
+Legal axioms: propext Classical.choice Quot.sound
+Primitive targets: Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Challenge.ndjson 2d4ce53b7b9b7fc80c3e46bb8daeec6ea2548650abfa385716830c4ee8c5f3e3
+Solution.ndjson 3aaf850454d5c76b371e278504c86d96359e007f000bcb5c94bcffb0268716d7
+libLake_shared.so 3a90c61f6819ae03f2bb4e9564207812f68639fac13449caf843d44d73e5d7b1
+PASS Lake.Check.compareAt: exported theorem targets and transitive statement constants.
+PASS Lake.Check.checkAxioms: exported proof dependencies under the configured whitelist.
+exit 0
+2026-12-13T10:04:51.016136+00:00

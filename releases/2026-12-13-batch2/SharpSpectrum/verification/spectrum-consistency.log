@@ -1,0 +1,9 @@
+2026-12-13T10:24:09+00:00
+Compare first and clean-rebuild exports, byte by byte
+PASS cmp first and clean Challenge.ndjson
+2d4ce53b7b9b7fc80c3e46bb8daeec6ea2548650abfa385716830c4ee8c5f3e3  Challenge.ndjson
+PASS cmp first and clean Solution.ndjson
+3aaf850454d5c76b371e278504c86d96359e007f000bcb5c94bcffb0268716d7  Solution.ndjson
+Verify proof sources, comparator, lockfiles, and build scripts against core 67e1bf6
+PASS: no differences.
+2026-12-13T10:24:09+00:00

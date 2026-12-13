@@ -1,0 +1,25 @@
+2026-12-13T16:51:22Z
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: parse done: 8124 fold records — 8116 declarations after the 8 built-in prelude records (7 stream copies of prelude records dropped) t=1.448s (parse 1.448s)
+con-ron: install 0/8124 basis t=1.449s
+con-ron: install 1000/8124 thm Int.not_le t=23.542s
+con-ron: install 2000/8124 def Lean.Omega.Constraint.combine t=23.988s
+con-ron: install 3000/8124 thm Std.ReflCmp.compare_self t=24.162s
+con-ron: install 4000/8124 inductive SemilatticeSup t=24.471s
+con-ron: install 5000/8124 thm Multiset.decidableEq._proof_2 t=24.901s
+con-ron: install 6000/8124 thm smul_eq_mul t=25.265s
+con-ron: install 7000/8124 thm _private.Mathlib.Data.List.Dedup.0.List.dedup_cons_of_notMem'._simp_1_1 t=25.630s
+con-ron: install 8000/8124 thm Fin.instLinearOrderPackage._proof_6 t=25.839s
+con-ron: install done: 8124/8124 declarations installed, 7783 checks pending t=41.383s (install 39.935s)
+con-ron: check 1000/7783 theorem Nat.mul_lt_mul_of_pos_left t=42.297s
+con-ron: check 2000/7783 theorem _private.Init.Data.Int.LemmasAux.0.Int.neg_nonpos_iff._proof_1_1 t=43.617s
+con-ron: check 3000/7783 theorem List.forall_mem_pwFilter t=46.266s
+con-ron: check 4000/7783 theorem List.push_toArray t=48.001s
+con-ron: check 5000/7783 definition OrderDual.instLT t=50.271s
+con-ron: check 6000/7783 theorem HG.instDecidableEqNode.decEq._proof_220 t=55.709s
+con-ron: check 7000/7783 theorem Multiset.Pi.cons._proof_1 t=62.229s
+con-ron: check done: 7783/7783 t=75.549s (check 34.166s)
+con-ron: done: parse 1.448s, install 39.935s, check 34.166s, 1 worker t=75.549s
+con-ron: accepted 8093 declarations (--verified)
+direct-con-ron exit=0
+2026-12-13T16:52:38Z

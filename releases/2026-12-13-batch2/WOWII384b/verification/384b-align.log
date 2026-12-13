@@ -1,0 +1,11 @@
+PASS: three definitions identical in Challenge and Solution sources; no definition holes.
+PASS: all five theorem headers equal; five placeholders only in Challenge.lean.
+PASS: elementary token scan, not a substitute for axiom audit or kernel replay.
+Formal Conjectures source pin 8d74a57aadafa82413b97f04af34c2b363427eef
+Domination.lean 280c9718798d667f2e08836455f16e61821f2002b17a84c8d5f4f58020c53b34
+PASS: copied definition including body: IsKDominating
+PASS: copied definition including body: kDominationNumber
+Degrees.lean 0513b1ca92d4b81334f9ab14d7be8966758a0f87716b275cdad31b95d093c01f
+PASS: copied definition including body: numTrianglesAtVertex
+GraphConjecture384b.lean a29775464c5aad3cce7d172b0371732e774a03ce193981a841b08bb53b20c8f1
+PASS: the same image and floor inequality; extra spectrum hypothesis, no connectivity/order needed.

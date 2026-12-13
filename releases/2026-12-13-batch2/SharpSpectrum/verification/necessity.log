@@ -1,0 +1,16 @@
+2026-12-13T09:44:45+00:00
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+'Equality.forest_mark_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.regular_tips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_twos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.conjecture299' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom audit exit 0
+replaying DegreeConsequences
+replaying DegreeShape
+replaying CactusStats
+replaying MarkedStats
+Module kernel exit 0
+2026-12-13T09:45:32+00:00

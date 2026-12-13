@@ -1,0 +1,68 @@
+exact total domination and annihilation domain copied from already verified pinned #298 domain bee7f303b93bf9acfa5127bbedc5fa9c0b61bb18454cb6134b9963a266b35075
+matched comparator header cactus da4e6e1f11b497379d9484c3e9aa1c7f65262c67ab2de08daca2141b8530b867
+matched comparator header block_graph ae7d4c510b22f73ca4b30cfcf4926d84b111129e06eee141c17de8bc15d84653
+matched comparator header triangle c0bb549e8837f212345245610b6f1f4100643817725d93cde56a6ff801efc105
+matched comparator header criterion 487dd281edb119f68105ee79fc1c2f7cbd1448fca4f2598e3cd3247056f13aae
+matched comparator header identified_hexagons f714dd3dbdcf8652edf7d01ce7a4fc7fde8fc7cd6603debaa4bfb8703d11119c
+exact normalized shared endpoint definition right CactusDefs.lean 283ef32ca952da750b8dc37965bacf91bc7c5fb9fe10641927cfd1d2371e96e3
+exact normalized shared endpoint definition left CactusDefs.lean 41248654e90e3cd6762e2e3636004edecbd52e970a272b7c7eddbb8a0da4ba7f
+exact normalized shared endpoint definition Ring CactusDefs.lean e6efc0cc31358f61dab500634fbdaa31844b24cae2ec1acfa4e2b66c9d048973
+exact normalized shared endpoint definition Ring.verts CactusDefs.lean 951c9a4e59526d3e4c6743ea5b37b5d0fc7c2665eedbc5f08890f4d8d8bea4d8
+exact normalized shared endpoint definition Ring.occupied CactusDefs.lean c78c79e872aebd419f5fb8f37ee785ea7e8eb3cee326dfc897b436a795aadd2f
+exact normalized shared endpoint definition Ring.terminal CactusDefs.lean e97a11636c520ee9a5c15a9be8f1298aa2fbdc90604e763c7883a70caa5f2fff
+exact normalized shared endpoint definition Ring.prune CactusDefs.lean fe0c681e718d7e187c99a9ff3ba78468ca03446768e688545cd9b4b4389c375d
+exact normalized shared endpoint definition Joined CactusDefs.lean 10934cae4484ed82f15aba70ab6c8a65daa76ff7629e44b6d6edfd707756da71
+exact normalized shared endpoint definition Ring.hasEdge CactusEdges.lean 4d284672d843d7d6786c621a1480577d3baf58bc19a10944959c2cc5a4daa831
+exact normalized shared endpoint definition EdgeCactus CactusEdges.lean 5aab8fe1eb9e4b7313f2cb804e86bbe67c8a86729dcaa2ac1c7333129579eda6
+exact normalized shared endpoint definition LeafCode TreeCode.lean 5836634191fb454a480152600e63c1c73d14c33a76508c22569e90e7619519fe
+exact normalized shared endpoint definition CactusForm CactusForms.lean 8a0d2d75f5f582b6a55ec49806401471369f0a1d450b3cb6244bf8b88c761852
+exact normalized shared endpoint definition row Hexagons.lean 8c45d3e1c4b1efa798ca02638081c1bc64cfe24700412640c7f1afcb434d4482
+exact normalized shared endpoint definition G Hexagons.lean d2dcd7032511646355ff650d52a999ae3220e4e942d0b253057edf20350d2087
+public structural closure does not mention any optimization or internal Reduction
+source trust token screen Axioms.lean []
+source trust token screen BinaryPatterns.lean []
+source trust token screen Boundary.lean []
+source trust token screen Branches.lean []
+source trust token screen CactusBridge.lean []
+source trust token screen CactusDefs.lean []
+source trust token screen CactusEdges.lean []
+source trust token screen CactusForms.lean []
+source trust token screen Challenge.lean ['sorry', 'sorry', 'sorry', 'sorry', 'sorry']
+source trust token screen Classification.lean []
+source trust token screen Compression.lean []
+source trust token screen CoverBasics.lean []
+source trust token screen CoverPairs.lean []
+source trust token screen Cutoff.lean []
+source trust token screen CycleBudget.lean []
+source trust token screen Expansion.lean []
+source trust token screen ForestDual.lean []
+source trust token screen Frontiers.lean []
+source trust token screen Gluing.lean []
+source trust token screen GraphTools.lean []
+source trust token screen Hexagons.lean []
+source trust token screen Local.lean []
+source trust token screen LowCut.lean []
+source trust token screen MixedCover.lean []
+source trust token screen Pruning.lean []
+source trust token screen RingPatterns.lean []
+source trust token screen RingTools.lean []
+source trust token screen RootGrowth.lean []
+source trust token screen Sharp.lean []
+source trust token screen Solution.lean []
+source trust token screen Spines.lean []
+source trust token screen StepCounts.lean []
+source trust token screen Supports.lean []
+source trust token screen TotalDomain.lean []
+source trust token screen TreeCode.lean []
+source trust token screen TreeEnd.lean []
+source trust token screen Weighted.lean []
+source lock matches clean checkout mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+source lock matches clean checkout plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+source lock matches clean checkout LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+source lock matches clean checkout importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+source lock matches clean checkout proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+source lock matches clean checkout aesop 75d936c7af167cc93fac0d31237682fc2204591d
+source lock matches clean checkout Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+source lock matches clean checkout batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+source lock matches clean checkout Cli 2842b9871b04862f944c032e34052cb9448ccb71
+Challenge size lines/bytes: 200 7797

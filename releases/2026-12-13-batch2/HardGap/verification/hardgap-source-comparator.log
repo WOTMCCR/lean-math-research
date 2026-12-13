@@ -1,0 +1,9 @@
+2026-12-13T16:07:07+00:00
+lake comparator --config $TMP/hardgap-r2-source.json
+Standard sandbox; ephemeral toolchain kernel list derived from comparator.json
+fd61099b34c884616f9e4ab20d75bacfc58156a4e0f28502e26f663802bdd487  comparator.json
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+2026-12-13T16:07:08+00:00

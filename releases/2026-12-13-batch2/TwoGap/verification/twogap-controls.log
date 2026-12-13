@@ -1,0 +1,16 @@
+2026-12-13T13:10:42.883242+00:00
+Controls only: original exports unchanged; all modified data in temporary directories.
+Challenge.ndjson a12b3eb6f424527a51ffe6b659f0647c29fe5279ac340a5eaadc1c17868f387c
+Solution.ndjson 41496cd19543e4ecd5df63591fce53dcc3a8e4ca6be8ec84c3381685aa21f046
+Changed theorem: replace division by three with division by four.
+error: Challenge and solution theorem statement do not match: 'TwoDomination.cyclomatic_bound' exit 1
+Changed attainment: adjust the required number of vertices.
+error: Challenge and solution theorem statement do not match: 'TwoDomination.attainment' exit 1
+Changed 2-domination predicate: strict rather than weak demand.
+error: Const does not match between challenge and target 'SimpleGraph.IsKDominating' exit 1
+Changed annihilation predicate: strict rather than weak threshold.
+error: Const does not match between challenge and target 'SimpleGraph.annihilationNumber' exit 1
+Changed permissions only: disallow classical choice.
+error: Illegal axiom detected: 'Classical.choice' exit 1
+PASS: all five altered inputs were rejected for the intended reason.
+2026-12-13T13:11:57.032981+00:00

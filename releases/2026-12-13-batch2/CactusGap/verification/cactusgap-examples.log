@@ -1,0 +1,7 @@
+Twin examples, 23 vertices, 25 edges, each root and both edge orders:
+G [(0, 1), (1, 2), (2, 3), (3, 4), (4, 1), (2, 5), (4, 6), (3, 7), (7, 8), (8, 9), (9, 10), (10, 7), (8, 11), (10, 12), (9, 13), (13, 14), (14, 15), (15, 16), (16, 13), (14, 17), (16, 18), (15, 19), (0, 20), (20, 21), (20, 22)] (g,a,degrees,eligible,net,hot counts) (16, 14, [1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], 3, 3, {3})
+H [(0, 1), (1, 2), (2, 20), (3, 4), (4, 1), (2, 5), (4, 6), (3, 7), (7, 8), (8, 9), (9, 10), (10, 7), (8, 11), (10, 12), (9, 13), (13, 14), (14, 15), (15, 16), (16, 13), (14, 17), (16, 18), (15, 19), (3, 0), (20, 21), (20, 22)] (g,a,degrees,eligible,net,hot counts) (15, 14, [1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], 3, 0, {2})
+1cfb1c9688917d79dc59a9e9fc529af2780b9bceaa39f25bb61672c4ad4e72c3 {'inputs': 995, 'accepted': 102, 'certificates': 1296, 'varying_hot': 1, 'equality': 26}
+0002354f1ab3344a2706626a037ad15367bf23a2163aa68f552c3a169ca9a036 {'inputs': 11117, 'accepted': 188, 'certificates': 3008, 'varying_hot': 0, 'equality': 27}
+ad4fda3b6c7157e6711270cdc9cefdc06ac5154d7bd6ce295e1ac41808755c65 {'inputs': 261080, 'accepted': 596, 'certificates': 10728, 'varying_hot': 9, 'equality': 57}
+PASS: literal subset tests agree with color rules for every accepted graph and tested order.

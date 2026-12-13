@@ -1,0 +1,12 @@
+2026-12-13T08:52:19.559404+00:00
+Static checks only. Not an isolated end-to-end result.
+Targets: CactusExtremality.cactus CactusExtremality.block_graph CactusExtremality.triangle CactusExtremality.criterion CactusExtremality.identified_hexagons
+Legal axioms: propext Classical.choice Quot.sound
+Primitive targets: Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Challenge.ndjson c720e46335dd3bcd791363861a8c588d0c14809fb7497c9696ab9ce0f03f45fe
+Solution.ndjson 72babb3be5eb9aa7a9df10c6f22277ec21cccde63b30c50aab8cf31653db9b2d
+libLake_shared.so 3a90c61f6819ae03f2bb4e9564207812f68639fac13449caf843d44d73e5d7b1
+PASS Lake.Check.compareAt: exported theorem targets and transitive statement constants.
+PASS Lake.Check.checkAxioms: exported proof dependencies under the configured whitelist.
+exit 0
+2026-12-13T08:52:33.223991+00:00

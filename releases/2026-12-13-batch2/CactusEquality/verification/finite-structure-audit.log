@@ -1,0 +1,11 @@
+{
+  "K2": 1,
+  "block-5.2-cases": 3372,
+  "cyclic-certificates": 233,
+  "edge-cacti": 6734,
+  "graphs": 28135,
+  "labeled-tree-2attachments": 160,
+  "terminal-certificate-step": 697,
+  "tree-certificates": 363,
+  "trees": 1514
+}

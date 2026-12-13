@@ -1,0 +1,12 @@
+2026-12-13T10:04:51.240307+00:00
+Controls only: original exports unchanged; all modified data in temporary directories.
+Challenge.ndjson 2d4ce53b7b9b7fc80c3e46bb8daeec6ea2548650abfa385716830c4ee8c5f3e3
+Solution.ndjson 3aaf850454d5c76b371e278504c86d96359e007f000bcb5c94bcffb0268716d7
+Changed theorem: require four entries in the degree sequence instead of three.
+error: Challenge and solution theorem statement do not match: 'SharpSpectrum.degree_sequence' exit 1
+Changed transitive definition body: replace the required root count inequality, preserving theorem text.
+error: Const does not match between challenge and target 'Equality.DegreeShape' exit 1
+Changed permissions only: disallow classical choice.
+error: Illegal axiom detected: 'Classical.choice' exit 1
+PASS: all three altered inputs were rejected for the intended reason.
+2026-12-13T10:06:30.428808+00:00

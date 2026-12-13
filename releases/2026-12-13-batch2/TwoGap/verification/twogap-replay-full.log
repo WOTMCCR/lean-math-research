@@ -1,0 +1,150 @@
+2026-12-13T12:58:44.768346+00:00
++ lean --version
+exit 0
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+6f930ed8cd3eed9144dfb396b52356f01d85c9bf4b88cf3e8f7fd4f2de0901de Axioms.lean
+9210ade7a318703996b59fa8abaf7940fd1cc4df1750831ca728329a32ec83ab Challenge.lean
+f35b4f14e136ec165a0f4cf4f6e956c87bd21f8138f97960d229461d618b802f GapArcs.lean
+21875121ea3eb5e404118954e0a737fddf44de148f501c99bd8525daecd91fe9 GapCap.lean
+6b79253da8a577ef3ba393179c8bfff80138f7d12c1e82428e8cc339e845655f GapColor.lean
+bdecf1be44d0e0ac71073d25d7315540a837bbebf336a24b54112d493d738a0d GapDemand.lean
+6aee73361f7338562709f6d63e61cedba740d0739477add65250820fd8d151a3 GapDomain.lean
+21b3cf15a9f51ebe874d19e725c3c1190f7ff0798d4f3c113cb4d2db6ef9d0ee GapEdges.lean
+dff1caef4b52ed944edac8fd93fd38b0c426171b04d3688003a1c7e254814244 GapKeep.lean
+d34951d18cbefb0130dd362ef1d162e9b286073c667bfa719b7d3357218f1a99 GapLedger.lean
+9a632c86e13c18f0936a706551dd668df6bf5a0ded90e8c0e5c108adb31edda1 GapOmit.lean
+5484133f0b5ad0ea9bb8c2e3d7ebce5f284289d0f7dc5401a7085ae01891871f GapOrder.lean
+83342198b4363a7ea472c4d3bf5f6314c218949b6766939426c43a0174a07b3e GapShape.lean
+273aebefb1f2c5c024f98468b9abe612c5f578b7db8d76a8cd3498a400b514cd GapTiles.lean
+353caf7bea83e802df85768018be4aecedccc0c53f67714d5ec9247334bee5e2 GapTools.lean
+65384e87cd01e4c790510292a64439c3b9332694c8cf1383c518c99095e63d97 GapUpper.lean
+fd1976b8f6ddb3a88d850b8e277582122dd32affc8c7040ed2d39549b493f5a1 Solution.lean
+e2cce1b9a011975c293f728ef33200be93fcd6be06e042c1fef4bda652157d36 comparator.json
+24d595a56b5ffb2ba81cf2bcd3c3029f1c5b4462a1c97eba2d68ed0021fee31d lake-manifest.json
+5e32158368d1761502a6f962f4fbbca03863b66c834b1e54ab0102aafea859c1 lakefile.toml
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a lean-toolchain
++ python3 scripts/align.py
+PASS Domain bytes and SHA-256 1934 6aee73361f7338562709f6d63e61cedba740d0739477add65250820fd8d151a3
+PASS identical full statement: cyclomatic_bound 71d8556db6ea529c929f6cee874dfc319da4c76556a1d7c83bdadaaceb5db940
+PASS identical full statement: attainment 181ced50427bce1549ae024feda182d3bb6a8b2aa97b9156fbf824872663041c
+PASS identical full statement: degree_cap bedbf67f60e358180b5c17125706a2d1204099a5635b43d1270944107165050d
+PASS identical full statement: leaf_edge a9e97e0a8b5f1e2205151ad8260264a663dcf1fabab54b0495dfaab4b4caa298
+PASS identical full statement: cutoff_refinement d3150b86d68e30d33015e9cbfe4999dcee7eca2b3b102f05249adce86aaeac52
+PASS: 17 modules, five theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Optional upstream source comparison omitted. See README for the three files.
+exit 0
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapDomain.olean GapDomain.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapTools.olean GapTools.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapArcs.olean GapArcs.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapOrder.olean GapOrder.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapLedger.olean GapLedger.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapKeep.olean GapKeep.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapOmit.olean GapOmit.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapCap.olean GapCap.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapColor.olean GapColor.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapUpper.olean GapUpper.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapTiles.olean GapTiles.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapEdges.olean GapEdges.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapShape.olean GapShape.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapDemand.olean GapDemand.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Solution.olean Solution.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Axioms.olean Axioms.lean
+exit 0
+'TwoDomination.cyclomatic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDomination.attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDomination.degree_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDomination.leaf_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDomination.cutoff_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.annihilation_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.least_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.small_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Ledger.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Ledger.omit_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Ledger.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.paired_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 25 axiom audits, no axioms outside the three allowed.
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=false -o $WORK/Challenge.olean Challenge.lean
+exit 0
+Challenge.lean:53:8: warning: declaration uses `sorry`
+Challenge.lean:60:8: warning: declaration uses `sorry`
+Challenge.lean:69:8: warning: declaration uses `sorry`
+Challenge.lean:76:8: warning: declaration uses `sorry`
+Challenge.lean:83:8: warning: declaration uses `sorry`
++ leanchecker -v --fresh Solution
+replaying Solution with --fresh
+exit 0
+2026-12-13T13:09:01.242223+00:00
++ leanexport Challenge -- Quot Quot.mk Quot.lift Quot.ind TwoDomination.cyclomatic_bound TwoDomination.attainment TwoDomination.degree_cap TwoDomination.leaf_edge TwoDomination.cutoff_refinement propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Challenge.ndjson
+24867501 a12b3eb6f424527a51ffe6b659f0647c29fe5279ac340a5eaadc1c17868f387c Challenge.ndjson
++ leanexport Solution -- Quot Quot.mk Quot.lift Quot.ind TwoDomination.cyclomatic_bound TwoDomination.attainment TwoDomination.degree_cap TwoDomination.leaf_edge TwoDomination.cutoff_refinement propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Solution.ndjson
+39219984 41496cd19543e4ecd5df63591fce53dcc3a8e4ca6be8ec84c3381685aa21f046 Solution.ndjson
+Direct checker runs below are distinct from the subsequent sandboxed Lake command.
++ leanchecker --from-export $WORK/Solution.ndjson
+Lean default kernel accepts the solution
+exit 0
++ con-ron --verified --jobs=1 $WORK/Solution.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 7844 declarations (--verified)
+exit 0
++ nanoda_bin $WORK/nanoda.json
+exit 0
+PASS: direct Lean default, con-ron and NanoDa checks.
+2026-12-13T13:10:31.985292+00:00
++ lake comparator --config $WORK/local-comparator.json --challenge-from-export $WORK/Challenge.ndjson --solution-from-export $WORK/Solution.ndjson
+exit 1
+Running con-ron kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+con-ron kernel rejected the solution
+Running nanoda kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+nanoda kernel rejected the solution
+Running Lean default kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+error: con-ron exited with 1
+Lean default kernel rejected the solution
+Sandboxed export-mode Comparator exit code: 1
+2026-12-13T13:10:36.018912+00:00

@@ -1,0 +1,33 @@
+# Verification record
+
+This package has exact Lean proofs, two fresh transitive Lean kernel replays, separate three-kernel checks of the same export, and an independent automated mathematical/source review. **The protected end-to-end Comparator did not pass in this environment.** No registry or upstream submission was made.
+
+## Scope and reproducibility
+
+* Audited proof revision: 904bb9f627bdfdce2906a7ad8490d17427e92dc6, project SparseGap. Added documentation and receipts do not change Lean source, build configuration, dependency lock or comparator.json. Check [the audited hashes](verification/independent/source-sha256.txt) against files here.
+* Lean 4.35.0-rc2 at 11acb17ec6b07a8f9e9173e6845197929540936b, Linux x86-64. Mathlib at 065356127b1dc0016f66b7283ce0ce2c4055aa55. [Separate Lake build](verification/sparsegap-lake-build.log) verifies the nine dependency source heads, then builds Challenge, Solution and Axioms with empty project outputs and a local dependency cache. It exited 0 on 13 December 2026 at 16:24:22 UTC.
+* [Source alignment](verification/sparsegap-align.log) checks that all six declarations have byte-identical statement text. The Challenge alone has six theorem placeholders. The four exact invariant definitions and one decision instance match the pinned upstream bodies on both sides. No placeholder, native decision oracle, unsafe declaration, custom axiom or Challenge import was found on the proof side.
+* [Primary strict rebuild and replay](verification/sparsegap-direct.log): 21 modules, warnings fatal except in Challenge; 116 actual axiom checks (1 axiom-free), all subsets of propext, Classical.choice and Quot.sound. The six endpoints use just these three. [Whole-import replay](verification/sparsegap-fresh.log) by leanchecker --fresh Solution exited 0 at 16:40:08 UTC. Fresh kernel replay is not the same as rebuilding Mathlib sources.
+* [Independent automated report](verification/independent/review-final.md), SHA-256 08aeba98d7fe2bd7c3eb7c706f7c350ea0de97fdaa7dc13fef0129e4d9084f97. The reviewer independently [matched the statements and axiom sets](verification/independent/semantics.log), [tested exact board optima](verification/independent/board-audit.log), and [rebuilt the 21 modules and replayed the whole import closure](verification/independent/rebuild.log) with exit 0 at 16:46:23 UTC. All 32 entries in the original independent manifest (SHA-256 dc146b6285d95ff8092bbb207cab219002d7e81594f6841282176c6f22439b3c) were verified before packaging. Only a portable subset of these files is bundled; [its checksums](verification/independent/SHA256SUMS) are taken without modifying the files. The two large exports are reproducible, not bundled.
+
+## Comparator and direct checks
+
+Independent and primary exports agree byte-for-byte. An early, non-release draft used module-specific proof helpers in the board definition. The formulas were preserved while explicit natural-number terms and a direct proof of symmetry were used instead. Before release the revised sources were built in an empty output directory and the full verification repeated. No checker was relaxed. The independent checker also [examined 6,551 constants](verification/independent/closure-diff.log) in the shared statement closure.
+
+| Export | Bytes | SHA-256 |
+|---|---:|---|
+| Challenge.ndjson | 27,272,645 | adbdff376a59301b4dff9e557b0044506d7b997e820e499a19a1ce5b461d43a6 |
+| Solution.ndjson | 39,790,301 | b04e4eeec98f87128d574d197dd410faf4548e2832f177704860d550e2f0caa8 |
+
+1. [Static checks](verification/sparsegap-static.log) passed for the exported target types and permitted proof dependencies, using Lake.Check.compareAt and Lake.Check.checkAxioms in the pinned Linux library. The [independent static check](verification/independent/static-comparator-core.log) also passed.
+2. Seven [negative controls](verification/sparsegap-controls.log) separately changed the threshold, girth lower bound, baseline of the path optimum, source independence condition, 2-domination predicate, annihilation predicate, or whitelist for classical choice. All seven were rejected for the intended reason.
+3. **Direct kernels:** Lean default, con-ron in verified mode with one job (8,023 declarations accepted), and NanoDa all exited 0 on the same solution export. See [commands and results](verification/sparsegap-direct.log). The independent direct receipts are [Lean](verification/independent/direct-lean-export.log), [con-ron](verification/independent/direct-con-ron.log), and [NanoDa](verification/independent/direct-nanoda.log).
+4. **Protected path blocked:** the [source-mode attempt](verification/sparsegap-source-comparator.log) stopped at dependency resolution when bubblewrap could not create /root on a read-only filesystem. The [export-mode attempt](verification/sparsegap-direct.log) exited 1; bubblewrap was denied a NETLINK_ROUTE socket before isolated checkers could run. The [independent command](verification/independent/official-export-comparator.log) encountered the same restriction. The command's rejection text refers to failed isolated launches. No sandbox was weakened. A compatible protected host and the owner's authorization are still needed before any public submission.
+
+## Supplementary evidence
+
+* The [encoder checks](verification/sparsegap-transform.log) cover 360 clique reductions, 209 connected planar-subcubic inputs with thresholds and 96 additional board constructions including BFS cycle checks. They verify actual output witnesses and sorted degree budgets, not all output subsets.
+* The independent [board diagnostic](verification/independent/board-audit.log) uses a separate exact solver on 56 boards, with 30 repeated-edge lists and seven acyclic outputs. A [second check](verification/independent/prose-audit.log) covers 40 threshold and graph combinations, five component joins and ten plane rotation systems. Its choices of stride and input padding need not reproduce the encoder's exact profile; the assertions concern invariance within the chosen dimensions. Run `python3 verification/independent/board-audit.py` and `python3 verification/independent/prose-audit.py`. Neither test is an input to Lean.
+* [Draft metadata](verification/sparsegap-metadata.log) was checked against v0.4.schema.json (SHA-256 25ff6b25ca4511635aff4443cf20480c15e59dddf19591c730950b442ea54fce), arxiv-codes.json (3b339cf140a914c50bab39b1c44df2437ce3984bd09bb2150fcb0edd60eda776) and msc.json (b4de69f1f562da01e0f4580cecc0ab36098f5297bb7cdd669c8ec3b0d3606060). The [registry index screen](verification/sparsegap-palomar.log), revision 2642, and [literature notes](SOURCES.md) are bounded checks, not proof of novelty.
+
+See [offline commands and module map](README.md).

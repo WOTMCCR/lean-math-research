@@ -1,0 +1,9 @@
+2026-12-13T10:03:58+00:00
+lake comparator --config $TMP/spectrum-source.json
+Standard sandbox; ephemeral toolchain kernel list derived from comparator.json
+48b9696b2e8dffabb4c0d5cd62e7766506f49a0c825081d96bdbb9ef57fdc19d  comparator.json
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+2026-12-13T10:03:59+00:00

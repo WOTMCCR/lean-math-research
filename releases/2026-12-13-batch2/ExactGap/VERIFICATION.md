@@ -1,0 +1,31 @@
+# Verification record
+
+This package has exact Lean proofs, two fresh transitive Lean kernel replays, separate three-kernel checks of the same export, and an independent automated mathematical/source review. **The protected end-to-end Comparator did not pass in this environment.** No registry or upstream submission was made.
+
+## Scope and reproducibility
+
+* Audited proof revision: fcdeeaed13fb970a70d6f7e17ec3cdc36baf9dca, project ExactGap. Added documentation and receipts do not change Lean source, build configuration, dependency lock or comparator.json. Check [the audited hashes](verification/independent/source-sha256.txt) against files here.
+* Lean 4.35.0-rc2 at 11acb17ec6b07a8f9e9173e6845197929540936b, Linux x86-64. Mathlib at 065356127b1dc0016f66b7283ce0ce2c4055aa55. [Separate Lake build](verification/exactgap-lake-build.log) verifies the nine dependency source heads, then builds Challenge, Solution and Axioms with empty project outputs and a local dependency cache. It exited 0 on 13 December 2026 at 14:14:36 UTC.
+* [Source alignment](verification/exactgap-align.log) checks that all six declarations have byte-identical statement text. The Challenge alone has six theorem placeholders. The four exact invariant definitions and one decision instance match the pinned upstream bodies on both sides. No placeholder, native decision oracle, unsafe declaration, custom axiom or Challenge import was found on the proof side.
+* [Primary strict rebuild and replay](verification/exactgap-replay-full.log): 71 modules, warnings fatal except in Challenge; 66 actual axiom lists, all subsets of propext, Classical.choice and Quot.sound. The six endpoints use just these three. Whole-import replay by leanchecker --fresh Solution exited 0 at 14:25:47 UTC. Fresh kernel replay is not the same as rebuilding Mathlib sources.
+* [Independent automated report](verification/independent/review-final.md), SHA-256 e825e6bd6a4b5981133ddb0b8f17b7b178b1890e3055adac1750b408662ef0b6. The reviewer independently [matched the statements and axiom sets](verification/independent/semantics.log), [tested the marked rigidity, robust choices and fixed-order claims](verification/independent/exact-structures.log), and [rebuilt the 71 modules and replayed the whole import closure](verification/independent/rebuild.log) with exit 0 at 14:25:47 UTC. All 31 entries in the original independent manifest (SHA-256 d12eb3676d412af759d36e1da5a9007b0fdcaca4eb619b7b0a0495c48ccb40c1) were verified before packaging. Only a portable subset of these files is bundled; [its checksums](verification/independent/SHA256SUMS) are taken without modifying the files. The two large exports are reproducible, not bundled.
+
+## Comparator and direct checks
+
+Independent and primary exports agree exactly.
+
+| Export | Bytes | SHA-256 |
+|---|---:|---|
+| Challenge.ndjson | 24,904,815 | f3393fb74e1733635300b43689aff70ff71016c7b13438fa8d87f34b19f7abce |
+| Solution.ndjson | 67,589,348 | ac2bc80bcc9a4a5b6d05a08a0f9b4cd08a157b2e1c733f466089e8d8395a2109 |
+
+1. [Static checks](verification/exactgap-static.log) passed for the exported target types and permitted proof dependencies, using Lake.Check.compareAt and Lake.Check.checkAxioms in the pinned Linux library. The [independent static check](verification/independent/static-comparator-core.log) also passed.
+2. Seven [negative controls](verification/exactgap-controls.log) separately changed the first exceptional order, the edge surcharge, square cardinality, the marked threshold, 2-domination predicate, annihilation predicate, or whitelist for classical choice. All seven were rejected for the intended reason.
+3. **Direct kernels:** Lean default, con-ron in verified mode with one job (9,915 declarations accepted), and NanoDa all exited 0 on the same solution export. See [commands and results](verification/exactgap-replay-full.log). The independent direct receipts are [Lean](verification/independent/direct-lean-export.log), [con-ron](verification/independent/direct-con-ron.log), and [NanoDa](verification/independent/direct-nanoda.log).
+4. **Protected path blocked:** the [source-mode attempt](verification/exactgap-source-comparator.log) stopped at dependency resolution when bubblewrap could not create /root on a read-only filesystem. The [export-mode attempt](verification/exactgap-replay-full.log) exited 1; bubblewrap was denied a NETLINK_ROUTE socket before isolated checkers could run. The [independent command](verification/independent/official-export-comparator.log) encountered the same restriction. The command's rejection text refers to failed isolated launches. No sandbox was weakened. A compatible protected host and the owner's authorization are still needed before any public submission.
+
+## Supplementary evidence
+
+The primary [example generator](verification/exactgap-witnesses.log) checks the exact invariants of 47 constructed graphs with two to 39 vertices by enumerating omissions outside the compulsory leaves, without relying on the formula. The [exploratory marked-skeleton screen](verification/exactgap-seeds.log) covered 914,223 assignments on connected cores of orders 2–8 with maximum degree at most four. Its parameter sl measured a candidate slack in the cap-three estimate; it suggested the missing residue but does not prove it. Neither screen enumerates all graphs at the stated target orders. A separate automated reviewer tested [orders 2–7 and structural cases](verification/independent/exact-structures.log) and [11,988,768 connected graphs of orders 8–10](verification/independent/exact-finite.log). See [fixture checksums](verification/fixtures.sha256). These are diagnostics, not dependencies of Lean or evidence of novelty. [Draft metadata](verification/exactgap-metadata.log) was checked against v0.4.schema.json (SHA-256 25ff6b25ca4511635aff4443cf20480c15e59dddf19591c730950b442ea54fce), arxiv-codes.json (3b339cf140a914c50bab39b1c44df2437ce3984bd09bb2150fcb0edd60eda776) and msc.json (b4de69f1f562da01e0f4580cecc0ab36098f5297bb7cdd669c8ec3b0d3606060). The [registry index screen](verification/exactgap-palomar.log), revision 2642, and [literature notes](SOURCES.md) are bounded checks, not proof of novelty.
+
+See [offline commands and module map](README.md).

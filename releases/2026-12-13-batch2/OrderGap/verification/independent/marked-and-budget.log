@@ -1,0 +1,18 @@
+bridge_one_loss 8547
+connected_atlas_order_endpoints 995
+critical_saturated_label_assignments 18056
+forced_high_potential 179
+forced_markers 41403
+labeled_bridge_splits 50393
+mid_random_label_assignments 50080
+ordinary-vs-total sentinel K1,4: ordinary gamma2 4, total gamma 2
+d=3 odd-cut diagnostic: unrounded 5, rounded 3
+d=4 two-surcharge K3,3 residual phi 0 rebuilt packing 4
+d=4 two-surcharge K3,3 + residual edge residual phi -10 rebuilt packing 4
+joint chain exact 0 (2, 1, 0, 2, 1)
+joint chain exact 1 (20, 22, 3, 14, 12)
+joint chain exact 2 (38, 43, 6, 26, 23)
+joint chain exact 3 (56, 64, 9, 38, 34)
+joint chain exact 5 (92, 106, 15, 62, 56)
+joint chain exact 30 (542, 631, 90, 362, 331)
+PASS

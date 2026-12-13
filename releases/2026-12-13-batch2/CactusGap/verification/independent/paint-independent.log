@@ -1,0 +1,22 @@
+atlas_complete_reduction_schedules 8367
+atlas_memoized_graph_ink_states 2040
+atlas_distinct_terminal_score_examples 103
+atlas_graphs_with_variable_hot_count 1
+hot count is genuinely schedule-dependent (7, 7, 5, 4, 1) [(0, 1, 0, 2, 2), (1, 1, 1, 2, 2)] tuple order z,L2,L3,L4,q
+sharp chain c,n,m,g,a 0 2 1 2 1
+sharp chain c,n,m,g,a 1 8 8 6 5
+sharp chain c,n,m,g,a 2 14 15 10 9
+sharp chain c,n,m,g,a 3 20 22 14 12
+sharp chain c,n,m,g,a 4 26 29 18 16
+sharp chain c,n,m,g,a 5 32 36 22 20
+sharp chain c,n,m,g,a 6 38 43 26 23
+sharp chain c,n,m,g,a 20 122 141 82 75
+two squares sharing one root, exact gamma/ann/rare 6 6 1
+complete_reduction_schedules 8403
+connected_atlas_cacti 102
+connected_atlas_graphs_filtered 995
+distinct_terminal_score_examples 136
+graphs_with_variable_hot_count 2
+memoized_graph_ink_states 2058
+sampled_complete_schedules 306
+PASS

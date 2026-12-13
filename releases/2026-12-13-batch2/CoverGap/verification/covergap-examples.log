@@ -1,0 +1,4 @@
+sheets 4 order 272 size 280 a 178 witness 178 alpha 2 quotient cells 68
+sheets 4 order 272 size 280 a 178 witness 179 alpha 1 quotient cells 68
+sheets 24 order 12192 size 12768 a 7936 witness 7938 alpha 6 quotient cells 508
+summary only {'A': 115056, 'H': 690340, 'L': 100789058, 'R': 115056, 'core_order': 2708883684, 'core_size': 2708886276, 'girth_at_least': 690334, 'layers': 73, 'leaves': 2708878500, 'm': 5417764776, 'n': 5417762184, 'rings': 1296, 'sheets': 18}

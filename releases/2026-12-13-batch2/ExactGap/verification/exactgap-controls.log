@@ -1,0 +1,20 @@
+2026-12-13T14:29:26.094068+00:00
+Controls only: original exports unchanged; all modified data in temporary directories.
+Challenge.ndjson f3393fb74e1733635300b43689aff70ff71016c7b13438fa8d87f34b19f7abce
+Solution.ndjson ac2bc80bcc9a4a5b6d05a08a0f9b4cd08a157b2e1c733f466089e8d8395a2109
+Alter the first exceptional order.
+error: Challenge and solution theorem statement do not match: 'ExactGap.order_bound' exit 1
+Remove the extra edge at exactly the second step.
+error: Challenge and solution theorem statement do not match: 'ExactGap.fixed_budget_iff' exit 1
+Alter the size of an induced square tile in the minimal graph theorem.
+error: Challenge and solution theorem statement do not match: 'ExactGap.minimal_graphs' exit 1
+Change the marked hypothesis by one unit.
+error: Challenge and solution theorem statement do not match: 'ExactGap.marked_rigidity' exit 1
+Changed 2-domination predicate: strict rather than weak demand.
+error: Const does not match between challenge and target 'SimpleGraph.IsKDominating' exit 1
+Changed annihilation predicate: strict rather than weak threshold.
+error: Const does not match between challenge and target 'SimpleGraph.annihilationNumber' exit 1
+Changed permissions only: disallow classical choice.
+error: Illegal axiom detected: 'Classical.choice' exit 1
+PASS: all seven altered inputs were rejected for the intended reason.
+2026-12-13T14:32:31.279695+00:00

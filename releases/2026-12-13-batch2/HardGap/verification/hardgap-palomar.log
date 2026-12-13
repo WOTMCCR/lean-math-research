@@ -1,0 +1,62 @@
+Direct keyword screen of public Palomar results. Limited search, not proof of absence.
+2026-12-13T15:45:02.341306+00:00 https://data.palomar-registry.org/api/v1/results?q=annihilation%20number
+sha256 5d4ae61289ee132fc31f51a7c0f66593a2b7635945b83bae9e12f51c195b9c2f revision 2642 release ac494a927a211cfb7fca8b2969e342488e4b5a7832ea31de61518023b68f6d80 count 1 next? False dropped []
+  PALOMAR-2026-12-05-000073 TxGraffiti Conjecture 1: independence number, annihilation number and residue
+2026-12-13T15:45:05.436988+00:00 https://data.palomar-registry.org/api/v1/results?q=2-domination
+sha256 407026c2903cd14647b8ce02c7ea453148595e09f65c914056fca89710d36601 revision 2642 release ac494a927a211cfb7fca8b2969e342488e4b5a7832ea31de61518023b68f6d80 count 25 next? True dropped []
+  PALOMAR-2026-12-13-000030 Lean 4 disproof and repaired bound for WOWII Conjecture 399c
+  PALOMAR-2026-12-12-000039 A Lean refutation of Written on the Wall II Conjecture 394
+  PALOMAR-2026-12-08-000060 A sharp distance bound for total domination
+  PALOMAR-2026-12-07-000033 Erdős Problem 611: the Bollobás–Erdős clique-transversal threshold
+  PALOMAR-2026-12-03-000106 Written on the Wall II #422a
+  PALOMAR-2026-12-03-000075 Sharp Price of Anarchy and Tree-Conjecture Thresholds for the 2-Neighborhood Maximization Game
+  PALOMAR-2026-12-03-000004 WOWII Conjecture 426 is true (independent domination and the neighbourhood of the maximum-degree vertices)
+  PALOMAR-2026-12-02-000003 The triangular prism and a domination-packing conjecture
+  PALOMAR-2026-11-30-000025 WOWII Conjecture 427 (corrected form) is false (a 24-vertex counterexample)
+  PALOMAR-2026-11-30-000005 Suen-Tarr (2012) and Clark-Suen (2000) Inequalities for Vizing's Conjecture in Lean 4
+  PALOMAR-2026-11-28-000048 Graffiti.pc 392b on 2-domination and matchings
+  PALOMAR-2026-11-28-000041 Written on the Wall II, Conjecture 268: total domination and the average distance between centres
+  PALOMAR-2026-11-27-000090 Written on the Wall II, Conjecture 377: total domination of trees, isolated maximum-degree vertices and the upper median degree
+  PALOMAR-2026-11-27-000089 Written on the Wall II, Conjecture 380: total domination, even degrees and the eccentricity of the centre of a tree
+  PALOMAR-2026-11-26-000021 Written on the Wall II Conjecture 372: total domination, vertex covers and path covers of trees
+  PALOMAR-2026-11-27-000025 Chen's total-domination conjecture for the delta complement
+  PALOMAR-2026-11-27-000022 A proof of Written on the Wall II Conjecture 261
+  PALOMAR-2026-11-27-000011 WOWII 第 255、256 题的最小反例
+  PALOMAR-2026-11-27-000006 WOWII 第 255、256 题的最优系数
+  PALOMAR-2026-11-26-000034 Written on the Wall II Conjecture 372: Sharp Additive Tree Bound in Lean 4
+  PALOMAR-2026-11-25-000007 Keevash, The existence of designs II: Lemma dom (Freedman's inequality) for independent uniform permutations
+  PALOMAR-2026-11-23-000036 WOWII Conjecture 213 holds (a Hamiltonian path)
+  PALOMAR-2026-11-23-000032 WOWII Conjecture 399b is false (a 12-vertex counterexample)
+  PALOMAR-2026-11-19-000018 Lyasoff 2016 Asian options and exp-BM integral in Lean 4
+  PALOMAR-2026-11-13-000012 WOWII Conjecture 291 is false (a 12-vertex counterexample)
+2026-12-13T15:45:08.753578+00:00 https://data.palomar-registry.org/api/v1/results?q=annihilation%20NP
+sha256 10656eede0385eeac3370d64db6267e3fd2c864d43618310f09d446e0b1cea31 revision 2642 release ac494a927a211cfb7fca8b2969e342488e4b5a7832ea31de61518023b68f6d80 count 0 next? False dropped []
+2026-12-13T15:45:11.432012+00:00 https://data.palomar-registry.org/api/v1/results?q=annihilation%20recognition
+sha256 10656eede0385eeac3370d64db6267e3fd2c864d43618310f09d446e0b1cea31 revision 2642 release ac494a927a211cfb7fca8b2969e342488e4b5a7832ea31de61518023b68f6d80 count 0 next? False dropped []
+2026-12-13T15:45:20.896931+00:00 https://data.palomar-registry.org/api/v1/results?q=Exact%20Clique
+sha256 6a5a1df072aba150cffd63d49dc6ed6125d7cd308ca5ab212baf4efb8d4279c0 revision 2642 release ac494a927a211cfb7fca8b2969e342488e4b5a7832ea31de61518023b68f6d80 count 23 next? False dropped []
+  PALOMAR-2026-12-13-000011 Induced Subgraphs, Perfect Difference Sets, Non-Dividing Sets, and Analysis
+  PALOMAR-2026-12-12-000038 Asymptotic Density, Ramsey Theory, Bondy Longest Cycles, and Catalytic Majorization
+  PALOMAR-2026-12-11-000022 Poisson bounds for marked matchings and the optimal retained mass
+  PALOMAR-2026-12-10-000027 Counting Steiner designs with prescribed color profiles
+  PALOMAR-2026-12-10-000014 Fractional Chromatic Numbers of Planar and Algebraic Unit-Distance Graphs: Valuation-Coset Ceilings, Small-Order Obstructions, Compact Witnesses, and Spindle Collapse Barriers
+  PALOMAR-2026-12-07-000011 Tuza's covering-versus-packing bound for transitive triangles in tournaments
+  PALOMAR-2026-12-07-000007 Chromatic number pi(n/2^k) + 1 on {1, ..., n} (n >= 1, k >= 0) for the graph joining x and y when gcd(x, y) has exactly k prime factors
+  PALOMAR-2026-12-06-000081 Universal Finite-n Circumference Bounds, Exact Cubic Truncation Laws, and Clique-Replacement Healing for Vertex-Transitive Graphs
+  PALOMAR-2026-12-05-000071 Extremal Set Systems, Hypergraphs, and Clique Transversals (Erdős #83, #500, #611, #775, #794, #1022)
+  PALOMAR-2026-12-05-000007 The Dyadic-Palindromic Terrace Law, Gray-Code Spectral Band Gaps, Odd-Parity Zero-Divisor Exclusion, and Coordinate Norm-Multiplicativity Ruptures Across Cayley-Dickson Algebras
+  PALOMAR-2026-12-04-000017 Coset-Quotient Compression, Separation-Graph Barriers, and Machine-Checked Frontiers for Zero-Error Shannon Capacity
+  PALOMAR-2026-12-04-000008 Clique decompositions of multipartite graphs and completion of mutually orthogonal Latin squares
+  PALOMAR-2026-12-03-000017 Lower Bounds for Algebraic, Space-Bounded, and Semidefinite Proof Systems
+  PALOMAR-2026-11-22-000012 Nearly Quadratic Additive Gaps for Edge-Clique Partitions of Split Graphs
+  PALOMAR-2026-11-20-000007 Sharp bounds for indecomposable graphical-zonotope summands: main
+  PALOMAR-2026-11-19-000017 Sharp bounds for indecomposable graphical-zonotope summands: separator
+  PALOMAR-2026-11-03-000019 Fractional clique decompositions of dense partite graphs
+  PALOMAR-2026-11-01-000022 Two application notes of the Erdős #81 series: realizability transfer and exact chordal stability
+  PALOMAR-2026-11-01-000006 Optimal clique partitions under local perturbations
+  PALOMAR-2026-10-29-000006 Linear-error clique partitions of split graphs
+  PALOMAR-2026-10-11-000005 A 7-vertex tournament whose Sperner capacity exceeds the order of its largest transitive subtournament: T₇, induced by the Paley tournament on 23 vertices on 0, 1, 2, 3, 9, 14, 18, has t = 4 and √18 ≤ C ≤ 5; every tournament on at most six vertices has C = t, so seven is the least order
+  PALOMAR-2026-10-04-000010 Erdős 546: sparse graph Ramsey numbers
+  PALOMAR-2026-09-02-000002 Actual F₂ flag homology and the dense extremal counterexample family
+2026-12-13T15:45:23.864042+00:00 https://data.palomar-registry.org/api/v1/results?q=1904.12141
+sha256 10656eede0385eeac3370d64db6267e3fd2c864d43618310f09d446e0b1cea31 revision 2642 release ac494a927a211cfb7fca8b2969e342488e4b5a7832ea31de61518023b68f6d80 count 0 next? False dropped []

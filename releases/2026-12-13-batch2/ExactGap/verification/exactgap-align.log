@@ -1,0 +1,17 @@
+PASS Domain bytes and SHA-256 1934 6aee73361f7338562709f6d63e61cedba740d0739477add65250820fd8d151a3
+PASS identical full statement: order_bound 45fa70289b69c2adf7f9bb60cf989094e5486250df233228f67363612b22347f
+PASS identical full statement: order_maximum 0f696e9f48931f3c5297f04cc0243f4166261927e460cca4fd3c82cfbc5a77f1
+PASS identical full statement: sparsest_witness f6e40a47605229701aaac236cab6a5500cd8d2562ebbc70ab3e21252c303745d
+PASS identical full statement: fixed_budget_iff dc18a0afe1eefe87a4e875d2304c2cd3078767cebf33bf728d28a0c9381efce3
+PASS identical full statement: minimal_graphs 85ac0b6fc167302477557a458a21ec41c5a2cb49603473f102b7260bfa214da6
+PASS identical full statement: marked_rigidity 91070df7d8d28e68aed63b48607ac6895ca2baa6fb291e0b4b67023be0117c5c
+PASS: 71 modules, six theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Formal Conjectures source revision 8d74a57aadafa82413b97f04af34c2b363427eef
+Domination.lean 280c9718798d667f2e08836455f16e61821f2002b17a84c8d5f4f58020c53b34
+PASS: exact source including body: IsKDominating lines 124 through 125
+PASS: exact source including body: Decidable lines 127 through 129
+PASS: exact source including body: kDominationNumber lines 132 through 133
+Degrees.lean 0513b1ca92d4b81334f9ab14d7be8966758a0f87716b275cdad31b95d093c01f
+PASS: exact source including body: degreeMultiset lines 43 through 44
+AnnihilationNumber.lean a15dd8645d5bffab9bc921dec0dfec1fbc4048dc40fdb10deed65f8d52b9bd2f
+PASS: exact source including body: annihilationNumber lines 31 through 38

@@ -1,0 +1,14 @@
+PASS fixed threshold 2 2 graphs, rounds to stability 5
+PASS fixed threshold 3 8 graphs, rounds to stability 5
+PASS fixed threshold 4 64 graphs, rounds to stability 5
+PASS common order across thresholds 1 rounds to stability 5
+PASS common order across thresholds 2 rounds to stability 5
+PASS common order across thresholds 3 rounds to stability 5
+PASS t,k,order: 0 0 24 optimum witnesses 1 rounds to stability 5
+PASS t,k,order: 1 3 207 optimum witnesses 2 rounds to stability 5
+PASS t,k,order: 2 7 399 optimum witnesses 3 rounds to stability 5
+PASS t,k,order: 3 10 582 optimum witnesses 4 rounds to stability 5
+PASS t,k,order: 8 28 1524 optimum witnesses 9 rounds to stability 5
+PASS t,k,order: 16 56 3024 optimum witnesses 17 rounds to stability 5
+PASS t,k,order: 32 112 6024 optimum witnesses 33 rounds to stability 5
+Finite tests verify the encoder and feasible witnesses, not optimality without Lean.

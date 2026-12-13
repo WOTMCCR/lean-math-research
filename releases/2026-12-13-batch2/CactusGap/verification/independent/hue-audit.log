@@ -1,0 +1,12 @@
+cap/slope 2 provided equals independently computed best lower bound for 30 states
+cap/slope 3 provided equals independently computed best lower bound for 30 states
+cap/slope 4 provided equals independently computed best lower bound for 30 states
+cap/slope 0 provided equals independently computed best lower bound for 30 states
+Reachable normalized tables 30 (including pure-one length-mod-3 flag); longest shortest word 5
+base_potential_transition_checks 480
+brute_path_words 5460
+exact_transitions 120
+leaf_loss_checks 66528
+ring_loss_checks 763840
+shared_root_tests 87296
+PASS

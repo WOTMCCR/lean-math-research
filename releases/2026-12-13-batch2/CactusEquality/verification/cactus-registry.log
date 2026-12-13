@@ -1,0 +1,67 @@
+Keyword screen on public Palomar registry; previous urllib HTTP 403 was not used as absence evidence. Successful HTTP requests below via curl -fsSL.
+2026-12-13T08:48:34.753657+00:00 https://data.palomar-registry.org/api/v1/results?q=cactus
+sha256 7936b9fb0c20c392fc146171c57302141691caf89dbe0bc124d1d4a3381de9fe revision 2623 release 980a3b253b374addcb1118bfe2949db134075b56750cc47158ea6f8ca9495c0b count 3 next? False dropped []
+  PALOMAR-2026-12-13-000018 Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity
+  PALOMAR-2026-12-10-000061 Unbounded Regularity of Minimal Apolar Schemes and Negative Resolution of the Bernardi-Oneto-Taufer (2024) Questions
+  PALOMAR-2026-12-03-000072 Positive correlation of bond energies in the O(N) model on finite simple graphs
+2026-12-13T08:48:34.755875+00:00 https://data.palomar-registry.org/api/v1/results?q=annihilation
+sha256 2bca6c8695e5455c74469275f6a39fff63544d9603e4863bfc9628c07ce5f315 revision 2623 release 980a3b253b374addcb1118bfe2949db134075b56750cc47158ea6f8ca9495c0b count 4 next? False dropped []
+  PALOMAR-2026-12-05-000073 TxGraffiti Conjecture 1: independence number, annihilation number and residue
+  PALOMAR-2026-11-29-000018 Disproof of the Eventual Tightness Conjecture, Exact Odd-Market Thresholds, and Tight Asymptotic Bounds for Approximate Stable Roommates
+  PALOMAR-2026-11-20-000023 Annihilation and finite-comb classification from finite lower density on one ray
+  PALOMAR-2026-10-06-000009 A Lean 4 formalization of Catalan's conjecture (Mihăilescu's theorem)
+2026-12-13T08:48:34.756388+00:00 https://data.palomar-registry.org/api/v1/results?q=total%20domination
+sha256 84e9a9f32402a62811a2f09ecf49e96b52b41e58a0cacad5007e19654df9a98a revision 2623 release 980a3b253b374addcb1118bfe2949db134075b56750cc47158ea6f8ca9495c0b count 12 next? False dropped []
+  PALOMAR-2026-12-08-000060 A sharp distance bound for total domination
+  PALOMAR-2026-11-28-000041 Written on the Wall II, Conjecture 268: total domination and the average distance between centres
+  PALOMAR-2026-11-27-000090 Written on the Wall II, Conjecture 377: total domination of trees, isolated maximum-degree vertices and the upper median degree
+  PALOMAR-2026-11-27-000089 Written on the Wall II, Conjecture 380: total domination, even degrees and the eccentricity of the centre of a tree
+  PALOMAR-2026-11-26-000021 Written on the Wall II Conjecture 372: total domination, vertex covers and path covers of trees
+  PALOMAR-2026-11-27-000025 Chen's total-domination conjecture for the delta complement
+  PALOMAR-2026-11-27-000022 A proof of Written on the Wall II Conjecture 261
+  PALOMAR-2026-11-27-000011 WOWII 第 255、256 题的最小反例
+  PALOMAR-2026-11-27-000006 WOWII 第 255、256 题的最优系数
+  PALOMAR-2026-11-26-000034 Written on the Wall II Conjecture 372: Sharp Additive Tree Bound in Lean 4
+  PALOMAR-2026-11-13-000012 WOWII Conjecture 291 is false (a 12-vertex counterexample)
+  PALOMAR-2026-10-04-000001 Distance-Shell Tomography: Geometric Certificates for Fault-Tolerant Sensing, Moment Compression, and Hypercube Equalization
+2026-12-13T08:48:38.096938+00:00 https://data.palomar-registry.org/api/v1/results?q=Jakovac
+sha256 98a16108fc3d363d300086b61dea51b6fd9dfb0a8188741bd83b316c03a360f8 revision 2623 release 980a3b253b374addcb1118bfe2949db134075b56750cc47158ea6f8ca9495c0b count 0 next? False dropped []
+2026-12-13T08:48:40.998056+00:00 https://data.palomar-registry.org/api/v1/results?q=Bujt%C3%A1s
+sha256 98a16108fc3d363d300086b61dea51b6fd9dfb0a8188741bd83b316c03a360f8 revision 2623 release 980a3b253b374addcb1118bfe2949db134075b56750cc47158ea6f8ca9495c0b count 0 next? False dropped []
+2026-12-13T08:48:49.631304+00:00 https://data.palomar-registry.org/api/v1/results?q=open%20packing
+sha256 836a72ba06e35a533b14acb893248b65632bf0ababa4c6fc81c69547239ff938 revision 2623 release 980a3b253b374addcb1118bfe2949db134075b56750cc47158ea6f8ca9495c0b count 10 next? False dropped []
+  PALOMAR-2026-12-13-000008 Sum-Free Sets, Lemniscates, Consecutive Powers, Tree Packing, and Unit Distances
+  PALOMAR-2026-12-11-000023 Strict Asymptotic Wilf Density Gap, Finiteness of Counterexamples at Fixed Embedding Dimension, and Refutation of Zhai's Limit Question
+  PALOMAR-2026-11-22-000018 Universal 81/29 Bound for Tuza's Triangle-Cover Conjecture
+  PALOMAR-2026-12-06-000043 Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57
+  PALOMAR-2026-12-05-000016 Fractional packings of transitive triples in tournaments
+  PALOMAR-2026-12-04-000005 Second-order packing bounds, bulk hexagonal crystallinity, harmonic circularity, and tensegrity-symmetry obstructions for Erdős Problem #103
+  PALOMAR-2026-11-30-000046 Compact Rank-6 Non-Log-Concave Matroid Z-Polynomial Counterexample (705,931,771 Elements)
+  PALOMAR-2026-11-28-000108 Products of Consecutive Composite Integers as Perfect l-th Powers (l >= 3): Zero-Compute-Certificate Pure-Kernel Formalization
+  PALOMAR-2026-11-29-000005 Strong solidity of the regular {7,3} hyperbolic circle packing
+  PALOMAR-2026-10-27-000015 Random walk on sphere packings and Delaunay triangulations in arbitrary dimension
+2026-12-13T08:48:52.669420+00:00 https://data.palomar-registry.org/api/v1/results?q=block%20graph
+sha256 dbb86f942ed1b05b5d958f49c61b4123393e6ed2a8e74970b53b7eef5468cea3 revision 2623 release 980a3b253b374addcb1118bfe2949db134075b56750cc47158ea6f8ca9495c0b count 20 next? False dropped []
+  PALOMAR-2026-12-13-000018 Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity
+  PALOMAR-2026-12-13-000011 Induced Subgraphs, Perfect Difference Sets, Non-Dividing Sets, and Analysis
+  PALOMAR-2026-12-12-000080 Extremal Graphs, Ramsey Bounds, Sidorenko Graphons, and Additive Bases
+  PALOMAR-2026-12-12-000061 The two-type Ξ-Fleming–Viot process with frequency-dependent selection: well-posedness and moment duality
+  PALOMAR-2026-12-10-000051 Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization
+  PALOMAR-2026-12-09-000058 Proof of Erdős Problem 911 (Size Ramsey Numbers at High Average Degree)
+  PALOMAR-2026-12-06-000054 Classification of Well-Covered Cartesian Squares (Ma-Vu-Zhang Question 1.2)
+  PALOMAR-2026-12-06-000043 Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57
+  PALOMAR-2026-12-05-000007 The Dyadic-Palindromic Terrace Law, Gray-Code Spectral Band Gaps, Odd-Parity Zero-Divisor Exclusion, and Coordinate Norm-Multiplicativity Ruptures Across Cayley-Dickson Algebras
+  PALOMAR-2026-12-03-000114 Exact spanning path and cycle partitions in dense vertex-transitive graphs
+  PALOMAR-2026-12-03-000045 Hamilton cycles in dense vertex-transitive graphs (Christofides–Hladký–Máthé 2014)
+  PALOMAR-2026-12-02-000004 Upper Bound C_89c <= 0.7406877630 * 2^(-14) for the Ramsey Multiplicity of K_6
+  PALOMAR-2026-11-29-000018 Disproof of the Eventual Tightness Conjecture, Exact Odd-Market Thresholds, and Tight Asymptotic Bounds for Approximate Stable Roommates
+  PALOMAR-2026-11-21-000018 Strassen's algorithm, inversion in O(M(n)) and nested dissection with fast matrix multiplication, in Lean 4
+  PALOMAR-2026-11-03-000012 Triangle decompositions III: physical typed absorption and prescribed statistics
+  PALOMAR-2026-10-22-000011 Critical recovery, query lower bounds and binary-native width
+  PALOMAR-2026-10-16-000003 Brooks' theorem, degree-choosability and blocks
+  PALOMAR-2026-10-13-000006 Erdős 1105: anti-Ramsey numbers for cycles and paths
+  PALOMAR-2026-10-01-000015 Gale's Top Trading Cycles (Shapley-Scarf Housing Market)
+  PALOMAR-2026-09-01-000012 The golden family's boundary at n = 3: general-n theorems for x^n = x + 1
+2026-12-13T08:48:56.162286+00:00 https://data.palomar-registry.org/api/v1/results?q=CactusExtremality
+sha256 98a16108fc3d363d300086b61dea51b6fd9dfb0a8188741bd83b316c03a360f8 revision 2623 release 980a3b253b374addcb1118bfe2949db134075b56750cc47158ea6f8ca9495c0b count 0 next? False dropped []
+Screen of returned results only. No priority claim.

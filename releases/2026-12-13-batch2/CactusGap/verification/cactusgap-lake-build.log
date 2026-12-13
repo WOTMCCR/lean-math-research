@@ -1,0 +1,154 @@
+2026-12-13T15:08:13+00:00
+Core 0d94be96f5c7cb42ac8086f2ca09ad10cd70828b; new project output and separate pinned dependency cache; no source modifications.
+mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+aesop 75d936c7af167cc93fac0d31237682fc2204591d
+Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+Cli 2842b9871b04862f944c032e34052cb9448ccb71
++ lake --no-cache build Challenge Solution Axioms
+✔ [1254/1306] Built CactusDefs (6.9s)
+⚠ [1298/1338] Built Challenge (7.2s)
+warning: Challenge.lean:385:8: declaration uses `sorry`
+warning: Challenge.lean:391:8: declaration uses `sorry`
+warning: Challenge.lean:399:8: declaration uses `sorry`
+warning: Challenge.lean:408:8: declaration uses `sorry`
+warning: Challenge.lean:417:8: declaration uses `sorry`
+warning: Challenge.lean:426:8: declaration uses `sorry`
+warning: Challenge.lean:433:8: declaration uses `sorry`
+✔ [1300/1338] Built GapTools (2.3s)
+✔ [1301/1338] Built GapArcs (2.0s)
+✔ [1302/1338] Built XCosts (3.3s)
+✔ [1303/1338] Built XLocal (3.2s)
+✔ [1304/1338] Built GapOrder (4.5s)
+✔ [1305/1338] Built XCert (4.6s)
+✔ [1306/1338] Built XTurns (3.9s)
+✔ [1307/1338] Built XDual (3.5s)
+✔ [1308/1338] Built GapTiles (5.2s)
+✔ [1309/1338] Built XPath (5.6s)
+✔ [1310/1338] Built XLabels (5.1s)
+✔ [1311/1338] Built XBill (8.4s)
+✔ [1312/1338] Built XSpine (4.0s)
+✔ [1313/1338] Built GapEdges (4.9s)
+✔ [1314/1338] Built XOpt (4.8s)
+✔ [1315/1338] Built XCharge (7.5s)
+✔ [1316/1338] Built XEdges (9.2s)
+✔ [1317/1338] Built GapShape (7.4s)
+✔ [1318/1338] Built XSep (5.7s)
+✔ [1319/1338] Built XHelp (9.2s)
+✔ [1320/1338] Built XLeaf (3.7s)
+✔ [1321/1338] Built GapDemand (7.3s)
+✔ [1322/1338] Built XBlock (6.6s)
+✔ [1323/1338] Built XArm (6.0s)
+✔ [1324/1338] Built XLine (5.9s)
+✔ [1325/1338] Built XThin (7.9s)
+✔ [1326/1338] Built XRoll (5.3s)
+✔ [1327/1338] Built XWeight (6.2s)
+✔ [1328/1338] Built XBalance (9.5s)
+✔ [1329/1338] Built XRare (7.2s)
+✔ [1330/1338] Built XExact (7.4s)
+✔ [1331/1338] Built XTests (11s)
+✔ [1332/1338] Built XSquare (21s)
+✔ [1333/1338] Built XPlate (10s)
+✔ [1334/1338] Built XSharp (10s)
+✔ [1335/1338] Built Solution (5.7s)
+ℹ [1337/1338] Built Axioms (2.9s)
+info: Axioms.lean:4:0: 'CactusGap.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:5:0: 'CactusGap.class_51' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:6:0: 'CactusGap.class_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:7:0: 'CactusGap.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:8:0: 'CactusGap.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:9:0: 'CactusGap.rare_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:10:0: 'CactusGap.rare_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:11:0: 'CGap.first_rule' depends on axioms: [propext]
+info: Axioms.lean:12:0: 'CGap.step_rule' depends on axioms: [propext]
+info: Axioms.lean:13:0: 'CGap.hue_info' does not depend on any axioms
+info: Axioms.lean:14:0: 'CGap.verified' depends on axioms: [propext]
+info: Axioms.lean:15:0: 'CGap.begin_pay' depends on axioms: [propext, Quot.sound]
+info: Axioms.lean:16:0: 'CGap.finish_pay' depends on axioms: [propext, Quot.sound]
+info: Axioms.lean:17:0: 'CGap.opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:18:0: 'CGap.grant_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:19:0: 'CGap.grant_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:20:0: 'CGap.EdgeCactus.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:21:0: 'CGap.get_tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:22:0: 'CGap.color' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:23:0: 'CGap.total_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:24:0: 'CGap.pure_scan_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:25:0: 'CGap.paid_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:26:0: 'CGap.Arm.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:27:0: 'CGap.Thin.arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:28:0: 'CGap.LastRing.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:29:0: 'CGap.LastRing.arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:30:0: 'CGap.Block.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:31:0: 'CGap.LastRing.charge_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:32:0: 'CGap.Paint.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:33:0: 'CGap.keep_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:34:0: 'CGap.Best.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:35:0: 'CGap.capped_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:36:0: 'CGap.of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:37:0: 'CGap.cap_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:38:0: 'CGap.Paint.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:39:0: 'CGap.Paint.query' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:40:0: 'CGap.Paint.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:41:0: 'CGap.LastRing.rare_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:42:0: 'CGap.Paint.rare_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:43:0: 'CGap.Paint.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:44:0: 'Gap.Chain.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:45:0: 'Gap.Chain.cactus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:46:0: 'Gap.Chain.exact_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:47:0: 'Gap.Chain.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:48:0: 'Gap.Chain.ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:49:0: 'Gap.Chain.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1338 jobs).
++ lake env lean Axioms.lean
+'CactusGap.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusGap.class_51' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusGap.class_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusGap.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusGap.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusGap.rare_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CactusGap.rare_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.first_rule' depends on axioms: [propext]
+'CGap.step_rule' depends on axioms: [propext]
+'CGap.hue_info' does not depend on any axioms
+'CGap.verified' depends on axioms: [propext]
+'CGap.begin_pay' depends on axioms: [propext, Quot.sound]
+'CGap.finish_pay' depends on axioms: [propext, Quot.sound]
+'CGap.opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.grant_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.grant_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.EdgeCactus.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.get_tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.total_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.pure_scan_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.paid_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.Arm.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.Thin.arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.LastRing.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.LastRing.arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.Block.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.LastRing.charge_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.Paint.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.keep_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.Best.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.capped_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.cap_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.Paint.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.Paint.query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.Paint.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.LastRing.rare_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.Paint.rare_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGap.Paint.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.cactus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.exact_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+2026-12-13T15:11:36+00:00

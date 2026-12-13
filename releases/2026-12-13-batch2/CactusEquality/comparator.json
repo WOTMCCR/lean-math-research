@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CactusExtremality.cactus",
+    "CactusExtremality.block_graph",
+    "CactusExtremality.triangle",
+    "CactusExtremality.criterion",
+    "CactusExtremality.identified_hexagons"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

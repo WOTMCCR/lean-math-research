@@ -1,0 +1,36 @@
+module
+import Lake.Check.Compare
+import Lake.Check.Util
+import Lean
+open Lean Lake.Check
+public def main (args : List String) : IO Unit := do
+  let c :: s :: rest := args | throw (IO.userError "supply both exports and target list")
+  let C ← LeanExport.parseStream <| .ofHandle (← IO.FS.Handle.mk c .read)
+  let S ← LeanExport.parseStream <| .ofHandle (← IO.FS.Handle.mk s .read)
+  let targets := rest.map String.toName
+  let mut queue : Array Name := #[]
+  for n in targets do
+    let a := C.constMap[n]!
+    let b := S.constMap[n]!
+    if a.toConstantVal != b.toConstantVal then IO.println s!"TOP {n} mismatches"
+    queue := queue ++ a.type.getUsedConstants ++ b.type.getUsedConstants
+  let mut seen : Std.HashSet Name := {}
+  while let some n := queue.back? do
+    queue := queue.pop
+    if seen.contains n then continue
+    seen := seen.insert n
+    let x := C.constMap[n]?
+    let y := S.constMap[n]?
+    if x != y then
+      IO.println s!"MISMATCH {n} challenge={x.isSome} solution={y.isSome}"
+      if let some a := x then
+        if let some b := y then
+          let u := (a.value? true).map (·.getUsedConstants.toList) |>.getD []
+          let v := (b.value? true).map (·.getUsedConstants.toList) |>.getD []
+          IO.println s!"  type equal: {a.type == b.type}, val equal: {a.value? true == b.value? true}"
+          IO.println s!"  challenge-only dependencies: {u.filter (fun z => !v.contains z)}"
+          IO.println s!"  solution-only dependencies: {v.filter (fun z => !u.contains z)}"
+    for v in [x,y].filterMap id do
+      let (_, next) := (runForUsedConsts v (fun k => modify (·.push k)) : StateM (Array Name) Unit).run queue
+      queue := next
+  IO.println s!"examined {seen.size} constants"

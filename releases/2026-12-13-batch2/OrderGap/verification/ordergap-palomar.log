@@ -1,0 +1,53 @@
+Direct keyword screen of public Palomar results. Limited search, not proof of absence.
+2026-12-13T13:43:10.204757+00:00 https://data.palomar-registry.org/api/v1/results?q=annihilation%20number
+sha256 5d4ae61289ee132fc31f51a7c0f66593a2b7635945b83bae9e12f51c195b9c2f revision 2642 release ac494a927a211cfb7fca8b2969e342488e4b5a7832ea31de61518023b68f6d80 count 1 next? False dropped []
+  PALOMAR-2026-12-05-000073 TxGraffiti Conjecture 1: independence number, annihilation number and residue
+2026-12-13T13:43:13.043955+00:00 https://data.palomar-registry.org/api/v1/results?q=2-domination%20number
+sha256 ac45bc91fe9cd696589551ee83de5935d7f68ac4466cb65a5c1f5b2511973106 revision 2642 release ac494a927a211cfb7fca8b2969e342488e4b5a7832ea31de61518023b68f6d80 count 18 next? False dropped []
+  PALOMAR-2026-12-13-000030 Lean 4 disproof and repaired bound for WOWII Conjecture 399c
+  PALOMAR-2026-12-12-000039 A Lean refutation of Written on the Wall II Conjecture 394
+  PALOMAR-2026-12-08-000060 A sharp distance bound for total domination
+  PALOMAR-2026-12-07-000033 Erdős Problem 611: the Bollobás–Erdős clique-transversal threshold
+  PALOMAR-2026-12-03-000106 Written on the Wall II #422a
+  PALOMAR-2026-12-03-000004 WOWII Conjecture 426 is true (independent domination and the neighbourhood of the maximum-degree vertices)
+  PALOMAR-2026-12-02-000003 The triangular prism and a domination-packing conjecture
+  PALOMAR-2026-11-30-000025 WOWII Conjecture 427 (corrected form) is false (a 24-vertex counterexample)
+  PALOMAR-2026-11-30-000005 Suen-Tarr (2012) and Clark-Suen (2000) Inequalities for Vizing's Conjecture in Lean 4
+  PALOMAR-2026-11-27-000090 Written on the Wall II, Conjecture 377: total domination of trees, isolated maximum-degree vertices and the upper median degree
+  PALOMAR-2026-11-27-000089 Written on the Wall II, Conjecture 380: total domination, even degrees and the eccentricity of the centre of a tree
+  PALOMAR-2026-11-26-000021 Written on the Wall II Conjecture 372: total domination, vertex covers and path covers of trees
+  PALOMAR-2026-11-27-000025 Chen's total-domination conjecture for the delta complement
+  PALOMAR-2026-11-27-000022 A proof of Written on the Wall II Conjecture 261
+  PALOMAR-2026-11-26-000034 Written on the Wall II Conjecture 372: Sharp Additive Tree Bound in Lean 4
+  PALOMAR-2026-11-23-000036 WOWII Conjecture 213 holds (a Hamiltonian path)
+  PALOMAR-2026-11-23-000032 WOWII Conjecture 399b is false (a 12-vertex counterexample)
+  PALOMAR-2026-11-13-000012 WOWII Conjecture 291 is false (a 12-vertex counterexample)
+2026-12-13T13:43:22.311635+00:00 https://data.palomar-registry.org/api/v1/results?q=annihilation%20number%20order
+sha256 10656eede0385eeac3370d64db6267e3fd2c864d43618310f09d446e0b1cea31 revision 2642 release ac494a927a211cfb7fca8b2969e342488e4b5a7832ea31de61518023b68f6d80 count 0 next? False dropped []
+2026-12-13T13:43:24.921274+00:00 https://data.palomar-registry.org/api/v1/results?q=2-domination
+sha256 407026c2903cd14647b8ce02c7ea453148595e09f65c914056fca89710d36601 revision 2642 release ac494a927a211cfb7fca8b2969e342488e4b5a7832ea31de61518023b68f6d80 count 25 next? True dropped []
+  PALOMAR-2026-12-13-000030 Lean 4 disproof and repaired bound for WOWII Conjecture 399c
+  PALOMAR-2026-12-12-000039 A Lean refutation of Written on the Wall II Conjecture 394
+  PALOMAR-2026-12-08-000060 A sharp distance bound for total domination
+  PALOMAR-2026-12-07-000033 Erdős Problem 611: the Bollobás–Erdős clique-transversal threshold
+  PALOMAR-2026-12-03-000106 Written on the Wall II #422a
+  PALOMAR-2026-12-03-000075 Sharp Price of Anarchy and Tree-Conjecture Thresholds for the 2-Neighborhood Maximization Game
+  PALOMAR-2026-12-03-000004 WOWII Conjecture 426 is true (independent domination and the neighbourhood of the maximum-degree vertices)
+  PALOMAR-2026-12-02-000003 The triangular prism and a domination-packing conjecture
+  PALOMAR-2026-11-30-000025 WOWII Conjecture 427 (corrected form) is false (a 24-vertex counterexample)
+  PALOMAR-2026-11-30-000005 Suen-Tarr (2012) and Clark-Suen (2000) Inequalities for Vizing's Conjecture in Lean 4
+  PALOMAR-2026-11-28-000048 Graffiti.pc 392b on 2-domination and matchings
+  PALOMAR-2026-11-28-000041 Written on the Wall II, Conjecture 268: total domination and the average distance between centres
+  PALOMAR-2026-11-27-000090 Written on the Wall II, Conjecture 377: total domination of trees, isolated maximum-degree vertices and the upper median degree
+  PALOMAR-2026-11-27-000089 Written on the Wall II, Conjecture 380: total domination, even degrees and the eccentricity of the centre of a tree
+  PALOMAR-2026-11-26-000021 Written on the Wall II Conjecture 372: total domination, vertex covers and path covers of trees
+  PALOMAR-2026-11-27-000025 Chen's total-domination conjecture for the delta complement
+  PALOMAR-2026-11-27-000022 A proof of Written on the Wall II Conjecture 261
+  PALOMAR-2026-11-27-000011 WOWII 第 255、256 题的最小反例
+  PALOMAR-2026-11-27-000006 WOWII 第 255、256 题的最优系数
+  PALOMAR-2026-11-26-000034 Written on the Wall II Conjecture 372: Sharp Additive Tree Bound in Lean 4
+  PALOMAR-2026-11-25-000007 Keevash, The existence of designs II: Lemma dom (Freedman's inequality) for independent uniform permutations
+  PALOMAR-2026-11-23-000036 WOWII Conjecture 213 holds (a Hamiltonian path)
+  PALOMAR-2026-11-23-000032 WOWII Conjecture 399b is false (a 12-vertex counterexample)
+  PALOMAR-2026-11-19-000018 Lyasoff 2016 Asian options and exp-BM integral in Lean 4
+  PALOMAR-2026-11-13-000012 WOWII Conjecture 291 is false (a 12-vertex counterexample)

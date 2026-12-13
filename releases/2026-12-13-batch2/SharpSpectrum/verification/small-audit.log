@@ -1,0 +1,6 @@
+all nonisomorphic orders 3-9: 273191 {3: 2, 4: 6, 5: 21, 6: 112, 7: 853, 8: 11117, 9: 261080}
+exact ranks per order 3-9: {3: [1], 4: [], 5: [1], 6: [0, 1], 7: [1], 8: [], 9: [0, 1]}
+all candidate multisets entries 0..n+1, both directions, n<=9: 125462
+same degrees can have nonsharp realizations: [((1, 1, 1, 2, 2, 2, 2, 2, 3), ('H?ABAag', 4, 5))]
+coin/sizes/max projections n=3..600; attainable (n,r): 25842
+PASS

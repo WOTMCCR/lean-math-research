@@ -1,0 +1,12 @@
+All labeled graph/target cases for orders 1..4: 360
+n=9 d=4 R=2 U=2520 E=2574 alpha=1 a=1662 witness=1664 gap=2 cells=280
+n=9 d=4 R=2 U=2520 E=2574 alpha=2 a=1662 witness=1663 gap=1 cells=280
+n=9 d=4 R=2 U=2520 E=2574 alpha=3 a=1662 witness=1662 gap=0 cells=280
+n=9 d=4 R=2 U=2520 E=2574 alpha=4 a=1662 witness=1661 gap=-1 cells=280
+n=3 d=1 R=2 U=156 E=156 alpha=1 a=104 witness=104 gap=0 cells=52
+n=24 d=13 R=1 U=12192 E=12768 alpha=9 a=7936 witness=7935 gap=-1 cells=508
+n=24 d=13 R=1 U=12192 E=12768 alpha=8 a=7936 witness=7936 gap=0 cells=508
+n=24 d=13 R=1 U=12192 E=12768 alpha=7 a=7936 witness=7937 gap=1 cells=508
+n=24 d=13 R=1 U=12192 E=12768 alpha=6 a=7936 witness=7938 gap=2 cells=508
+Integer-root/growth controls: 30
+PASS. Witness sizes checked directly; optimality relies on the formal theorem.

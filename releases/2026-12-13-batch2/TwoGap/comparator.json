@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TwoDomination.cyclomatic_bound",
+    "TwoDomination.attainment",
+    "TwoDomination.degree_cap",
+    "TwoDomination.leaf_edge",
+    "TwoDomination.cutoff_refinement"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,20 @@
+2026-12-13T15:23:08.466290+00:00
+Controls only: original exports unchanged; all modified data in temporary directories.
+Challenge.ndjson 66b5ac9030c6989e36a0d4426d909049aa13f9b85fa04fb8dffb3fd5f1ef4b40
+Solution.ndjson 4de0b121998602c54d35e093d5dec0ce0733bbacb0d822df0040008f3f2ac00a
+Alter the Problem 5.1 boundary.
+error: Challenge and solution theorem statement do not match: 'CactusGap.class_51' exit 1
+Alter the cycle congruence.
+error: Const does not match between challenge and target 'CGap.rare' exit 1
+Change one transition of the finite table.
+error: Const does not match between challenge and target 'CGap.paint' exit 1
+Change the allowed hot-cycle excess by one.
+error: Challenge and solution theorem statement do not match: 'CactusGap.excess' exit 1
+Changed 2-domination predicate: strict rather than weak demand.
+error: Const does not match between challenge and target 'SimpleGraph.IsKDominating' exit 1
+Changed annihilation predicate: strict rather than weak threshold.
+error: Const does not match between challenge and target 'SimpleGraph.annihilationNumber' exit 1
+Changed permissions only: disallow classical choice.
+error: Illegal axiom detected: 'Classical.choice' exit 1
+PASS: all seven altered inputs were rejected for the intended reason.
+2026-12-13T15:25:26.981250+00:00

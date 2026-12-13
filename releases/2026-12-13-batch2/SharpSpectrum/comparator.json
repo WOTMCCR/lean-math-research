@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SharpSpectrum.degree_sequence",
+    "SharpSpectrum.parameters",
+    "SharpSpectrum.sizes",
+    "SharpSpectrum.maximum",
+    "SharpSpectrum.wowii299"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

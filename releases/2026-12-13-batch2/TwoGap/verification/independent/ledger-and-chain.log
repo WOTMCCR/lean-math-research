@@ -1,0 +1,15 @@
+Explicit chain and independent brute optimum 0 2 1 2 1 1
+Explicit chain and independent brute optimum 1 8 8 6 5 1
+Explicit chain and independent brute optimum 2 14 15 10 9 1
+Explicit chain and independent brute optimum 3 20 22 14 12 2
+Explicit chain and independent brute optimum 4 26 29 18 16 2
+Explicit constructive chain upper and degree-prefix checks c=0..120 PASS
+Atlas connected n=2..7 graphs: 995 maximum observed gaps {0: 1, 1: 1, 2: 1, 3: 0, 4: 1, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0, 12: -1, 13: -1, 14: -1, 15: -1}
+frontier audit keep 106536
+frontier audit keep_credits_spent 10104
+frontier audit keep_settled_promises 32933
+frontier audit last_keep 25956
+frontier audit last_omit 4184
+frontier audit omit_two_old 11212
+frontier audit omit_waiting 45996
+PASS

@@ -1,0 +1,94 @@
+version: "v0.4"
+project:
+  name: "Sharp order of growth for 2-domination in triangle-distinct graphs"
+  description: >-
+    Write t for the number of distinct vertex triangle counts in a finite simple graph of order n,
+    and g for its 2-domination number. We prove max(g+t-n,0)^3 <= 125 t^2 and
+    8g+5t <= 8n+63. At t=n, a matching construction at every order n >= 1621
+    gives a connected triangle-distinct graph satisfying n^2 <= 625 g^3.
+    Hence the maximum 2-domination number of such graphs grows as n^(2/3).
+    The estimates also prove the inequality from Written on the Wall II 384b
+    for t >= 60 or even t >= 56; the unrestricted conjecture is not claimed.
+  authors: ["CCR (WOTMCCR)"]
+  responsible_maintainers: ["CCR (WOTMCCR)"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C69", "05C35", "05C07"]
+sources:
+  - title: "Two-domination versus the triangle spectrum: a cubic inequality and an all-orders matching exponent"
+    type: original-proof
+    relationship: other
+    note: >-
+      This formalization presents the extremal problem and the proof together.
+      This describes provenance, not a certificate of historical priority.
+  - title: "Written on the Wall II, Conjecture 384b"
+    location: "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/"
+    type: "other"
+    relationship: background
+    note: "Motivation and source of the separate partial-result inequality; not the source of the extremal theorem."
+    author_endorsement: not-contacted
+  - title: "Triangle-degree and triangle-distinct graphs"
+    type: "paper"
+    id: "https://doi.org/10.1016/j.disc.2023.113695"
+    location: "https://arxiv.org/abs/2308.10978"
+    relationship: background
+    note: "Terminology and prior study of this graph class. Their Problems 9 and 10 concern other invariants."
+    author_endorsement: not-contacted
+  - title: "Randomized algorithms and upper bounds for multiple domination in graphs and networks"
+    type: "paper"
+    authors: ["Andrei Gagarin", "Anush Poghosyan", "Vadim Zverovich"]
+    id: "https://doi.org/10.1016/j.dam.2011.07.004"
+    relationship: background
+    note: "Section 2.3, Theorem 6 and Algorithm 2: independent sampling then repairing deficient vertices. No claim to a new alteration method."
+    author_endorsement: not-contacted
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjectures/WrittenOnTheWallII/GraphConjecture384b.lean"
+    relationship: builds-on
+    note: "Reuses three Apache-2.0 definitions from FormalConjecturesForMathlib. The source conjecture is not used as a hypothesis."
+status:
+  scope: >-
+    All five stated inequalities and existence claims are proved in Lean. The
+    asymptotic interpretation follows from the two explicit integer bounds.
+    No best constant, least threshold, regularity or general solution of 384b is asserted.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["OpenAI GPT-6.3 Astra"]
+      framework: "Persistent research agent"
+      tool_setup: "Autonomous literature triage, graph enumeration and construction, mathematical derivation, Lean 4 proof development, documentation and local execution."
+      cost:
+        wall_time: "About 77 minutes from the start of the session to the formalized core, including an interruption. Subsequent audits and packaging are separate."
+        spend_usd: "not tracked"
+        hardware: "Cloud Linux x86-64, Lean with prebuilt pinned mathlib dependencies"
+      prompting_notes: "Seek substantive open mathematics, prefer graph theory; require real Lean evidence and do not claim priority merely from negative searches."
+  spend_usd: "not tracked"
+  notes: >-
+    The human commissioned and scoped the research. The autonomous agent chose the target,
+    devised the arguments, wrote the formal development and performed the checks.
+    No human mathematical authorship of the proofs or human review is asserted.
+fidelity:
+  divergences: >-
+    The new extremal result is not itself the original conjecture. The related
+    large_spectrum theorem retains the original floor and 2-domination convention,
+    adds a spectrum-size condition and drops the order and connectivity hypotheses.
+review:
+  status: "agent-reviewed"
+  reviewers: ["Separate automated mathematical review in the same research session"]
+  notes: >-
+    The proof core at 8f00aaf6ce2131f56802f77692e92fa6df5de2dc was rebuilt and replayed
+    separately, checked against the upstream definitions, tested on constructed witnesses
+    and screened for prior work. That audit did not cover the later packaging or the
+    public submission process. No human peer review or certified priority.
+alignment:
+  namespace: "TriangleDistinctExtremal"
+  statements:
+    - {source: "Upper estimate for triangle-distinct graphs", lean: "TriangleDistinctExtremal.triangle_distinct_upper", module: "Solution", status: "proved", note: "No connectivity assumption."}
+    - {source: "All-order lower construction", lean: "TriangleDistinctExtremal.triangle_distinct_lower", module: "Solution", status: "proved", note: "Every integer order from 1621 onward; connected witnesses."}
+    - {source: "General cubic defect inequality", lean: "TriangleDistinctExtremal.defect_cube", module: "Solution", status: "proved", note: "Natural subtraction implements the positive part."}
+    - {source: "General linear inequality", lean: "TriangleDistinctExtremal.linear_bound", module: "Solution", status: "proved", note: "All finite simple graphs."}
+    - {source: "Written on the Wall II 384b", lean: "TriangleDistinctExtremal.large_spectrum", module: "Solution", status: "partial", note: "Only t >= 60 or even t >= 56; no connectivity or order assumption."}
+acknowledgements: "Lean, Mathlib, the Formal Conjectures authors, the Written on the Wall II catalogue, and the cited mathematical sources."

@@ -1,0 +1,138 @@
+2026-12-13T13:37:13+00:00
+Core e0ebca21a8f1df3e3265236a2c82cde2b01dd0b5; new project output and separate pinned dependency cache; no source modifications.
+mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+aesop 75d936c7af167cc93fac0d31237682fc2204591d
+Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+Cli 2842b9871b04862f944c032e34052cb9448ccb71
++ lake --no-cache build Challenge Solution Axioms
+✔ [1254/1305] Built GapDomain (5.2s)
+⚠ [1298/1342] Built Challenge (5.0s)
+warning: Challenge.lean:53:8: declaration uses `sorry`
+warning: Challenge.lean:59:8: declaration uses `sorry`
+warning: Challenge.lean:67:8: declaration uses `sorry`
+warning: Challenge.lean:74:8: declaration uses `sorry`
+warning: Challenge.lean:83:8: declaration uses `sorry`
+✔ [1300/1342] Built GapTools (4.3s)
+✔ [1301/1342] Built GapArcs (3.7s)
+✔ [1302/1342] Built GapOrder (3.7s)
+✔ [1303/1342] Built GapLedger (5.7s)
+✔ [1304/1342] Built GapColor (5.7s)
+✔ [1305/1342] Built GapOmit (6.7s)
+✔ [1306/1342] Built GapKeep (4.2s)
+✔ [1307/1342] Built GapCap (7.8s)
+✔ [1308/1342] Built GapUpper (10s)
+✔ [1309/1342] Built OEdges (9.7s)
+✔ [1310/1342] Built GapTiles (11s)
+✔ [1311/1342] Built OPack (10s)
+✔ [1312/1342] Built GapEdges (8.0s)
+✔ [1313/1342] Built OBill (6.8s)
+✔ [1314/1342] Built OCut (7.6s)
+✔ [1315/1342] Built OSplit (9.6s)
+✔ [1316/1342] Built GapShape (11s)
+✔ [1317/1342] Built OIslets (5.7s)
+✔ [1318/1342] Built GapDemand (10s)
+✔ [1319/1342] Built OHood (11s)
+✔ [1320/1342] Built OThree (8.9s)
+✔ [1321/1342] Built OIsolate (12s)
+✔ [1322/1342] Built OBridge (6.1s)
+✔ [1323/1342] Built OThreeCost (7.4s)
+✔ [1324/1342] Built OMarker (5.0s)
+✔ [1325/1342] Built OThreeEnd (6.6s)
+✔ [1326/1342] Built OMid (22s)
+✔ [1327/1342] Built OMidGate (7.5s)
+✔ [1328/1342] Built OSmall (5.1s)
+✔ [1329/1342] Built OFree (7.6s)
+✔ [1330/1342] Built OMarked (10s)
+✔ [1331/1342] Built OCluster (5.1s)
+✔ [1332/1342] Built OStar (4.2s)
+✔ [1333/1342] Built OBi (6.9s)
+✔ [1334/1342] Built OMidEnd (5.5s)
+✔ [1335/1342] Built OWide (6.3s)
+✔ [1336/1342] Built OActual (6.7s)
+✔ [1337/1342] Built OUpper (6.7s)
+✔ [1338/1342] Built OProfile (5.2s)
+✔ [1339/1342] Built Solution (5.8s)
+ℹ [1341/1342] Built Axioms (3.9s)
+info: Axioms.lean:4:0: 'TwoGapOrder.order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:5:0: 'TwoGapOrder.minimum_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:6:0: 'TwoGapOrder.joint_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:7:0: 'TwoGapOrder.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:8:0: 'TwoGapOrder.critical_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:9:0: 'Gap.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:10:0: 'Gap.Chain.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:11:0: 'Gap.Chain.ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:12:0: 'Gap.Chain.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:13:0: 'Gap.cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:14:0: 'Gap.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:15:0: 'Gap.Order.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:16:0: 'Gap.Order.phi_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:17:0: 'Gap.Order.Three.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:18:0: 'Gap.Order.Three.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:19:0: 'Gap.Order.Three.selected_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:20:0: 'Gap.Order.Three.marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:21:0: 'Gap.Order.Three.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:22:0: 'Gap.Order.Three.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:23:0: 'Gap.Order.Three.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:24:0: 'Gap.Order.Mid.IH.nonfree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:25:0: 'Gap.Order.Mid.IH.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:26:0: 'Gap.Order.Mid.IH.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:27:0: 'Gap.Order.Mid.IH.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:28:0: 'Gap.Order.Mid.Star.rebuild' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:29:0: 'Gap.Order.Mid.IH.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:30:0: 'Gap.Order.Mid.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:31:0: 'Gap.Order.high_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:32:0: 'Gap.Order.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:33:0: 'Gap.Order.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:34:0: 'Gap.Order.local_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:35:0: 'Gap.Order.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:36:0: 'Gap.Order.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:37:0: 'Gap.Order.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:38:0: 'Gap.Order.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:39:0: 'Gap.Order.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:40:0: 'Gap.Order.degree_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1342 jobs).
++ lake env lean Axioms.lean
+'TwoGapOrder.order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoGapOrder.minimum_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoGapOrder.joint_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoGapOrder.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoGapOrder.critical_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.phi_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.selected_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.IH.nonfree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.IH.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.IH.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.IH.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.Star.rebuild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.IH.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.high_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.local_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.degree_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+2026-12-13T13:41:51+00:00

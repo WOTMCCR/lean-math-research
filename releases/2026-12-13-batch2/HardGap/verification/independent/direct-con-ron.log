@@ -1,0 +1,24 @@
+2026-12-13T16:11:21Z
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: parse done: 7858 fold records — 7850 declarations after the 8 built-in prelude records (7 stream copies of prelude records dropped) t=1.253s (parse 1.253s)
+con-ron: install 0/7858 basis t=1.254s
+con-ron: install 1000/7858 thm Int.le_refl t=21.092s
+con-ron: install 2000/7858 thm HG.instDecidableEqNode.decEq._proof_12 t=24.018s
+con-ron: install 3000/7858 def Lean.Grind.CommRing.Poly.mulMon.go._f t=24.522s
+con-ron: install 4000/7858 thm sup_le_iff._simp_3 t=25.612s
+con-ron: install 5000/7858 thm Multiset.le_cons_erase t=29.408s
+con-ron: install 6000/7858 thm ZeroLEOneClass.zero_le_one t=30.605s
+con-ron: install 7000/7858 thm _private.Mathlib.Data.Finset.Lattice.Fold.0.Finset.sup_le_iff._simp_1_3 t=31.274s
+con-ron: install done: 7858/7858 declarations installed, 7522 checks pending t=46.958s (install 45.705s)
+con-ron: check 1000/7522 theorem Int.natAbs_mul t=48.277s
+con-ron: check 2000/7522 theorem HG.instDecidableEqNode.decEq._proof_95 t=50.791s
+con-ron: check 3000/7522 theorem Lean.Grind.CommRing.Expr.toPoly.match_1.congr_eq_2 t=53.919s
+con-ron: check 4000/7522 definition GeneralizedHeytingAlgebra.toLattice t=58.624s
+con-ron: check 5000/7522 definition _private.Mathlib.Data.Multiset.Filter.0.Multiset.le_filter.match_1_1 t=60.566s
+con-ron: check 6000/7522 theorem Nat.instAddMonoidWithOne._proof_1 t=64.688s
+con-ron: check 7000/7522 definition HG.Mask.partner t=80.784s
+con-ron: check done: 7522/7522 t=85.677s (check 38.719s)
+con-ron: done: parse 1.253s, install 45.705s, check 38.719s, 1 worker t=85.677s
+con-ron: accepted 7827 declarations (--verified)
+direct-con-ron exit=0
+2026-12-13T16:12:47Z

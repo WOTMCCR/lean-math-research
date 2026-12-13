@@ -1,0 +1,129 @@
+name = "cactus_gap"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[lean_lib]]
+name = "CactusDefs"
+
+[[lean_lib]]
+name = "GapTools"
+
+[[lean_lib]]
+name = "XCosts"
+
+[[lean_lib]]
+name = "XCert"
+
+[[lean_lib]]
+name = "XBill"
+
+[[lean_lib]]
+name = "XPath"
+
+[[lean_lib]]
+name = "XOpt"
+
+[[lean_lib]]
+name = "XHelp"
+
+[[lean_lib]]
+name = "XLocal"
+
+[[lean_lib]]
+name = "XTurns"
+
+[[lean_lib]]
+name = "XSpine"
+
+[[lean_lib]]
+name = "XEdges"
+
+[[lean_lib]]
+name = "XLabels"
+
+[[lean_lib]]
+name = "XSep"
+
+[[lean_lib]]
+name = "XLeaf"
+
+[[lean_lib]]
+name = "XBlock"
+
+[[lean_lib]]
+name = "XCharge"
+
+[[lean_lib]]
+name = "XArm"
+
+[[lean_lib]]
+name = "XThin"
+
+[[lean_lib]]
+name = "XLine"
+
+[[lean_lib]]
+name = "XRoll"
+
+[[lean_lib]]
+name = "XWeight"
+
+[[lean_lib]]
+name = "XBalance"
+
+[[lean_lib]]
+name = "GapArcs"
+
+[[lean_lib]]
+name = "GapOrder"
+
+[[lean_lib]]
+name = "XRare"
+
+[[lean_lib]]
+name = "XExact"
+
+[[lean_lib]]
+name = "XDual"
+
+[[lean_lib]]
+name = "XTests"
+
+[[lean_lib]]
+name = "GapTiles"
+
+[[lean_lib]]
+name = "GapEdges"
+
+[[lean_lib]]
+name = "GapShape"
+
+[[lean_lib]]
+name = "GapDemand"
+
+[[lean_lib]]
+name = "XSquare"
+
+[[lean_lib]]
+name = "XPlate"
+
+[[lean_lib]]
+name = "XSharp"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Axioms"
+
+[[lean_lib]]
+name = "Challenge"

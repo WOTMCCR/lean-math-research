@@ -1,0 +1,409 @@
+2026-12-13T14:08:37.972370+00:00
++ lean --version
+exit 0
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+3801fdfca613f90511c22e03f34ebb367e6c33a3c026c2a35eeb0f3eedbc1376 Axioms.lean
+296c6a20e026d1bc4767194fe4361d6bbfaf4cdf69ee3cde1f04c336d0121ad9 Challenge.lean
+44fb17c3947761a70647863a56f9132a4123c587306dd3eaeac2f283b8f6393e EAFree.lean
+c5e9e5ab0ed8fbd2af224210c931a6dbf721a0e99457e9fe8fbbcac64feff9ed EALow.lean
+0d111d21a97bfccb373df7fc5d2d13893c3c202443d73cc284cb37f1e6ccc92d EASharp.lean
+ad8d55979d6d3a6fbca2e230869713ca2313d8d8879f1eb78729c90629ceefd1 EAllowance.lean
+6ed48af18589a08afde3a674e125c2c0220308b1d3f46558c3f064dcd27d8560 EBridge.lean
+611ec459ef58998baf8ff1943ef3340852181d02c6fefb53449646b8c79f60d4 EClass.lean
+7c7020101df65ba49f2d7fdcd67084bd8dbf2ef5b28c249e4e2b99d2dbe1ba51 ECount.lean
+a863ac503ba535ad33ddfc46857fef9c7c0d9aeb4f342b0adcd01430933bcc7f EDemand.lean
+0eed129ba1aa81f1b9c0980da0d54c35288337273bc7848868addad403c72572 EFan.lean
+944f19172f48807d0a76ae543ba719c8a58e79c65dcdfdb1711f5b8bbf9abbf3 EFanPack.lean
+b5c1bc26003eae19da9815026660b54fbb42b2b13fc1d9bb50fe567e3f0e79f3 EFanStats.lean
+ad630f836033d74235b88a61769f46afa4f7c42b655476a881b48e20b9882def EHigh.lean
+304b0949bbeab99065440413a5caca6e3e3083b8cb785d1f1405940890da3ccf ELow.lean
+7be6cc220cbddeb68035da7331df84cc01e491bfb6e044a6c01921fe4ff5b715 EMark.lean
+4591a98dd11647d4ee3842e437d37f98b954ff2468be243532a8c93ac1543827 EMarkedEnd.lean
+59146542c2e493194ac4de0ccee28ba2ff05d3aec57343b8040d233746a149fb EPad.lean
+51d993215130fc44568a4c13e71b496c91dcded069e0559b28db9d181ec18057 EPath.lean
+17abd872221cdbb40b4b8af5baec73d93712f8f6ffe15b1c548c6f7324ba0a4a ERank.lean
+54431a84a1ac41f4b756c1aa4e9a53c4bf1dc0c9926bad39855b6b5712e32222 ERigid.lean
+eaa790a4861d6860ae614c698efdb3cf28512a869163e549e818f31fc37b103f ERobust.lean
+3dac6195b63f16a2d9f73c88e4b64138bfdf2c1aa934697c343dd28e1d01b696 ERows.lean
+607ebec8f79b9eb5e97c5bf7c3d932845695d62afd25ac3e5ea0f69b1ef10e9e ESmall.lean
+dec4555809da2e439676a2dc9d96747cfe776c72598e2e0ffc06d5607a0711da ESpectrum.lean
+ff3cf376fad31f09944d7e38c42b389f699f89d98b450dd240a6c6576710cbdf ESquare.lean
+efddf886cc62a515e608cbd60cc8bd7099c68a0185d2b41da2e75b0b6e52d4f3 EStats.lean
+c4fc52e6cb3a67172f17b117f1f7ca9d3b8a0cf0cf8b0157cea3cd3404d8306f EThreshold.lean
+670beba8cf13413faacb1363bac883704df6ade274f57ff428c8f2be2bcbfdad ETile.lean
+ac6a4cdf4883f5da4277d91bbf97076b298457f0c37464fad6e5e1dbe820f7ab ETipDemand.lean
+f35b4f14e136ec165a0f4cf4f6e956c87bd21f8138f97960d229461d618b802f GapArcs.lean
+21875121ea3eb5e404118954e0a737fddf44de148f501c99bd8525daecd91fe9 GapCap.lean
+6b79253da8a577ef3ba393179c8bfff80138f7d12c1e82428e8cc339e845655f GapColor.lean
+bdecf1be44d0e0ac71073d25d7315540a837bbebf336a24b54112d493d738a0d GapDemand.lean
+6aee73361f7338562709f6d63e61cedba740d0739477add65250820fd8d151a3 GapDomain.lean
+21b3cf15a9f51ebe874d19e725c3c1190f7ff0798d4f3c113cb4d2db6ef9d0ee GapEdges.lean
+dff1caef4b52ed944edac8fd93fd38b0c426171b04d3688003a1c7e254814244 GapKeep.lean
+d34951d18cbefb0130dd362ef1d162e9b286073c667bfa719b7d3357218f1a99 GapLedger.lean
+9a632c86e13c18f0936a706551dd668df6bf5a0ded90e8c0e5c108adb31edda1 GapOmit.lean
+5484133f0b5ad0ea9bb8c2e3d7ebce5f284289d0f7dc5401a7085ae01891871f GapOrder.lean
+83342198b4363a7ea472c4d3bf5f6314c218949b6766939426c43a0174a07b3e GapShape.lean
+273aebefb1f2c5c024f98468b9abe612c5f578b7db8d76a8cd3498a400b514cd GapTiles.lean
+353caf7bea83e802df85768018be4aecedccc0c53f67714d5ec9247334bee5e2 GapTools.lean
+65384e87cd01e4c790510292a64439c3b9332694c8cf1383c518c99095e63d97 GapUpper.lean
+68c57c1d32e664edf5442e2e1656c77b3d18170d3d37174c281a96c525599394 OActual.lean
+b832a8bf008dc6fc0788fa727d2c5e6d45f8edf2aee5a78fdc73106541e9b7ca OBi.lean
+28d942fdd60cc4e53ca015584b0ffd36771629510323af9241168800758f6257 OBill.lean
+b1a4970d20dfe176d1e45fe83a5e037ce49244f3c0c5cac25429e1a3dc025a97 OBridge.lean
+b89c9b6b402fad268de2075d9b6d51ccdc01f02250e864e29417d4d31a22f225 OCluster.lean
+f17dba30e2bd16710412da2b6e51758edc1752ac920a2ae1d73d83f2ed0025c0 OCut.lean
+9905d53ae79f66b7ab38481c00a31ff1e734945ce199c83dc08dd9ecc389de7d OEdges.lean
+7dd050ce695395d41671cf775d158c74a471f68a04fdb2bb5429a93319d367d0 OFree.lean
+a3a7ebbf6ac7e18ec155a96d9172d90503aee933d5b9de8841ab2dfe6f11af5e OHood.lean
+fc7ceb4249305bc55039a6207c91e014e4b7591f95984e9e5bf2459c18a1d96a OIslets.lean
+6f80e0267244f9797cc85871587cc4dd8a4c613516d15352a3711e2c494eea3b OIsolate.lean
+a7c8ca1be5b67a56ce65b21ae51258fb7b14f419bf67cbb30ab2cbb276079342 OMarked.lean
+27e9e8ff10619a8b972171fd5552b65251bed78f9b6552a6b8a739d92cd867c6 OMarker.lean
+4828781f444d7041c2302c59fa833336ab5eb14450be83f3f10de1d58f0015c4 OMid.lean
+b8690475aafa6477ad4e6851183a8ef7ceaee07f886bf5bf1dfe7ce068920f66 OMidEnd.lean
+2beec65918eda79983b7c55e698628c8ab050604e9779321616aff9eb9c3d1ef OMidGate.lean
+545d4d515c11de24807fd754cbba2ef2b9a802b9c7507b45a90c91ee6bfa1430 OPack.lean
+dbc4582a0b5b100f7cfbde29aec45226af6fd1f508c397077b22da4554d7d0c5 OProfile.lean
+d061a3b9eab601c3fd9a8b4bdb849f383ca805c8a2dc2944cd8ad6a4e261b6fe OSmall.lean
+efb2d0753eec5934756184a4573ebf132c384ba861cdd86664579cb18e11256c OSplit.lean
+b9bc6d87ce94ca24bef2f5d0c2008ec573347c33c0770527f545068a7a2739d7 OStar.lean
+cd72c23a5184b175150b3c7012631980de83ab3c2fa0239e3062c402f071b16a OThree.lean
+0d21e64967d8d95f60bff73ced9031139aeb9eaba03cc4363e3b05ed2fd96eb3 OThreeCost.lean
+42ca6667b957d5b9df00cc0e2c8354f01008cc6ea0b247af4b62bc0b23820871 OThreeEnd.lean
+9317fd17b5eb2758e02dd2ef30410ac2d2867089623bf65b448e8f66105f5e99 OUpper.lean
+192b8c47ec407194c1f50979fa8557675465d05be737eba7fb68a1880dbccb3a OWide.lean
+f16eea3d4f694c2936beca23b6174eedca9187ad76f930507ae2d430212307b9 Solution.lean
+b59697ce46ebf952284b4a6e0ffdf6720ac5fa373a0fe8711c74faf5b8b86569 comparator.json
+6fc1120fda584e29be3e659f75d170b9eea8290ebf3366c027bd4420277ade3c lake-manifest.json
+ec7ed30aa2ca6587472b7245fea69abadf55db5edb87abf05445d4868dbab9de lakefile.toml
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a lean-toolchain
++ python3 scripts/align.py
+PASS Domain bytes and SHA-256 1934 6aee73361f7338562709f6d63e61cedba740d0739477add65250820fd8d151a3
+PASS identical full statement: order_bound 45fa70289b69c2adf7f9bb60cf989094e5486250df233228f67363612b22347f
+PASS identical full statement: order_maximum 0f696e9f48931f3c5297f04cc0243f4166261927e460cca4fd3c82cfbc5a77f1
+PASS identical full statement: sparsest_witness f6e40a47605229701aaac236cab6a5500cd8d2562ebbc70ab3e21252c303745d
+PASS identical full statement: fixed_budget_iff dc18a0afe1eefe87a4e875d2304c2cd3078767cebf33bf728d28a0c9381efce3
+PASS identical full statement: minimal_graphs 85ac0b6fc167302477557a458a21ec41c5a2cb49603473f102b7260bfa214da6
+PASS identical full statement: marked_rigidity 91070df7d8d28e68aed63b48607ac6895ca2baa6fb291e0b4b67023be0117c5c
+PASS: 71 modules, six theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Optional upstream source comparison omitted. See README for the three files.
+exit 0
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapDomain.olean GapDomain.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapTools.olean GapTools.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapArcs.olean GapArcs.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapOrder.olean GapOrder.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapLedger.olean GapLedger.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapKeep.olean GapKeep.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapOmit.olean GapOmit.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapCap.olean GapCap.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapColor.olean GapColor.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapUpper.olean GapUpper.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapTiles.olean GapTiles.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapEdges.olean GapEdges.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapShape.olean GapShape.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/GapDemand.olean GapDemand.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OEdges.olean OEdges.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OPack.olean OPack.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OBill.olean OBill.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OCut.olean OCut.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OSplit.olean OSplit.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OIslets.olean OIslets.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OThree.olean OThree.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OIsolate.olean OIsolate.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OBridge.olean OBridge.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OHood.olean OHood.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OThreeCost.olean OThreeCost.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OMarker.olean OMarker.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OThreeEnd.olean OThreeEnd.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OMid.olean OMid.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OMidGate.olean OMidGate.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OSmall.olean OSmall.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OFree.olean OFree.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OMarked.olean OMarked.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OCluster.olean OCluster.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OStar.olean OStar.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OBi.olean OBi.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OMidEnd.olean OMidEnd.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OWide.olean OWide.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OActual.olean OActual.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OUpper.olean OUpper.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OProfile.olean OProfile.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ETile.olean ETile.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ERobust.olean ERobust.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EBridge.olean EBridge.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ELow.olean ELow.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EMark.olean EMark.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ESquare.olean ESquare.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EPath.olean EPath.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ERigid.olean ERigid.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EAllowance.olean EAllowance.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EALow.olean EALow.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EAFree.olean EAFree.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EASharp.olean EASharp.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EHigh.olean EHigh.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EThreshold.olean EThreshold.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ECount.olean ECount.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EDemand.olean EDemand.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EClass.olean EClass.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ERows.olean ERows.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EStats.olean EStats.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ETipDemand.olean ETipDemand.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EPad.olean EPad.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ERank.olean ERank.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EFan.olean EFan.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EFanStats.olean EFanStats.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EFanPack.olean EFanPack.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ESmall.olean ESmall.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ESpectrum.olean ESpectrum.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/EMarkedEnd.olean EMarkedEnd.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Solution.olean Solution.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Axioms.olean Axioms.lean
+exit 0
+'ExactGap.order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactGap.order_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactGap.sparsest_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactGap.fixed_budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactGap.minimal_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactGap.marked_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.phi_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.selected_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.IH.nonfree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.IH.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.IH.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.IH.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.Star.rebuild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.IH.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.high_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.local_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.degree_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.small_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.bridge_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.double_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.no_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.path_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.near_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.full_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.Pattern.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Three.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.Mid.slack_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.sharp_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.sharp_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.threshold_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.sharp_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.second_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Tip.base_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.path_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Tip.padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Fan.padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.final_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Order.landscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 66 axiom audits, no axioms outside the three allowed.
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=false -o $WORK/Challenge.olean Challenge.lean
+exit 0
+Challenge.lean:53:8: warning: declaration uses `sorry`
+Challenge.lean:60:8: warning: declaration uses `sorry`
+Challenge.lean:67:8: warning: declaration uses `sorry`
+Challenge.lean:75:8: warning: declaration uses `sorry`
+Challenge.lean:85:8: warning: declaration uses `sorry`
+Challenge.lean:98:8: warning: declaration uses `sorry`
++ leanchecker -v --fresh Solution
+replaying Solution with --fresh
+exit 0
+2026-12-13T14:25:47.537620+00:00
++ leanexport Challenge -- Quot Quot.mk Quot.lift Quot.ind ExactGap.order_bound ExactGap.order_maximum ExactGap.sparsest_witness ExactGap.fixed_budget_iff ExactGap.minimal_graphs ExactGap.marked_rigidity propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Challenge.ndjson
+24904815 f3393fb74e1733635300b43689aff70ff71016c7b13438fa8d87f34b19f7abce Challenge.ndjson
++ leanexport Solution -- Quot Quot.mk Quot.lift Quot.ind ExactGap.order_bound ExactGap.order_maximum ExactGap.sparsest_witness ExactGap.fixed_budget_iff ExactGap.minimal_graphs ExactGap.marked_rigidity propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Solution.ndjson
+67589348 ac2bc80bcc9a4a5b6d05a08a0f9b4cd08a157b2e1c733f466089e8d8395a2109 Solution.ndjson
+Direct checker runs below are distinct from the subsequent sandboxed Lake command.
++ leanchecker --from-export $WORK/Solution.ndjson
+Lean default kernel accepts the solution
+exit 0
++ con-ron --verified --jobs=1 $WORK/Solution.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 9915 declarations (--verified)
+exit 0
++ nanoda_bin $WORK/nanoda.json
+exit 0
+PASS: direct Lean default, con-ron and NanoDa checks.
+2026-12-13T14:28:55.954954+00:00
++ lake comparator --config $WORK/local-comparator.json --challenge-from-export $WORK/Challenge.ndjson --solution-from-export $WORK/Solution.ndjson
+exit 1
+Running con-ron kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+con-ron kernel rejected the solution
+Running nanoda kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+nanoda kernel rejected the solution
+Running Lean default kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+error: con-ron exited with 1
+Lean default kernel rejected the solution
+Sandboxed export-mode Comparator exit code: 1
+2026-12-13T14:29:11.274710+00:00

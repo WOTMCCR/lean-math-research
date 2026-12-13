@@ -1,0 +1,234 @@
+2026-12-13T10:03:25+00:00
+Core 67e1bf690f9709bbcd928f5be4d0e8b76f55da8d; new project output and separate pinned dependency cache; no source modifications.
+mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+aesop 75d936c7af167cc93fac0d31237682fc2204591d
+Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+Cli 2842b9871b04862f944c032e34052cb9448ccb71
++ lake --no-cache build Challenge Solution Axioms
+✔ [1254/1258] Built TotalDomain (6.3s)
+⚠ [1255/1301] Built Challenge (8.0s)
+warning: Challenge.lean:81:8: declaration uses `sorry`
+warning: Challenge.lean:89:8: declaration uses `sorry`
+warning: Challenge.lean:97:8: declaration uses `sorry`
+warning: Challenge.lean:105:8: declaration uses `sorry`
+warning: Challenge.lean:115:8: declaration uses `sorry`
+✔ [1299/1306] Built CactusDefs (8.8s)
+✔ [1300/1315] Built GraphTools (8.0s)
+✔ [1301/1315] Built CoverBasics (5.0s)
+✔ [1302/1315] Built Frontiers (6.9s)
+✔ [1303/1315] Built CoverPairs (6.1s)
+✔ [1304/1315] Built LowCut (6.3s)
+✔ [1305/1333] Built Boundary (9.7s)
+✔ [1307/1366] Built MixedCover (7.9s)
+✔ [1308/1366] Built Supports (5.2s)
+✔ [1309/1366] Built Weighted (6.1s)
+✔ [1310/1366] Built Cutoff (7.4s)
+✔ [1311/1366] Built Sharp (8.3s)
+✔ [1312/1366] Built Local (6.8s)
+✔ [1313/1366] Built RingTools (5.7s)
+✔ [1314/1366] Built Branches (8.2s)
+✔ [1315/1366] Built Spines (9.8s)
+✔ [1316/1366] Built RootGrowth (9.8s)
+✔ [1317/1366] Built Pruning (9.8s)
+✔ [1318/1366] Built ThetaDefs (10s)
+✔ [1319/1366] Built TreeEnd (9.6s)
+✔ [1320/1366] Built Gluing (14s)
+✔ [1321/1366] Built CactusEdges (16s)
+✔ [1322/1366] Built CycleBudget (9.7s)
+✔ [1323/1366] Built ThetaGeometry (11s)
+✔ [1324/1366] Built ForestDual (10s)
+✔ [1325/1366] Built BinaryPatterns (13s)
+✔ [1326/1366] Built ThetaDegrees (12s)
+✔ [1327/1366] Built ThetaEar (15s)
+✔ [1328/1366] Built TreeCode (30s)
+✔ [1329/1366] Built StepCounts (34s)
+✔ [1330/1366] Built RingPatterns (58s)
+✔ [1331/1366] Built ThetaDichotomy (14s)
+✔ [1332/1366] Built Compression (11s)
+✔ [1333/1366] Built Expansion (7.3s)
+✔ [1334/1366] Built Classification (15s)
+✔ [1335/1366] Built CactusBridge (7.2s)
+✔ [1336/1366] Built CactusForms (7.7s)
+✔ [1337/1366] Built MarkedStats (9.6s)
+✔ [1338/1366] Built Paint (10s)
+✔ [1339/1366] Built FreeRings (14s)
+✔ [1340/1366] Built CactusStats (15s)
+✔ [1341/1366] Built ThetaCycles (15s)
+✔ [1342/1366] Built ThetaPaint (14s)
+✔ [1343/1366] Built ThetaIsolation (10s)
+✔ [1344/1366] Built ThetaUpper (7.1s)
+✔ [1345/1366] Built ThetaWords (9.2s)
+✔ [1346/1366] Built AllGraphs (6.1s)
+✔ [1347/1366] Built DegreeShape (7.0s)
+✔ [1348/1366] Built AddVertex (8.6s)
+✔ [1349/1366] Built DegreeConsequences (9.9s)
+✔ [1350/1366] Built DegreeTallies (8.2s)
+✔ [1351/1366] Built DegreeBags (14s)
+✔ [1352/1366] Built TipGraft (16s)
+✔ [1353/1366] Built StemPair (12s)
+✔ [1354/1366] Built HostTree (16s)
+✔ [1355/1366] Built BareRealization (19s)
+✔ [1356/1366] Built GraftProjection (20s)
+✔ [1357/1366] Built GraftNormal (16s)
+✔ [1358/1366] Built Blossom (16s)
+✔ [1359/1366] Built ChordRealization (18s)
+✔ [1360/1366] Built GraftGrowth (20s)
+✔ [1361/1366] Built ProfileIff (8.3s)
+✔ [1362/1366] Built RankSpectrum (19s)
+✔ [1363/1366] Built Solution (3.4s)
+ℹ [1365/1366] Built Axioms (4.2s)
+info: Axioms.lean:4:0: SharpSpectrum.degree_sequence (D : Multiset ℕ) (hn : 2 < D.card) :
+  (∃ G x, G.Connected ∧ G.degreeMultiset = D ∧ G.totalDominationNumber = G.annihilationNumber + 1) ↔
+    (∀ k ∈ D, 0 < k) ∧ Equality.DegreeShape D.card D.sum (Multiset.count 1 D) (Multiset.count 3 D)
+info: Axioms.lean:5:0: SharpSpectrum.parameters (n m l : ℕ) (hn : 2 < n) :
+  (∃ G x,
+      G.Connected ∧
+        G.edgeFinset.card = m ∧
+          {x_1 | G.degree x_1 = 1}.card = l ∧ G.totalDominationNumber = G.annihilationNumber + 1) ↔
+    Equality.NumericShape n m l
+info: Axioms.lean:6:0: SharpSpectrum.sizes (n m : ℕ) (hn : 2 < n) :
+  (∃ G x, G.Connected ∧ G.edgeFinset.card = m ∧ G.totalDominationNumber = G.annihilationNumber + 1) ↔
+    ∃ r, m + 1 = n + r ∧ Equality.RankShape n r
+info: Axioms.lean:7:0: SharpSpectrum.maximum (n : ℕ) (hn : 10 < n) :
+  (∃ G x,
+      G.Connected ∧
+        G.totalDominationNumber = G.annihilationNumber + 1 ∧ G.edgeFinset.card + 1 = n + Equality.topRank n) ∧
+    ∀ (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj],
+      G.Connected → G.totalDominationNumber = G.annihilationNumber + 1 → G.edgeFinset.card + 1 ≤ n + Equality.topRank n
+info: Axioms.lean:8:0: SharpSpectrum.wowii299.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 2 < Fintype.card V) :
+  G.totalDominationNumber ≤ G.annihilationNumber + {x | G.degree x = 2}.card
+info: Axioms.lean:9:0: 'Total.annihilation_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:10:0: 'Total.plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:11:0: 'Equality.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:12:0: 'Equality.strict_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:13:0: 'Equality.Ring.strict_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:14:0: 'Equality.tree_code_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:15:0: 'Equality.EdgeCactus.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:16:0: 'Equality.cactus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:17:0: 'Equality.Ring.proper_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:18:0: 'Equality.Theta.arc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:19:0: 'Equality.Theta.exact_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:20:0: 'Equality.Theta.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:21:0: 'Equality.Theta.move_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:22:0: 'Equality.Theta.spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:23:0: 'Equality.Theta.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:24:0: 'Equality.Theta.exclude_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:25:0: 'Equality.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:26:0: 'Equality.Theta.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:27:0: 'Equality.Theta.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:28:0: 'Equality.Ring.ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:29:0: 'Equality.Ring.outside_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:30:0: 'Equality.edge_cactus_of_no_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:31:0: 'Equality.Theta.not_cactus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:32:0: 'Equality.cactus_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:33:0: 'Equality.outside_cacti_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:34:0: 'Equality.all_graphs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:35:0: 'Equality.forest_mark_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:36:0: 'Equality.regular_tips' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:37:0: 'Equality.sharp_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:38:0: 'Equality.sharp_twos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:39:0: 'Equality.sharp_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:40:0: 'Equality.sharp_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:41:0: 'Equality.tree_on_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:42:0: 'Equality.blossom_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:43:0: 'Equality.Fresh4.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:44:0: 'Equality.Fresh4.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:45:0: 'Equality.blossom_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:46:0: 'Equality.realize_fringed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:47:0: 'Equality.Belt.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:48:0: 'Equality.Chord.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:49:0: 'Equality.Chord.bag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:50:0: 'Equality.sharp_degree_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:51:0: 'Equality.sharp_numeric_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:52:0: 'Equality.orders_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:53:0: 'Equality.size_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:54:0: 'Equality.sharp_size_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:55:0: 'Equality.conjecture299' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:56:0: 'SharpSpectrum.degree_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:57:0: 'SharpSpectrum.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:58:0: 'SharpSpectrum.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:59:0: 'SharpSpectrum.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:60:0: 'SharpSpectrum.wowii299' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1366 jobs).
++ lake env lean -j2 -DwarningAsError=true Axioms.lean
+SharpSpectrum.degree_sequence (D : Multiset ℕ) (hn : 2 < D.card) :
+  (∃ G x, G.Connected ∧ G.degreeMultiset = D ∧ G.totalDominationNumber = G.annihilationNumber + 1) ↔
+    (∀ k ∈ D, 0 < k) ∧ Equality.DegreeShape D.card D.sum (Multiset.count 1 D) (Multiset.count 3 D)
+SharpSpectrum.parameters (n m l : ℕ) (hn : 2 < n) :
+  (∃ G x,
+      G.Connected ∧
+        G.edgeFinset.card = m ∧
+          {x_1 | G.degree x_1 = 1}.card = l ∧ G.totalDominationNumber = G.annihilationNumber + 1) ↔
+    Equality.NumericShape n m l
+SharpSpectrum.sizes (n m : ℕ) (hn : 2 < n) :
+  (∃ G x, G.Connected ∧ G.edgeFinset.card = m ∧ G.totalDominationNumber = G.annihilationNumber + 1) ↔
+    ∃ r, m + 1 = n + r ∧ Equality.RankShape n r
+SharpSpectrum.maximum (n : ℕ) (hn : 10 < n) :
+  (∃ G x,
+      G.Connected ∧
+        G.totalDominationNumber = G.annihilationNumber + 1 ∧ G.edgeFinset.card + 1 = n + Equality.topRank n) ∧
+    ∀ (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj],
+      G.Connected → G.totalDominationNumber = G.annihilationNumber + 1 → G.edgeFinset.card + 1 ≤ n + Equality.topRank n
+SharpSpectrum.wowii299.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (h : G.Connected) (hn : 2 < Fintype.card V) :
+  G.totalDominationNumber ≤ G.annihilationNumber + {x | G.degree x = 2}.card
+'Total.annihilation_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Total.plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.strict_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.strict_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.tree_code_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.EdgeCactus.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.cactus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.proper_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.arc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.exact_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.move_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.exclude_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Ring.outside_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.edge_cactus_of_no_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Theta.not_cactus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.cactus_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.outside_cacti_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.all_graphs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.forest_mark_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.regular_tips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_twos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.tree_on_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.blossom_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Fresh4.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Fresh4.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.blossom_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.realize_fringed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Belt.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Chord.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.Chord.bag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_degree_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_numeric_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.orders_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.size_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.sharp_size_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality.conjecture299' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpSpectrum.degree_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpSpectrum.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpSpectrum.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpSpectrum.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpSpectrum.wowii299' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+2026-12-13T10:12:11+00:00

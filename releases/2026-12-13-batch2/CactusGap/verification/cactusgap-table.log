@@ -1,0 +1,3 @@
+states 30 transitions 120 singletons [(0, 0), (1, 1), (2, 1), (3, 1)]
+pure-C states: [(2, 1), (11, 2), (22, 0)]
+PASS: regenerated transition and cost tables match both source copies.

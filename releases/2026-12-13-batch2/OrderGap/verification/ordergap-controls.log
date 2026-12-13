@@ -1,0 +1,18 @@
+2026-12-13T13:53:55.328123+00:00
+Controls only: original exports unchanged; all modified data in temporary directories.
+Challenge.ndjson b1ab1a79fcf879b49fc45d61259c2e3e3509f6bd1074ed2df8f1941db6e0cde4
+Solution.ndjson f79e50fbdd336df17c001ad3e50148e820061fcd77c58e3ba29ebd4b23360421
+Alter order bound additive constant.
+error: Challenge and solution theorem statement do not match: 'TwoGapOrder.order_bound' exit 1
+Alter edge budget in only the right side of the equivalence.
+error: Challenge and solution theorem statement do not match: 'TwoGapOrder.budget_iff' exit 1
+Alter the capacity lemma degree premise.
+error: Challenge and solution theorem statement do not match: 'TwoGapOrder.critical_capacity' exit 1
+Changed 2-domination predicate: strict rather than weak demand.
+error: Const does not match between challenge and target 'SimpleGraph.IsKDominating' exit 1
+Changed annihilation predicate: strict rather than weak threshold.
+error: Const does not match between challenge and target 'SimpleGraph.annihilationNumber' exit 1
+Changed permissions only: disallow classical choice.
+error: Illegal axiom detected: 'Classical.choice' exit 1
+PASS: all six altered inputs were rejected for the intended reason.
+2026-12-13T13:55:26.362779+00:00

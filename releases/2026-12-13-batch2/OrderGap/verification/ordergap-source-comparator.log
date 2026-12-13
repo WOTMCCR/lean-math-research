@@ -1,0 +1,9 @@
+2026-12-13T13:41:52+00:00
+lake comparator --config $TMP/ordergap-final-source.json
+Standard sandbox; ephemeral toolchain kernel list derived from comparator.json
+b67eae9268463ed59487461a53e3989ebd7b268767b668beeeb581eaba478235  comparator.json
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+2026-12-13T13:41:52+00:00

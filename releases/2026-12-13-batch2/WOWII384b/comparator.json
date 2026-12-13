@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TriangleDistinctExtremal.triangle_distinct_upper",
+    "TriangleDistinctExtremal.triangle_distinct_lower",
+    "TriangleDistinctExtremal.defect_cube",
+    "TriangleDistinctExtremal.linear_bound",
+    "TriangleDistinctExtremal.large_spectrum"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

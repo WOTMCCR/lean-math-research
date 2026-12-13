@@ -1,0 +1,20 @@
+2026-12-13T16:24:43.506661+00:00
+Controls only: original exports unchanged; all modified data in temporary directories.
+Challenge.ndjson adbdff376a59301b4dff9e557b0044506d7b997e820e499a19a1ce5b461d43a6
+Solution.ndjson b04e4eeec98f87128d574d197dd410faf4548e2832f177704860d550e2f0caa8
+Change the threshold in the reduction.
+error: Challenge and solution theorem statement do not match: 'SparseGap.recognition' exit 1
+Change the girth guarantee.
+error: Challenge and solution theorem statement do not match: 'SparseGap.girth' exit 1
+Change the path baseline by one.
+error: Const does not match between challenge and target 'SG.Board.load' exit 1
+Change the input independence predicate.
+error: Const does not match between challenge and target 'SG.Board.instDecidableAlone' exit 1
+Changed 2-domination predicate: strict rather than weak demand.
+error: Const does not match between challenge and target 'SimpleGraph.IsKDominating' exit 1
+Changed annihilation predicate: strict rather than weak threshold.
+error: Const does not match between challenge and target 'SimpleGraph.annihilationNumber' exit 1
+Changed permissions only: disallow classical choice.
+error: Illegal axiom detected: 'Classical.choice' exit 1
+PASS: all seven altered inputs were rejected for the intended reason.
+2026-12-13T16:28:33.538500+00:00

@@ -1,0 +1,10 @@
+2026-12-13T12:47:04+00:00
+76fa6d7f58b7bbf3dca002b0f8015d6ea92d7ac17ed7dcda781df7a9ffec7417  scripts/gapcheck.cpp
+0002354f1ab3344a2706626a037ad15367bf23a2163aa68f552c3a169ca9a036  graph8c.g6
+ad4fda3b6c7157e6711270cdc9cefdc06ac5154d7bd6ce295e1ac41808755c65  graph9c.g6
+ddabd151a69913720065bcbc09fcbcddc56f57f95c66a5728338177ec26fd56a  graph10c.g6.gz
+n graphs min(4q-2h-t) witness min(n+16-18gap) min(c-cut*(gap-1)) maxgap example
+8 11117 -1 G?`vFO 6 0 1 G??CFw
+9 261080 -1 H?`reQo 7 0 1 H???CB}
+10 11716571 -1 I?ABbQS{? 8 0 1 I????A?~o
+2026-12-13T12:49:00+00:00

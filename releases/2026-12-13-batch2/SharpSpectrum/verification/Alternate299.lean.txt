@@ -1,0 +1,31 @@
+import Cutoff
+
+open SimpleGraph Finset Total
+
+theorem sharpSpectrum_independent_cutoff_299 {V : Type*} [Fintype V] [DecidableEq V]
+    (G : SimpleGraph V) [DecidableRel G.Adj] (hg : G.Connected) (hn : 2 < Fintype.card V) :
+    G.totalDominationNumber ≤ G.annihilationNumber +
+      (univ.filter (fun x => G.degree x = 2)).card := by
+  by_cases h2 : ∃ x, G.degree x = 2
+  · obtain ⟨x, hx⟩ := h2
+    have hp : 0 < (univ.filter (fun x => G.degree x = 2)).card :=
+      Finset.card_pos.mpr ⟨x, mem_filter.mpr ⟨mem_univ _, hx⟩⟩
+    have hu := plus_one hg hn
+    omega
+  · obtain ⟨S, hc, hs⟩ := least_degrees G (domination_le_card hg (by omega))
+    have ht : ∑ v ∈ S, G.degree v ≤ G.edgeFinset.card := by
+      by_cases hhi : ∃ x ∈ S, 2 < G.degree x
+      · exact large_degrees hg hn hs hhi hc.le
+      · have hone (v : V) (hv : v ∈ S) : G.degree v = 1 := by
+          have hp := positive hg (by omega) v
+          have hm : ¬ 2 < G.degree v := fun hd => hhi ⟨v,hv,hd⟩
+          have hne : G.degree v ≠ 2 := fun hd => h2 ⟨v,hd⟩
+          omega
+        have hsub : S ⊆ leaves G := fun v hv =>
+          mem_filter.mpr ⟨mem_univ _, hone v hv⟩
+        rw [sum_const_nat hone, mul_one]
+        exact (card_le_card hsub).trans (leaves_le_edges hg hn)
+    have hb := annihilation_of_subset G ht
+    omega
+
+#print axioms sharpSpectrum_independent_cutoff_299

@@ -1,0 +1,12 @@
+2026-12-13T16:31:10.191008+00:00
+Static checks only. Not an isolated end-to-end result.
+Targets: SparseGap.capacity SparseGap.transfer SparseGap.recognition SparseGap.shape SparseGap.common_profile SparseGap.girth
+Legal axioms: propext Classical.choice Quot.sound
+Primitive targets: Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Challenge.ndjson adbdff376a59301b4dff9e557b0044506d7b997e820e499a19a1ce5b461d43a6
+Solution.ndjson b04e4eeec98f87128d574d197dd410faf4548e2832f177704860d550e2f0caa8
+libLake_shared.so 3a90c61f6819ae03f2bb4e9564207812f68639fac13449caf843d44d73e5d7b1
+PASS Lake.Check.compareAt: exported theorem targets and transitive statement constants.
+PASS Lake.Check.checkAxioms: exported proof dependencies under the configured whitelist.
+exit 0
+2026-12-13T16:31:38.401445+00:00

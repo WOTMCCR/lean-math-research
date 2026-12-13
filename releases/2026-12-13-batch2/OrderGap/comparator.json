@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TwoGapOrder.order_bound",
+    "TwoGapOrder.minimum_parameters",
+    "TwoGapOrder.joint_attainment",
+    "TwoGapOrder.budget_iff",
+    "TwoGapOrder.critical_capacity"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

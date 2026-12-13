@@ -1,0 +1,18 @@
+PASS: the independent definitions in Challenge and the entire HDomain module are byte-aligned.
+PASS Domain bytes and SHA-256 10141 8169a8785d1ab1ae45e968a478bf9fa6117b5a5d99162c858148e72dec89d8b8
+PASS identical full statement: transfer 91f319f6272d79721dbc2af7f62b529015f0856c90fa96f6bd9f18e52bb3cf77
+PASS identical full statement: recognition ceff3475bac2f9c5f8a19262a8d3b1e04141dcca4d05bf380ffa7c66f5031216
+PASS identical full statement: shape d5d11dd48b0b5271894433c78539cad27358a95a642144f01b1094d5d42ff2b1
+PASS identical full statement: coding d261387ebfce3795529cd9b63847180bf8c41c2369158d831e94439765232d96
+PASS identical full statement: common_profile 14b0bfacff088efd017496a9cac00a5ef113a100aa6d4368b10d703d9d90c0b6
+PASS identical full statement: from_clique 4bdee3c0d6f9661a92aeafb401c212057f8341998037ac5f8c59fc5cf5bc82a0
+PASS: 17 modules, six theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Formal Conjectures source revision 8d74a57aadafa82413b97f04af34c2b363427eef
+Domination.lean 280c9718798d667f2e08836455f16e61821f2002b17a84c8d5f4f58020c53b34
+PASS: exact source including body: IsKDominating lines 124 through 125
+PASS: exact source including body: Decidable lines 127 through 129
+PASS: exact source including body: kDominationNumber lines 132 through 133
+Degrees.lean 0513b1ca92d4b81334f9ab14d7be8966758a0f87716b275cdad31b95d093c01f
+PASS: exact source including body: degreeMultiset lines 43 through 44
+AnnihilationNumber.lean a15dd8645d5bffab9bc921dec0dfec1fbc4048dc40fdb10deed65f8d52b9bd2f
+PASS: exact source including body: annihilationNumber lines 31 through 38

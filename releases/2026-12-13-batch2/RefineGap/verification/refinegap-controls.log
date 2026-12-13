@@ -1,0 +1,20 @@
+2026-12-13T16:41:28.979157+00:00
+Controls only: original exports unchanged; all modified data in temporary directories.
+Challenge.ndjson c508487ec5e76558d45e154f2f7d644cf8bc75f610536d0ece366558adbe1fdd
+Solution.ndjson f6bd3ebeecbe47988b407c1ddaa3d3a0d003371a88fb54f3361118a33cf530c3
+Change the threshold in the reduction.
+error: Challenge and solution theorem statement do not match: 'RefineGap.recognition' exit 1
+Change the upper endpoint of the entire interval.
+error: Challenge and solution theorem statement do not match: 'RefineGap.interval' exit 1
+Modify the exchanged pair condition.
+error: Const does not match between challenge and target 'WG.entry' exit 1
+Change the layer time in the message recursion.
+error: Const does not match between challenge and target 'WG.states._f' exit 1
+Changed 2-domination predicate: strict rather than weak demand.
+error: Const does not match between challenge and target 'SimpleGraph.IsKDominating' exit 1
+Changed annihilation predicate: strict rather than weak threshold.
+error: Const does not match between challenge and target 'SimpleGraph.annihilationNumber' exit 1
+Changed permissions only: disallow classical choice.
+error: Illegal axiom detected: 'Classical.choice' exit 1
+PASS: all seven altered inputs were rejected for the intended reason.
+2026-12-13T16:46:40.821301+00:00

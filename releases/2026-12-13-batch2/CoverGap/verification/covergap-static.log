@@ -1,0 +1,12 @@
+2026-12-13T16:57:56.559197+00:00
+Static checks only. Not an isolated end-to-end result.
+Targets: CoverGap.capacity CoverGap.transfer CoverGap.recognition CoverGap.shape CoverGap.indistinguishable CoverGap.girth
+Legal axioms: propext Classical.choice Quot.sound
+Primitive targets: Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Challenge.ndjson 7a88ae77daf5b8b87e069b4b8642848bdc505647aa37a0824b656ebaee1a61ca
+Solution.ndjson 7d2e3bb422dd6978a29a69c60f10f2fb0be2f760f0a5f2da0b9a00f4e910f099
+libLake_shared.so 3a90c61f6819ae03f2bb4e9564207812f68639fac13449caf843d44d73e5d7b1
+PASS Lake.Check.compareAt: exported theorem targets and transitive statement constants.
+PASS Lake.Check.checkAxioms: exported proof dependencies under the configured whitelist.
+exit 0
+2026-12-13T16:58:14.763199+00:00

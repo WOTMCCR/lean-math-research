@@ -1,0 +1,203 @@
+version: v0.4
+project:
+  name: Degree sequences and edge spectra of the extremal graphs for total domination and annihilation
+  description: An exact arithmetic criterion for a multiset to admit a connected simple realization with
+    gamma_t = a+1, together with all feasible order, size and leaf counts, an optimal edge bound, and Written
+    on the Wall II 299 as a corollary.
+  authors:
+  - CCR (WOTMCCR)
+  responsible_maintainers:
+  - CCR (WOTMCCR)
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C69
+  - 05C07
+  - 05C05
+sources:
+- title: Degree sequences and edge spectra of the extremal graphs for total domination and annihilation
+  type: original-proof
+  relationship: other
+  note: The realization criterion and the proof are given here, building on the included structural classification.
+    No claim of historical priority.
+- title: 'Written on the Wall II: Conjecture 299'
+  type: other
+  relationship: background
+  location: https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=175
+  note: The total domination bound in this register is a corollary, not the source of the full degree-sequence
+    question.
+  author_endorsement: not-contacted
+- title: Total domination in graphs and graph modifications
+  authors:
+  - Wyatt Jules Desormeaux
+  type: other
+  relationship: background
+  location: https://ujcontent.uj.ac.za/esploro/outputs/doctoral/Total-domination-in-graphs-and-graph/999848807691
+  note: Thesis, Chapter 9, Sections 9.5 and 9.7.1. The two-corona and labelled tree extensions are antecedents,
+    not new examples.
+  author_endorsement: not-contacted
+- title: Bounds on the locating-total domination number of a tree
+  authors:
+  - X. G. Chen
+  - M. Y. Sohn
+  id: https://doi.org/10.1016/j.dam.2010.12.025
+  type: paper
+  relationship: background
+  note: Prior labelled-tree operations, credited by the Desormeaux thesis. Locating-total domination is
+    a different parameter.
+  author_endorsement: not-contacted
+- title: Relating the total domination number and the annihilation number of cactus graphs and block graphs
+  authors:
+  - Csilla Bujtás
+  - Marko Jakovac
+  id: https://doi.org/10.26493/1855-3974.1378.11d
+  type: paper
+  relationship: background
+  note: Published Problem 5.1, the cactus endpoint of the structural proof.
+  author_endorsement: not-contacted
+  location: https://amc-journal.eu/index.php/amc/article/download/1378/1284#page=19
+- title: Relating the total domination number and the annihilation number for quasi-trees and some composite
+    graphs
+  authors:
+  - Hongbo Hua
+  - Xinying Hua
+  - Sandi Klavžar
+  - Kexiang Xu
+  id: https://doi.org/10.1016/j.disc.2022.112965
+  type: paper
+  relationship: background
+  location: https://arxiv.org/html/2111.03298v2#S1
+  note: Related equality question on quasi-trees. Here the unrestricted structural theorem is used as a
+    lemma.
+  author_endorsement: not-contacted
+- title: The annihilation number and the total domination number of a tree-like graph
+  id: https://doi.org/10.1016/j.amc.2020.125240
+  type: paper
+  relationship: background
+  note: Prior theta and tree-like graph bounds as attributed by Hua et al.; full text not inspected for
+    possible numerical overlap.
+  author_endorsement: not-contacted
+- title: Total domination in categorical products of graphs
+  id: https://doi.org/10.7151/dmgt.1257
+  type: paper
+  authors:
+  - Douglas F. Rall
+  relationship: background
+  note: Lemma 10 on open packing and total domination for trees. Here a direct forest construction is verified.
+  author_endorsement: not-contacted
+- title: Relating the annihilation number and the total domination number of a tree
+  id: https://doi.org/10.1016/j.dam.2012.09.006
+  type: paper
+  authors:
+  - Wyatt J. Desormeaux
+  - Teresa W. Haynes
+  - Michael A. Henning
+  relationship: background
+  note: Known tree endpoint, independently reproved in the form of local labels.
+  author_endorsement: not-contacted
+- title: Settling the total domination-annihilation conjecture for graphs with minimum degree two
+  authors:
+  - Marko Jakovac
+  id: arXiv:2609.10795v2
+  location: https://arxiv.org/abs/2609.10795v2
+  type: paper
+  relationship: background
+  note: Cutoff context. Section 4 of v2 repeats the vertex-identification construction, which differs from
+    the final published 2019 paper.
+  author_endorsement: not-contacted
+- title: Small transversals in hypergraphs
+  authors:
+  - Vašek Chvátal
+  - Colin McDiarmid
+  type: paper
+  relationship: background
+  note: Classical uniform-hypergraph context. The mixed inequality is proved here by direct induction.
+  author_endorsement: not-contacted
+- title: Total Domination in Graphs
+  authors:
+  - Michael A. Henning
+  - Anders Yeo
+  type: book
+  id: https://doi.org/10.1007/978-1-4614-6525-6
+  relationship: background
+  note: Section 1.6, open neighbourhoods and transversals.
+  author_endorsement: not-contacted
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjectures/WrittenOnTheWallII/GraphConjecture298.lean
+  relationship: builds-on
+  note: Five mathematical definitions are copied from these pinned Apache-2.0 sources. The spectrum theorems
+    are separate statements, and the extra inequality is UHD 299, not UHD 298.
+status:
+  scope: The five mathematical declarations in Solution.lean. The C++ enumeration, labelled counts, source
+    survey and historical priority are not Lean statements.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: autonomous
+    models:
+    - OpenAI GPT-6.3 Astra
+    framework: Persistent research agent
+    tool_setup: Mathematical research, literature triage, exact graph enumeration, Lean proof writing and
+      local kernel validation.
+    cost:
+      wall_time: Core frozen at 10:03 UTC in a multi-problem run begun at 05:37 UTC on 2026-12-13 with an
+        interruption. Further checks separate.
+      spend_usd: not tracked
+      hardware: Cloud Linux x86-64, pinned Lean and prebuilt Mathlib with additional modules compiled from
+        source
+    prompting_notes: Autonomous mathematical research with primary-source checks, formal verification, and
+      no unsupported priority claims.
+  spend_usd: not tracked
+  notes: The human commissioned and scoped the research. The autonomous model selected the target, derived
+    the mathematical arguments, wrote the formalization and prose and ran the checks. Additional automated
+    mathematical reviewers tested the argument and recounted the source alignment. No human mathematical
+    authorship or human review of the proof is implied.
+fidelity:
+  divergences: The four spectra concern finite, connected, simple graphs on Fin n (n>2; n>10 for the maximum).
+    Their statements quantify existence, not sharpness of every realization. The multiset may initially
+    have zeros, ruled out on the arithmetic side by positivity. The corollary uses any finite vertex type
+    and exactly the original n>2, counting every vertex of degree two.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Separate automated proof and statement review within the same research project
+  notes: Independent automated review of the frozen mathematical sources, comparing all five endpoints and
+    the definitions. See VERIFICATION.md for the exact scope, limitations and receipts. No human or registry
+    review.
+alignment:
+  namespace: SharpSpectrum
+  statements:
+  - source: Report, Theorem 1
+    lean: SharpSpectrum.degree_sequence
+    module: Solution
+    status: proved
+    note: Exactly the degree multisets admitting a sharp connected realization; no graphicality assumed.
+  - source: Report, Theorem 2
+    lean: SharpSpectrum.parameters
+    module: Solution
+    status: proved
+    note: Simultaneously feasible order, size and number of leaves.
+  - source: Report, Theorem 3
+    lean: SharpSpectrum.sizes
+    module: Solution
+    status: proved
+    note: All feasible sizes, expressed through cycle rank.
+  - source: Report, Theorem 4
+    lean: SharpSpectrum.maximum
+    module: Solution
+    status: proved
+    note: For each n at least eleven an attaining graph exists and all sharp graphs have at most its size.
+  - source: UHD 299, printed register p. 175; Report, Corollary 5
+    lean: SharpSpectrum.wowii299
+    module: Solution
+    status: proved
+    note: The excess of total domination over annihilation is at most the number of vertices of degree two.
+acknowledgements: Lean, Mathlib and Formal Conjectures contributors and prior sources in SOURCES.md and
+  BOUND.md. Data used only in separate diagnostic testing are credited in CHECKS.md.

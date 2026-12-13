@@ -1,0 +1,801 @@
+{
+  "schema": 1,
+  "projects": [
+    {
+      "project": "WOWII384b",
+      "claim": "Sharp growth Theta(n^(2/3)) of maximum ordinary 2-domination in connected triangle-distinct graphs, with witnesses at each n>=1621. Partial result for the original question only: spectrum >=60 or even >=56.",
+      "scope": "Do not call it a complete solution of #384b. Older sampling/alteration predates this proof. Source-only archive; independent evidence separately indexed.",
+      "source_url": "https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/WrittenOnTheWallII/GraphConjecture384b/",
+      "exact_source_tree": "4d795c9d6c2e3e794ae52c0dd01d850a8eeda2d4",
+      "audited_source_core": "ac6dd6dee5bbdce05f06415654a385958ea66f4a",
+      "lean_files": 15,
+      "reports": [
+        {
+          "path": "VERIFICATION.md",
+          "sha256": "7d8645497aab11921a292546b61e28338a5aa4f9f5e4b453b6158c6714064a9a"
+        },
+        {
+          "path": "verification/triangle-distinct-independent.md",
+          "sha256": "fff314b7229599ce10815fb07cc2e94f2518b08b5df852d6faecb432bd722634"
+        },
+        {
+          "path": "verification/384b-align.log",
+          "sha256": "71a418d2ad35570be8c975b8ab886393a0d1d369fbdf26668bcd681506efbc80"
+        },
+        {
+          "path": "verification/384b-replay-full.log",
+          "sha256": "26506e9a8bf1a648f85c072242e79b362c2ca61249d4416c55f6217f9ebd56c5"
+        },
+        {
+          "path": "verification/384b-kernel-replay.log",
+          "sha256": "c28d1dc5e79612ba8d78160e212b0cb47708365c4fd289ff2c37a2e3b03f37f4"
+        },
+        {
+          "path": "verification/384b-comparator-receipt.log",
+          "sha256": "934c7099460b3147a4b8ce682088a0f5ba6aeebe1d4b5e592f80a72a7a75734f"
+        },
+        {
+          "path": "verification/384b-metadata.log",
+          "sha256": "0c3cca946d4a7563a80ad3398fc5b6e18b3920a5f285022d989f20e21494f0fb"
+        },
+        {
+          "path": "REPORT.md",
+          "sha256": "133da6b5b5bbad61eb646eeca71492d1161689c2871a499fbe549febffb8af75"
+        },
+        {
+          "path": "comparator.json",
+          "sha256": "c9347f94c53eb0f8424291ea492588067ac99cfbb9b4d4ebbf3f0ff25dd33b1b"
+        },
+        {
+          "path": "formalization.yaml",
+          "sha256": "0c719f429b2d23b96a04a9bee5b66916efe65a55bd1fb80cf66499f1d7df182f"
+        }
+      ],
+      "source_title": "Written on the Wall II: #384b",
+      "source_ids": [
+        "WOW II #384b"
+      ],
+      "aliases": [
+        "triangle spectrum",
+        "K3-irregular",
+        "triangle-distinct",
+        "2-domination extremal exponent"
+      ],
+      "related": [
+        {
+          "title": "Triangle-degree and triangle-distinct graphs",
+          "url": "https://arxiv.org/abs/2308.10978",
+          "ids": [
+            "10.1016/j.disc.2023.113695",
+            "arXiv:2308.10978"
+          ],
+          "authors": []
+        }
+      ]
+    },
+    {
+      "project": "CactusEquality",
+      "claim": "Cactus and block graph equality, published Problems 5.1 and 5.2.",
+      "scope": "Builds on WOWII298. Answers 5.1/5.2, not two separate discoveries from the later generalization. Do not impute the draft example issue to the published article.",
+      "source_url": "https://doi.org/10.26493/1855-3974.1378.11d",
+      "exact_source_tree": "b1d965be225a666571e4cbba57b83ce1c393bfc1",
+      "audited_source_core": "4e0400fafc9688740d1c1f19909f6cf11426d41e",
+      "lean_files": 37,
+      "reports": [
+        {
+          "path": "REPORT.md",
+          "sha256": "3121c5dc57d90a4d9094992739a7da018b6f6172982f1978bb9496ee9742a584"
+        },
+        {
+          "path": "SOURCES.md",
+          "sha256": "9498dd95973a289836feec22cb5cd6de86831fd5a97b7b4af33f2b899f039771"
+        },
+        {
+          "path": "VERIFICATION.md",
+          "sha256": "4b399adf4991cc889c8c960f883aaa6d29d8a8571c385c3c4d85c6c8baf22ab7"
+        },
+        {
+          "path": "comparator.json",
+          "sha256": "87f97067d2bca102dade068b9f11aa6cd8617dbc5292b0ff2b84c05b6d954c36"
+        },
+        {
+          "path": "formalization.yaml",
+          "sha256": "4ba1b5390c3c6e230cf931f07e05991e62786d55544c42f8397c63cec348180c"
+        },
+        {
+          "path": "verification/cactus-replay-full.log",
+          "sha256": "6cd1a770e8e82fba8f18a1dccc84a21b6dd0a318afac728a6d9c93b29ca0eb63"
+        },
+        {
+          "path": "verification/review-final.md",
+          "sha256": "143ae3b50945616bec79bb6d4cc39c9fba8a895106c60df73335e86550b8bc70"
+        }
+      ],
+      "source_title": "Relating the total domination number and the annihilation number of cactus graphs and block graphs",
+      "source_ids": [
+        "10.26493/1855-3974.1378.11d",
+        "Problems 5.1 and 5.2"
+      ],
+      "source_authors": [
+        "Csilla Bujtás",
+        "Marko Jakovac"
+      ],
+      "aliases": [
+        "sharp graphs",
+        "total-domination equality graphs"
+      ]
+    },
+    {
+      "project": "SharpSpectrum",
+      "claim": "Exact existential degree-multiset, size and order spectra; maximum edge count; WOW II #299 corollary.",
+      "scope": "Extends SharpAll. Not graph recognition from degrees. #299 is a short corollary, not a separate major result. No enumeration or asymptotic claims.",
+      "source_url": "https://doi.org/10.26493/1855-3974.1378.11d",
+      "exact_source_tree": "7af22f3cbfd44e23986fa64aa95be0fdc117c3b7",
+      "audited_source_core": "67e1bf690f9709bbcd928f5be4d0e8b76f55da8d",
+      "lean_files": 67,
+      "reports": [
+        {
+          "path": "REPORT.md",
+          "sha256": "56d833c6b85226ba7a0a1420604bde9fc06020c3b633e2723b81eaeca4a08329"
+        },
+        {
+          "path": "SOURCES.md",
+          "sha256": "940c78cea38c1e67fef9cf41ad5955b2ffa87b52047378a2e1b887d1cc95cbbc"
+        },
+        {
+          "path": "VERIFICATION.md",
+          "sha256": "bd48b6ab459b5a559d93c071efd72e0b4aeebb55378e6390d1d068c88ddaee6a"
+        },
+        {
+          "path": "comparator.json",
+          "sha256": "48b9696b2e8dffabb4c0d5cd62e7766506f49a0c825081d96bdbb9ef57fdc19d"
+        },
+        {
+          "path": "formalization.yaml",
+          "sha256": "e8c50eda7583b5ffe75578b3729a57259fee03f4228b19e82f42054db267ac86"
+        },
+        {
+          "path": "verification/review-final.md",
+          "sha256": "b2826bf1b2223b9378f357e372a738a8ab6b8928f55ab346ac452b5cac915aca"
+        },
+        {
+          "path": "verification/spectrum-replay-full.log",
+          "sha256": "fb13ff323e6f5d5f4f527d0ac3e2a1836eb18fb27402aaa30b4fe2365b582106"
+        }
+      ],
+      "source_title": "Relating the total domination number and the annihilation number of cactus graphs and block graphs",
+      "source_ids": [
+        "10.26493/1855-3974.1378.11d",
+        "Problems 5.1 and 5.2"
+      ],
+      "source_authors": [
+        "Csilla Bujtás",
+        "Marko Jakovac"
+      ],
+      "aliases": [
+        "sharp graphs",
+        "total-domination equality graphs",
+        "degree multiset",
+        "maximum edges",
+        "WOW II #299"
+      ]
+    },
+    {
+      "project": "TwoGap",
+      "claim": "At every specified cycle rank c, exact maximum of ordinary 2-domination minus annihilation: 1+floor(c/3).",
+      "scope": "Not total domination. Yue et al. already refuted the +1 conjecture; slope 1/3 known as lower bound. Does not classify equality graphs.",
+      "source_url": "https://arxiv.org/abs/1904.12141",
+      "exact_source_tree": "8379e562ae085808efc51c1018f5e633a354ea24",
+      "audited_source_core": "5429c35aaf979274ea46c44289400d0011852efd",
+      "lean_files": 17,
+      "reports": [
+        {
+          "path": "REPORT.md",
+          "sha256": "6153a269aefcb305cfa51cffb9402960f1a27029db0e275004b9421bc79d0c40"
+        },
+        {
+          "path": "SOURCES.md",
+          "sha256": "33d5a3e320ff0736a8fe9477d9e5151118bd25448e40322bf9626299e25a6dc2"
+        },
+        {
+          "path": "VERIFICATION.md",
+          "sha256": "ae6379bcd24fac772019fd0d86af5bdaaffeb2cce44b1cc35f0b9d48920a6683"
+        },
+        {
+          "path": "comparator.json",
+          "sha256": "e2cce1b9a011975c293f728ef33200be93fcd6be06e042c1fef4bda652157d36"
+        },
+        {
+          "path": "formalization.yaml",
+          "sha256": "5f16c75fd9d21c84e5fff3acf13494690c834dc98b0c7387c4b1524153a10405"
+        },
+        {
+          "path": "verification/independent/SHA256SUMS",
+          "sha256": "049fa19923736b963b2e195814bf98004223a7b8f7d1c7e177b6ff8a0f6e8e7b"
+        },
+        {
+          "path": "verification/independent/rebuild.log",
+          "sha256": "5c82ef4a9581e84b0b85aa2b2ca2a66ac6a4964b086e73ec2993e62ae6d5ec4b"
+        },
+        {
+          "path": "verification/independent/review-final.md",
+          "sha256": "292952404501e142214b228f58b732ccd68aee995be8ec531a2624153bedff86"
+        },
+        {
+          "path": "verification/twogap-replay-full.log",
+          "sha256": "2493b7364ce7157fce7494d5eb7a1de4ddece320950b7c9747c0c129785d6206"
+        },
+        {
+          "path": "verification/twogap-static.log",
+          "sha256": "0e0096dbe17d8c8da4574e2bd05d2b746e2d44d631977952c219adc6798e9fab"
+        }
+      ],
+      "source_title": "The annihilation number does not bound the 2-domination number from the above",
+      "source_ids": [
+        "arXiv:1904.12141",
+        "10.1016/j.disc.2019.111707"
+      ],
+      "source_authors": [
+        "Jun Yue",
+        "Shizhen Zhang",
+        "Yiping Zhu",
+        "Sandi Klavžar",
+        "Yongtang Shi"
+      ],
+      "aliases": [
+        "two-domination gap",
+        "2-domination annihilation",
+        "square-chain counterexamples",
+        "fixed cycle rank",
+        "cyclomatic number"
+      ]
+    },
+    {
+      "project": "OrderGap",
+      "claim": "For gap >=r+1, joint minima 18r+2 vertices, 21r+1 edges and rank 3r are attained together; exact upper-budget criterion.",
+      "scope": "Extends TwoGap. Upper budgets, not a fixed-order result. r=1 yields the smallest counterexample, not the first disproof.",
+      "source_url": "https://arxiv.org/abs/1904.12141",
+      "exact_source_tree": "e299fc345cd0bbb40572fcbd17c94bd9df604213",
+      "audited_source_core": "e0ebca21a8f1df3e3265236a2c82cde2b01dd0b5",
+      "lean_files": 43,
+      "reports": [
+        {
+          "path": "REPORT.md",
+          "sha256": "7906a6bfd92029d9a4192bde0dcb054f21407182d9cea3dae30587839b66bc77"
+        },
+        {
+          "path": "SOURCES.md",
+          "sha256": "88c4d9284ed48038844eef47dca951ebdbbf925d69ab6c211a6e63b24e3be1c0"
+        },
+        {
+          "path": "VERIFICATION.md",
+          "sha256": "d1a8b6dc60dbe026d35ab2abe3a2380a01d9ec762d2268facd0ae425c74d9fbf"
+        },
+        {
+          "path": "comparator.json",
+          "sha256": "b67eae9268463ed59487461a53e3989ebd7b268767b668beeeb581eaba478235"
+        },
+        {
+          "path": "formalization.yaml",
+          "sha256": "d0cd8f3a72a9d7a75d837a8d17f36b703c194b3c594d18f90dba2fd6f60da13b"
+        },
+        {
+          "path": "verification/independent/SHA256SUMS",
+          "sha256": "da688c31fd6d25121b6f8017ab368537d86c1feeefaaa2b0fa9a960d6c5700e1"
+        },
+        {
+          "path": "verification/independent/rebuild.log",
+          "sha256": "30ff30d42ad63d29468db4a99e8b4fa275d3ee21a003418db90140e1ee7e19a6"
+        },
+        {
+          "path": "verification/independent/review-final.md",
+          "sha256": "32b30503da0890866b7091ca99a073d7dfbde819436180eaa16ef859489f0281"
+        },
+        {
+          "path": "verification/ordergap-replay-full.log",
+          "sha256": "69428c1ddb2ecb94ab1581041397d81a0ad0db20e96363d1fa0dc7226faaabb4"
+        },
+        {
+          "path": "verification/ordergap-static.log",
+          "sha256": "9ed92b3623fa37beaf8b9d6c8ece6bf6524fce7dc530b6a8eee33b8948e84ff4"
+        }
+      ],
+      "source_title": "The annihilation number does not bound the 2-domination number from the above",
+      "source_ids": [
+        "arXiv:1904.12141",
+        "10.1016/j.disc.2019.111707"
+      ],
+      "source_authors": [
+        "Jun Yue",
+        "Shizhen Zhang",
+        "Yiping Zhu",
+        "Sandi Klavžar",
+        "Yongtang Shi"
+      ],
+      "aliases": [
+        "two-domination gap",
+        "2-domination annihilation",
+        "square-chain counterexamples",
+        "smallest counterexample",
+        "order size and rank budgets"
+      ]
+    },
+    {
+      "project": "ExactGap",
+      "claim": "Positive gap spectrum at exact order; maximum floor((n+16)/18) minus one at 21,39,57,...; minimum edge and rank costs; classification at minimum order.",
+      "scope": "Stronger fixed-order extension of TwoGap and OrderGap. Minimum-order classification for r>=1 does not classify all graphs at other orders or answer all of Yue et al.",
+      "source_url": "https://arxiv.org/abs/1904.12141",
+      "exact_source_tree": "54cfe03c5de85024f638ac55af0ef32264449410",
+      "audited_source_core": "fcdeeaed13fb970a70d6f7e17ec3cdc36baf9dca",
+      "lean_files": 71,
+      "reports": [
+        {
+          "path": "REPORT.md",
+          "sha256": "768e20c72e26105b4e5deae67b1661b359a557b9ba8b0cb8107f6da578392e0d"
+        },
+        {
+          "path": "SOURCES.md",
+          "sha256": "4befb95fd420e03533f547ffea081f32aad78b4383e2dd97a9c52ecc533687c0"
+        },
+        {
+          "path": "VERIFICATION.md",
+          "sha256": "b3036f9052d2c9140563b6fd96b676ad9a80a0bc1530559e2332cefe30fcb251"
+        },
+        {
+          "path": "comparator.json",
+          "sha256": "b59697ce46ebf952284b4a6e0ffdf6720ac5fa373a0fe8711c74faf5b8b86569"
+        },
+        {
+          "path": "formalization.yaml",
+          "sha256": "f10f7285c13e7f5896da74ec9cf342c0587a02cbe1b1e3037d986573099ad944"
+        },
+        {
+          "path": "verification/exactgap-replay-full.log",
+          "sha256": "d3333eb2182d58ac45b9a82b95971142eb0251e36bfe8d6782066820b38aba27"
+        },
+        {
+          "path": "verification/exactgap-static.log",
+          "sha256": "09e613fbd181466dfa464159bdd3c70738bc2a8fc8e6d511c3cf9e7595d01f30"
+        },
+        {
+          "path": "verification/independent/SHA256SUMS",
+          "sha256": "ec9bbffe5dcf989cee33832113c12f91ac0a1a3a48af158fb0a7083def70c086"
+        },
+        {
+          "path": "verification/independent/rebuild.log",
+          "sha256": "52ea575bd763a5b34fd29123fd5b531bbd0e92fe34f09ed8692f0b4fc8ee08ae"
+        },
+        {
+          "path": "verification/independent/review-final.md",
+          "sha256": "e825e6bd6a4b5981133ddb0b8f17b7b178b1890e3055adac1750b408662ef0b6"
+        }
+      ],
+      "source_title": "The annihilation number does not bound the 2-domination number from the above",
+      "source_ids": [
+        "arXiv:1904.12141",
+        "10.1016/j.disc.2019.111707"
+      ],
+      "source_authors": [
+        "Jun Yue",
+        "Shizhen Zhang",
+        "Yiping Zhu",
+        "Sandi Klavžar",
+        "Yongtang Shi"
+      ],
+      "aliases": [
+        "two-domination gap",
+        "2-domination annihilation",
+        "square-chain counterexamples",
+        "fixed order",
+        "exact maximum at n vertices",
+        "minimum cyclomatic number",
+        "four-cycle bridge trees"
+      ]
+    },
+    {
+      "project": "CactusGap",
+      "claim": "Yue et al. 5.1, 5.3 for cacti: charged-color reduction decides ordinary 2-domination vs annihilation inequality and equality; sharp 1+floor(B/3) bound counting only qualifying cycles.",
+      "scope": "Repaired coalesced-definition core only. Connected cacti n>=2 only, not general 5.2 or general 5.3. Same paper already has a matching family for B not divisible by three.",
+      "source_url": "https://arxiv.org/abs/1904.12141",
+      "exact_source_tree": "01b772187479ac2ac7b548284a31bb281b2fa649",
+      "audited_source_core": "0d94be96f5c7cb42ac8086f2ca09ad10cd70828b",
+      "lean_files": 39,
+      "reports": [
+        {
+          "path": "REPORT.md",
+          "sha256": "be84f588191de91282fc2e935953a445239bd9fd6bf118dcc784ee7dc088e15a"
+        },
+        {
+          "path": "SOURCES.md",
+          "sha256": "b6f8d685c461f86ecf01101403d0f3e0c607e645b98866354e3e975b1bee6124"
+        },
+        {
+          "path": "VERIFICATION.md",
+          "sha256": "bb8b076ad2bfe286fb87a0f91741b8ce671dbb6f414655981d6d4c5133f23175"
+        },
+        {
+          "path": "comparator.json",
+          "sha256": "90695aa662f83e526408b97e851424eba0fe8e6306e0d06377c046611263f8e2"
+        },
+        {
+          "path": "formalization.yaml",
+          "sha256": "518fdc0ec2352d104f6d217a890d10d269375e829216c3eb660be386a22aaf0e"
+        },
+        {
+          "path": "verification/cactusgap-replay-full.log",
+          "sha256": "9076a3622874d90956e569901bb2098b8eb5e4f4be4dbf376085b112e3012ad3"
+        },
+        {
+          "path": "verification/cactusgap-static.log",
+          "sha256": "4d7c9ecabd329f3062c38736a21f4036c1bd0d16f63b9a048d7329f02085ae8f"
+        },
+        {
+          "path": "verification/independent/SHA256SUMS",
+          "sha256": "ad86ca06e81c55fba7c0b212202654701d399b87ce33d81c50df3d054bb19f00"
+        },
+        {
+          "path": "verification/independent/rebuild.log",
+          "sha256": "a4d12f00b10c5f8644185846b1b6ded4140efb54e080279f8686ca7f38b6c273"
+        },
+        {
+          "path": "verification/independent/review-final.md",
+          "sha256": "7d0715edc3d75e9a2700dab5d3f35b0ec37e9078ce0a4d58670f4c54a700a801"
+        }
+      ],
+      "source_title": "The annihilation number does not bound the 2-domination number from the above",
+      "source_ids": [
+        "arXiv:1904.12141",
+        "10.1016/j.disc.2019.111707"
+      ],
+      "source_authors": [
+        "Jun Yue",
+        "Shizhen Zhang",
+        "Yiping Zhu",
+        "Sandi Klavžar",
+        "Yongtang Shi"
+      ],
+      "aliases": [
+        "two-domination gap",
+        "2-domination annihilation",
+        "square-chain counterexamples",
+        "cactus graphs",
+        "hot cycles",
+        "rare cycles",
+        "Problem 5.1",
+        "Problem 5.3"
+      ]
+    },
+    {
+      "project": "HardGap",
+      "claim": "Hitting-set and exact Clique recognition transfer for ordinary 2-domination vs annihilation in connected bipartite 2-degenerate radius-at-most-four graphs with a common output degree profile.",
+      "scope": "Recognition obstruction for Yue 5.2 and the general question following 5.3, not a structural characterization. NP/DP-completeness uses standard source theorems and polynomial-time accounting in the report, beyond the formalized finite reduction.",
+      "source_url": "https://arxiv.org/pdf/1904.12141#page=13",
+      "exact_source_tree": "61746fe3bc952fac66ecf10d54a24016af34adff",
+      "audited_source_core": "dd644a1c4afecf4bf56d42965442e94da10b4416",
+      "lean_files": 17,
+      "reports": [
+        {
+          "path": "REPORT.md",
+          "sha256": "4f91ad506dcb71da109d19ac6d0bc0159ded7c231a332e032b88f7f0e9ed46a7"
+        },
+        {
+          "path": "SOURCES.md",
+          "sha256": "a6aab25919ab88399b7dcac855b249086b95139e0437587eb29ca5aaa7144953"
+        },
+        {
+          "path": "VERIFICATION.md",
+          "sha256": "5979e8f6cdef89b0822f18678d583e89162ab629a0897fd9230a0d6ecf68a95f"
+        },
+        {
+          "path": "comparator.json",
+          "sha256": "fd61099b34c884616f9e4ab20d75bacfc58156a4e0f28502e26f663802bdd487"
+        },
+        {
+          "path": "formalization.yaml",
+          "sha256": "971f4eddad772780fbf65a247c1b8f000d7c26aca1e78c00b3551e4ac601868c"
+        },
+        {
+          "path": "verification/hardgap-direct.log",
+          "sha256": "bc6065185d5d7159b7f5056231b4745aaa08799a69ef8124e18f08b677c4c1b8"
+        },
+        {
+          "path": "verification/hardgap-fresh.log",
+          "sha256": "3300b4ddbd6e19c8739523c6caee242109a1892c3af49f2c8706e414ab478f66"
+        },
+        {
+          "path": "verification/hardgap-static.log",
+          "sha256": "709835c3ee98d04f9176a80507113bb14ba0dcd50073bc475722e8ac2d9b0d68"
+        },
+        {
+          "path": "verification/independent/SHA256SUMS",
+          "sha256": "9bbc8ed28580926fb25c8470c424aa7f815e8f1fa8cb549e2297c19c06a49e42"
+        },
+        {
+          "path": "verification/independent/rebuild.log",
+          "sha256": "9a742c42f00f4a3ac99773e25e4b804bcbe15b6216eb15072c2781f1f3fdef85"
+        },
+        {
+          "path": "verification/independent/review-final.md",
+          "sha256": "dfdcd3d8df5b1bce63da13787111b1bffcb0c71764e4a7c0bb2281444b555dc0"
+        }
+      ],
+      "source_title": "The annihilation number does not bound the 2-domination number from the above",
+      "source_ids": [
+        "arXiv:1904.12141",
+        "10.1016/j.disc.2019.111707"
+      ],
+      "source_authors": [
+        "Jun Yue",
+        "Shizhen Zhang",
+        "Yiping Zhu",
+        "Sandi Klavžar",
+        "Yongtang Shi"
+      ],
+      "aliases": [
+        "same degree multiset",
+        "hitting set reduction",
+        "exact clique",
+        "NP-completeness",
+        "DP-completeness"
+      ],
+      "related": [
+        {
+          "title": "The Complexity of Facets (and Some Facets of Complexity)",
+          "url": "https://doi.org/10.1016/0022-0000(84)90068-0",
+          "ids": [],
+          "authors": [
+            "Christos H. Papadimitriou",
+            "Mihalis Yannakakis"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "SparseGap",
+      "claim": "Exact independence transfer and long-girth comparison tests in connected bipartite graphs of degrees one and three. The threshold reduction also allows planarity.",
+      "scope": "Recognition barrier, not structural classification. Lean proves the finite board, multiplicities and 6R-2 induced minimum-degree bound. Planarity, size-dependent stride and complexity deductions are mathematical corollaries in the report.",
+      "source_url": "https://arxiv.org/pdf/1904.12141#page=13",
+      "exact_source_tree": "3a924fd97aff23853f04348838bc35cc86dc82c6",
+      "audited_source_core": "904bb9f627bdfdce2906a7ad8490d17427e92dc6",
+      "lean_files": 21,
+      "reports": [
+        {
+          "path": "REPORT.md",
+          "sha256": "3b978256038a3d126ecf4fb7a2a9c678ac13e1db564b3e25a54bdcbe2d758fc2"
+        },
+        {
+          "path": "SOURCES.md",
+          "sha256": "99ce82e01380e60cf6fc71b26f3cb6581be6326a75ab84058aeb52bd4eb62e68"
+        },
+        {
+          "path": "VERIFICATION.md",
+          "sha256": "1271dd8c6c0d9ce29d9e6f0a77681fc61f0884c15c114351f25fdb57477126be"
+        },
+        {
+          "path": "comparator.json",
+          "sha256": "d4ddfb40e4f8263339f001b8395cb96133394c6df1db1937fb51fe4e19810419"
+        },
+        {
+          "path": "formalization.yaml",
+          "sha256": "87dc2f2320cbdda166c39f581930c9f549b6d037b9d2cb8b3a5006a3d5334ebd"
+        },
+        {
+          "path": "verification/independent/SHA256SUMS",
+          "sha256": "ac35c563752dc283d446f52653755c9451ac467cb728f7dc4e4556d1c238ec0e"
+        },
+        {
+          "path": "verification/independent/rebuild.log",
+          "sha256": "15a1fec6fe56b45e040911a72538b6f3e9d76328f6f29fb6ed96bec674b010b9"
+        },
+        {
+          "path": "verification/independent/review-final.md",
+          "sha256": "08aeba98d7fe2bd7c3eb7c706f7c350ea0de97fdaa7dc13fef0129e4d9084f97"
+        },
+        {
+          "path": "verification/sparsegap-direct.log",
+          "sha256": "2bb16a6c406d1916572b81a557882d969aaf2b51149a7e4899da7e758b2ad629"
+        },
+        {
+          "path": "verification/sparsegap-fresh.log",
+          "sha256": "20dc8b7bc81402c0f9c5949df9505aba42d6c3c36f06a10fda428831d58c8c66"
+        },
+        {
+          "path": "verification/sparsegap-static.log",
+          "sha256": "adbf79d4d00e3c1722a85641804f00c4444b601f0375d9d6afc9c4ae360dccdc"
+        }
+      ],
+      "source_title": "The annihilation number does not bound the 2-domination number from the above",
+      "source_ids": [
+        "arXiv:1904.12141",
+        "10.1016/j.disc.2019.111707"
+      ],
+      "source_authors": [
+        "Jun Yue",
+        "Shizhen Zhang",
+        "Yiping Zhu",
+        "Sandi Klavžar",
+        "Yongtang Shi"
+      ],
+      "aliases": [
+        "dissociation sets",
+        "high girth",
+        "bipartite graphs",
+        "subcubic",
+        "degrees 1 and 3",
+        "complexity"
+      ]
+    },
+    {
+      "project": "RefineGap",
+      "claim": "Exact balanced CLIQUE transfer and all-round anonymous multiset invariance on connected bipartite 2-degenerate radius-at-most-four graphs. One class of order 375s+24 realizes every ordinary 2-domination minus annihilation gap from 1−s to 1+s.",
+      "scope": "Strengthens the fixed-profile construction of HardGap. No higher-order or uniquely labeled message model. The full parametric interval is Lean-checked; the complexity classes, preliminary padding and estimation implications are separate mathematical consequences.",
+      "source_url": "https://arxiv.org/pdf/1904.12141#page=13",
+      "exact_source_tree": "d8a3e5a58709c4c6e2f9d5de93bc67b5076e6418",
+      "audited_source_core": "42ffd5d3b53c687552125dd7e76dad63c440a3c0",
+      "lean_files": 25,
+      "reports": [
+        {
+          "path": "REPORT.md",
+          "sha256": "58439a5acd2a5768a4993c7ba14ffee78f57f538f80a54873d6545993c539b50"
+        },
+        {
+          "path": "SOURCES.md",
+          "sha256": "38658221b44c3564dfcc31fb3153838193aaba5a9129c7b5e74ad7a8589162a1"
+        },
+        {
+          "path": "VERIFICATION.md",
+          "sha256": "9f47c8b12f8c157261a9eb5e37a52ec1816c58e56eb3eb7a06924ed05ca939e3"
+        },
+        {
+          "path": "comparator.json",
+          "sha256": "70a87a198f30dc92e3f256775acec8b2ce37a1d61f608c807c63b78fe6f61ccf"
+        },
+        {
+          "path": "formalization.yaml",
+          "sha256": "17a14b4d8253eaa1c91e5428170650f69dc4bb81b5f4009d5f7474b7de6d1363"
+        },
+        {
+          "path": "verification/independent/SHA256SUMS",
+          "sha256": "0c84afea6f9abb1a14b4a52cb60bdac97f633d22ee30670a77debb85e44e5c8c"
+        },
+        {
+          "path": "verification/independent/rebuild.log",
+          "sha256": "8a9009670afb9f1c4e8c0ce9c12d7621d4090deda9593885cccde26e04c13ae0"
+        },
+        {
+          "path": "verification/independent/review-final.md",
+          "sha256": "69ff10ab3867f495f1d29d5b5ce5431cb86cc66fdbf670f5d5392adf83c16819"
+        },
+        {
+          "path": "verification/refinegap-direct.log",
+          "sha256": "cec58796eb3fcd8ff54cea8630a6d7e075b7c29e9d9874514be8314f96c7b247"
+        },
+        {
+          "path": "verification/refinegap-fresh.log",
+          "sha256": "311f08235fc9468f8356893d567dff1f10ed7f654af7208580e3e57715121496"
+        },
+        {
+          "path": "verification/refinegap-pre-static.log",
+          "sha256": "c0ab46ad764df2788d762b0e7cd6552a5b594eb4cb498e2af7574754ddf6208a"
+        },
+        {
+          "path": "verification/refinegap-static.log",
+          "sha256": "1a5852a1bb43d7aff7b1aa70b4ae12981f0ec066d9b8627a5ddcef38c28b66f9"
+        }
+      ],
+      "source_title": "The annihilation number does not bound the 2-domination number from the above",
+      "source_ids": [
+        "arXiv:1904.12141",
+        "10.1016/j.disc.2019.111707"
+      ],
+      "source_authors": [
+        "Jun Yue",
+        "Shizhen Zhang",
+        "Yiping Zhu",
+        "Sandi Klavžar",
+        "Yongtang Shi"
+      ],
+      "aliases": [
+        "1-WL",
+        "color refinement",
+        "equitable quotient",
+        "anonymous message passing",
+        "tree homomorphism counts"
+      ],
+      "related": [
+        {
+          "title": "Lovász Meets Weisfeiler and Leman",
+          "url": "https://arxiv.org/abs/1802.08876",
+          "ids": [
+            "arXiv:1802.08876"
+          ],
+          "authors": [
+            "Holger Dell",
+            "Martin Grohe",
+            "Gaurav Rattan"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "CoverGap",
+      "claim": "Exact independence transfer, girth and all-round anonymous-state invariance under permutation changes, jointly on bipartite graphs with degree set contained in {1,3}, connected when the source is. The report derives reductions with girth at least U^(1−ε) for any fixed rational 0<ε<1 and long consecutive intervals.",
+      "scope": "Combines sparse and anonymous mechanisms. Lean checks the six finite transformations; the source preprocessing, integer-growth and NP/DP consequences and the concrete interval families are ordinary mathematical deductions. No planarity, higher-dimensional WL or general structural classification claim.",
+      "source_url": "https://arxiv.org/pdf/1904.12141#page=13",
+      "exact_source_tree": "016796a3475061172d1671c2dcdb197b574c6480",
+      "audited_source_core": "825a309ddfe20582de8716cbcdff510e660cb95d",
+      "lean_files": 10,
+      "reports": [
+        {
+          "path": "REPORT.md",
+          "sha256": "db7bcd297e251b017fbb527ba87e3606bb6deea38ba7b12ee8161d54edb3e96a"
+        },
+        {
+          "path": "SOURCES.md",
+          "sha256": "986fdb7e58da459573c1363d3187e964c46d734dc6687d1f3f8fc18005340ac7"
+        },
+        {
+          "path": "VERIFICATION.md",
+          "sha256": "ed23235521a10b302d021dc0ec70c61998ebc22448dbfccb2eda6afe3d661ee5"
+        },
+        {
+          "path": "comparator.json",
+          "sha256": "b09f026f49a21c33cd5f5dae5147acbda2c2e42ebf3245d9cb0807f70c2610c3"
+        },
+        {
+          "path": "formalization.yaml",
+          "sha256": "9eb7c74b96c33c4e5710595f31b7b150de61e47985a40bdaf36031151e5a31b6"
+        },
+        {
+          "path": "verification/covergap-direct.log",
+          "sha256": "8bc4240451e35889e68e79ee26c3d7a79f5235c51d9169533ff92e5ae0f4c48b"
+        },
+        {
+          "path": "verification/covergap-fresh.log",
+          "sha256": "026e552f6aeab1d13adb7d7f0a616cf83a8c398a68f6d96a7e8d1b457175648c"
+        },
+        {
+          "path": "verification/covergap-static.log",
+          "sha256": "1aabbb8eba5ca4f9f503df95e0d64e7c10d4c37f7c34b121f5f7deb5ff42ccbd"
+        },
+        {
+          "path": "verification/independent/SHA256SUMS",
+          "sha256": "6f639cc7014bd6b44a1538b030b1c47295f1b12c3613a60e46368df9be7fa3c7"
+        },
+        {
+          "path": "verification/independent/comparator-static.log",
+          "sha256": "38042796ecf6b54483f13be5aa6ed33f92d189060544959ce4cf49866ebe2b96"
+        },
+        {
+          "path": "verification/independent/rebuild.log",
+          "sha256": "66ffbe1f659045e5c43091659fe32f25e85383f64c0335d0dae7d7c463de4bbb"
+        },
+        {
+          "path": "verification/independent/review-final.md",
+          "sha256": "a3a7b2e0e62c74153a2c2d9338b050c493f514f5b9bb9ed42fd35063593b8d18"
+        }
+      ],
+      "source_title": "The annihilation number does not bound the 2-domination number from the above",
+      "source_ids": [
+        "arXiv:1904.12141",
+        "10.1016/j.disc.2019.111707"
+      ],
+      "source_authors": [
+        "Jun Yue",
+        "Shizhen Zhang",
+        "Yiping Zhu",
+        "Sandi Klavžar",
+        "Yongtang Shi"
+      ],
+      "aliases": [
+        "1-WL",
+        "color refinement",
+        "high girth",
+        "large girth",
+        "anonymous message passing",
+        "perfect matching cover",
+        "degrees 1 and 3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+2026-12-13T15:58:56+00:00
+Core dd644a1c4afecf4bf56d42965442e94da10b4416; new project output and separate pinned dependency cache; no source modifications.
+mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+aesop 75d936c7af167cc93fac0d31237682fc2204591d
+Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+Cli 2842b9871b04862f944c032e34052cb9448ccb71
++ lake --no-cache build Challenge Solution Axioms
+⚠ [1254/1268] Built Challenge (60s)
+warning: Challenge.lean:305:8: declaration uses `sorry`
+warning: Challenge.lean:311:8: declaration uses `sorry`
+warning: Challenge.lean:317:8: declaration uses `sorry`
+warning: Challenge.lean:325:8: declaration uses `sorry`
+warning: Challenge.lean:332:8: declaration uses `sorry`
+warning: Challenge.lean:338:8: declaration uses `sorry`
+✔ [1257/1274] Built HDomain (61s)
+✔ [1258/1274] Built HGeo (51s)
+✔ [1259/1274] Built HWeights (56s)
+✔ [1260/1274] Built HSparse (92s)
+✔ [1261/1274] Built HSum (166s)
+✔ [1262/1274] Built HHit (17s)
+✔ [1263/1274] Built HCounts (25s)
+✔ [1264/1274] Built HRead (21s)
+✔ [1265/1274] Built HAnn (15s)
+✔ [1266/1274] Built HSwitch (19s)
+✔ [1267/1274] Built HLower (50s)
+✔ [1268/1274] Built HBalance (14s)
+✔ [1269/1274] Built HProfile (15s)
+✔ [1270/1274] Built HUpper (30s)
+✔ [1271/1274] Built Solution (13s)
+ℹ [1273/1274] Built Axioms (24s)
+info: Axioms.lean:4:0: 'HardGap.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:5:0: 'HardGap.recognition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:6:0: 'HardGap.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:7:0: 'HardGap.coding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:8:0: 'HardGap.common_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:9:0: 'HardGap.from_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:10:0: 'HG.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:11:0: 'HG.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:12:0: 'HG.adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:13:0: 'HG.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:14:0: 'HG.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:15:0: 'HG.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:16:0: 'HG.point_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:17:0: 'HG.dummy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:18:0: 'HG.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:19:0: 'HG.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:20:0: 'HG.colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:21:0: 'HG.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:22:0: 'HG.conn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:23:0: 'HG.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:24:0: 'HG.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:25:0: 'HG.ind_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:26:0: 'HG.count_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:27:0: 'HG.count_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:28:0: 'HG.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:29:0: 'HG.degen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:30:0: 'HG.annihilation_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:31:0: 'HG.bag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:32:0: 'HG.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:33:0: 'HG.exact_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:34:0: 'HG.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:35:0: 'HG.lower_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:36:0: 'HG.dom_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:37:0: 'HG.lite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:38:0: 'HG.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:39:0: 'HG.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:40:0: 'HG.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:41:0: 'HG.tile_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:42:0: 'HG.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:43:0: 'HG.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:44:0: 'HG.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:45:0: 'HG.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:46:0: 'HG.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:47:0: 'HG.exact_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:48:0: 'HG.Mask.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:49:0: 'HG.Mask.exactly_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:50:0: 'HG.Mask.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:51:0: 'HG.Mask.greatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:52:0: 'HG.Mask.read_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:53:0: 'HG.Mask.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:54:0: 'HG.Mask.lift_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:55:0: 'HG.Mask.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:56:0: 'HG.Mask.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:57:0: 'HG.Mask.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:58:0: 'HG.Mask.tick_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:59:0: 'HG.Mask.toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:60:0: 'HG.Mask.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:61:0: 'HG.Mask.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:62:0: 'HG.Mask.c_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:63:0: 'HG.Mask.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:64:0: 'HG.Mask.total_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:65:0: 'HG.Mask.count_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:66:0: 'HG.Mask.same_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1274 jobs).
++ lake env lean Axioms.lean
+'HardGap.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardGap.recognition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardGap.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardGap.coding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardGap.common_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardGap.from_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.point_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.dummy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.conn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.ind_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.count_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.count_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.degen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.annihilation_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.bag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.exact_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.lower_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.dom_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.lite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.tile_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.exact_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.exactly_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.greatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.read_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.lift_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.tick_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.c_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.total_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.count_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.same_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+2026-12-13T16:07:05+00:00

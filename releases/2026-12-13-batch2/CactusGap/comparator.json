@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CactusGap.reduce",
+    "CactusGap.class_51",
+    "CactusGap.class_53",
+    "CactusGap.score",
+    "CactusGap.excess",
+    "CactusGap.rare_bound",
+    "CactusGap.rare_sharp"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

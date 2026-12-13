@@ -1,0 +1,13 @@
+common quotient at source order 1 output U,M,a (1608, 1680, 1048)
+common quotient at source order 2 output U,M,a (14736, 15456, 9584)
+common quotient at source order 3 output U,M,a (52344, 54936, 34032)
+PASS all labelled clique reductions and thresholds 40
+interval 1 U,M,a (12192, 12768, 7936) gaps [-1, 0, 1, 2]
+interval 2 U,M,a (24384, 25536, 15872) gaps [-2, -1, 0, 1, 2, 3, 4]
+interval 3 U,M,a (36576, 38304, 23808) gaps [-3, -2, -1, 0, 1, 2, 3, 4, 5, 6]
+PASS interval lifts 21
+PASS exact BFS girth, arbitrary permutations and repeated layers 176
+PASS integer stride inequalities (no large graph generation) 180
+Diagnostics verify the graph generator, exact source optima, affine
+answers of feasible output witnesses, and common cover tables.
+They do not optimize all output subsets; the lower bound is in Lean.

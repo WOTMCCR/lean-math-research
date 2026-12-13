@@ -1,0 +1,7 @@
+order 1 clique profile (174, 177, 115) planar profile None
+order 2 clique profile (772, 786, 510) planar profile (11220, 11274, 7462)
+order 3 clique profile (2106, 2139, 1393) planar profile (18306, 18375, 12181)
+order 4 clique profile (4464, 4524, 2956) planar profile (27120, 27204, 18052)
+PASS clique reductions 360 planar-subcubic reductions 209
+PASS direct boards with BFS cycle checks 96
+Verified actual feasible output witnesses + sorted annihilation costs, not all output subsets.

@@ -1,0 +1,88 @@
+2026-12-13T12:59:06+00:00
+Core 5429c35aaf979274ea46c44289400d0011852efd; new project output and separate pinned dependency cache; no source modifications.
+mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+aesop 75d936c7af167cc93fac0d31237682fc2204591d
+Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+Cli 2842b9871b04862f944c032e34052cb9448ccb71
++ lake --no-cache build Challenge Solution Axioms
+✔ [1254/1266] Built GapDomain (4.6s)
+⚠ [1298/1316] Built Challenge (5.1s)
+warning: Challenge.lean:53:8: declaration uses `sorry`
+warning: Challenge.lean:60:8: declaration uses `sorry`
+warning: Challenge.lean:69:8: declaration uses `sorry`
+warning: Challenge.lean:76:8: declaration uses `sorry`
+warning: Challenge.lean:83:8: declaration uses `sorry`
+✔ [1300/1316] Built GapTools (3.7s)
+✔ [1301/1316] Built GapArcs (4.1s)
+✔ [1302/1316] Built GapLedger (5.6s)
+✔ [1303/1316] Built GapOrder (5.9s)
+✔ [1304/1316] Built GapOmit (5.0s)
+✔ [1305/1316] Built GapKeep (5.0s)
+✔ [1306/1316] Built GapColor (7.4s)
+✔ [1307/1316] Built GapCap (7.5s)
+✔ [1308/1316] Built GapUpper (7.4s)
+✔ [1309/1316] Built GapTiles (9.6s)
+✔ [1310/1316] Built GapEdges (6.7s)
+✔ [1311/1316] Built GapShape (6.9s)
+✔ [1312/1316] Built GapDemand (8.4s)
+✔ [1313/1316] Built Solution (4.2s)
+ℹ [1315/1316] Built Axioms (3.4s)
+info: Axioms.lean:5:0: 'TwoDomination.cyclomatic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:6:0: 'TwoDomination.attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:7:0: 'TwoDomination.degree_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:8:0: 'TwoDomination.leaf_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:9:0: 'TwoDomination.cutoff_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:10:0: 'Gap.annihilation_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:11:0: 'Gap.least_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:12:0: 'Gap.small_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:13:0: 'Gap.Ledger.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:14:0: 'Gap.Ledger.omit_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:15:0: 'Gap.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:16:0: 'Gap.Ledger.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:17:0: 'Gap.paired_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:18:0: 'Gap.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:19:0: 'Gap.cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:20:0: 'Gap.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:21:0: 'Gap.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:22:0: 'Gap.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:23:0: 'Gap.Chain.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:24:0: 'Gap.Chain.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:25:0: 'Gap.Chain.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:26:0: 'Gap.Chain.ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:27:0: 'Gap.Chain.tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:28:0: 'Gap.Chain.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:29:0: 'Gap.Chain.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1316 jobs).
++ lake env lean Axioms.lean
+'TwoDomination.cyclomatic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDomination.attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDomination.degree_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDomination.leaf_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDomination.cutoff_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.annihilation_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.least_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.small_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Ledger.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Ledger.omit_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Ledger.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.paired_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap.Chain.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+2026-12-13T13:00:46+00:00

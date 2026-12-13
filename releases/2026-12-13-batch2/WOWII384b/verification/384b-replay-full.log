@@ -1,0 +1,129 @@
+2026-12-13T07:03:21.629577+00:00
++ lean --version
+exit 0
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+176699cf9b30758e6fac2af7efc6941d9b6f909b0b933d1d6a5f614ab74e54f4 Axioms.lean
+cea2bc13430b903c3970c6dae3bc760245d48d1007ae3cfcd7b4b7649baf8833 Challenge.lean
+f0acc1c741f9df281815c70d5ac638bcf2bc8001469fe9b5966a36ddc7822096 ClusterGraph.lean
+70d659f919218aaddd5f1253d923ffcee3598e7a2cafec09c50c71ef9cddd43d Cubic.lean
+159581b47c49713767f288526bf4e08549356d5d4d7b6a99c2b106c777c32a5d Distinct.lean
+23ae32014fd390d15d090f7c177e9f47e795c59fc9def916b0212610f52353e6 Layout.lean
+54d64c22f1530c9b06023e95a1e3f14060ff50a10927dd5fdee0f70454341bc7 OrderedCounts.lean
+6e17f0aadc831da9fb2fee19712a90103a86ddbb672c6601055fcae80c1487ee Padded.lean
+de6ed2c5b043df423850ebae3a395d8fc824375bafa9cb750ccf3bbfd04f0e07 PairCount.lean
+47b45b1b813ae5900b834e4898f0d69d1878de90d1371354eb2aaecc56bffd1f Progressions.lean
+c5b0580206f31bf61f5f8cdf76b3cbc7b69da550231c3cff52c4f7b26f2429b0 RandomSelection.lean
+3369c9a0c92e14bfb519731dc24576f2bcc84f39585fb4d79f7b51ad37fd6723 Solution.lean
+2113299df10c7814a89abf2b97cb78a983d97f99cb8e4795a18bbcac3b9fd01f TriangleBound.lean
+c4f790433862ff892202dc69f035df6a34d9f21e0da81d8d691f195bb9e794ee TriangleDomain.lean
+8ac7d67153e7bc5d09b8818ec74068641e904ec70a401f6368fed8f7c8672e69 TwoDom.lean
+c9347f94c53eb0f8424291ea492588067ac99cfbb9b4d4ebbf3f0ff25dd33b1b comparator.json
+de7b48dbb3dd1d8a72ea20dbb25e1e30e8363f30dc54e2662680cac72b320eec lake-manifest.json
+5f57a88104f14ee74e97036779e399bc587a138906cbeceaf3b5891fdfc3eba0 lakefile.toml
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a lean-toolchain
++ python3 scripts/align.py
+PASS: three definitions identical in Challenge and Solution sources; no definition holes.
+PASS: all five theorem headers equal; five placeholders only in Challenge.lean.
+PASS: elementary token scan, not a substitute for axiom audit or kernel replay.
+Upstream source-byte audit not requested. See README for the pin.
+exit 0
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/TriangleDomain.olean TriangleDomain.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/RandomSelection.olean RandomSelection.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/TriangleBound.olean TriangleBound.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/PairCount.olean PairCount.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Layout.olean Layout.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/ClusterGraph.olean ClusterGraph.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Progressions.olean Progressions.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/OrderedCounts.olean OrderedCounts.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Distinct.olean Distinct.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/TwoDom.olean TwoDom.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Cubic.olean Cubic.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Padded.olean Padded.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Solution.olean Solution.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Axioms.olean Axioms.lean
+exit 0
+'TriangleSpectrum.alteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.spectrum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.large_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.adaptive_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.parametric_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.cubic_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.defect_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.triangle_distinct_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.Layout.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.Layout.triangle_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.Layout.γ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpectrum.triangle_distinct_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleDistinctExtremal.triangle_distinct_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleDistinctExtremal.triangle_distinct_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleDistinctExtremal.defect_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleDistinctExtremal.linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleDistinctExtremal.large_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 17 axiom audits, exactly the allowed three in each.
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=false -o $WORK/Challenge.olean Challenge.lean
+exit 0
+Challenge.lean:46:8: warning: declaration uses `sorry`
+Challenge.lean:53:8: warning: declaration uses `sorry`
+Challenge.lean:61:8: warning: declaration uses `sorry`
+Challenge.lean:68:8: warning: declaration uses `sorry`
+Challenge.lean:76:8: warning: declaration uses `sorry`
++ leanchecker -v --fresh Solution
+replaying Solution with --fresh
+exit 0
++ leanexport Challenge -- Quot Quot.mk Quot.lift Quot.ind TriangleDistinctExtremal.triangle_distinct_upper TriangleDistinctExtremal.triangle_distinct_lower TriangleDistinctExtremal.defect_cube TriangleDistinctExtremal.linear_bound TriangleDistinctExtremal.large_spectrum propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Challenge.ndjson
+33826350 406c1e8fe33479dadce9157b08b758acc50e276c86f85593ca60182ecd47b5cb Challenge.ndjson
++ leanexport Solution -- Quot Quot.mk Quot.lift Quot.ind TriangleDistinctExtremal.triangle_distinct_upper TriangleDistinctExtremal.triangle_distinct_lower TriangleDistinctExtremal.defect_cube TriangleDistinctExtremal.linear_bound TriangleDistinctExtremal.large_spectrum propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Solution.ndjson
+53127579 80f93d37d2ebfc14da20f5611dd2bd59de8cb3dfff37711789c7812f280e7a75 Solution.ndjson
+Direct checker runs below are distinct from the subsequent sandboxed Lake command.
++ leanchecker --from-export $WORK/Solution.ndjson
+Lean default kernel accepts the solution
+exit 0
++ con-ron $WORK/Solution.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 10903 declarations (--verified)
+exit 0
++ nanoda_bin $WORK/nanoda.json
+exit 0
+PASS: direct Lean default, con-ron and NanoDa checks.
+2026-12-13T07:11:47.626731+00:00
++ lake comparator --config $WORK/local-comparator.json --challenge-from-export $WORK/Challenge.ndjson --solution-from-export $WORK/Solution.ndjson
+exit 1
+Running con-ron kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+con-ron kernel rejected the solution
+Running nanoda kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+nanoda kernel rejected the solution
+Running Lean default kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+error: con-ron exited with 1
+Lean default kernel rejected the solution
+Sandboxed export-mode Comparator exit code: 1
+2026-12-13T07:11:52.868471+00:00

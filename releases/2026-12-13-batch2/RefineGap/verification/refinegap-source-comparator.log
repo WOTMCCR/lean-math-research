@@ -1,0 +1,9 @@
+2026-12-13T16:37:31+00:00
+lake comparator --config $TMP/refinegap-final-source.json
+Standard sandbox; ephemeral toolchain kernel list derived from comparator.json
+70a87a198f30dc92e3f256775acec8b2ce37a1d61f608c807c63b78fe6f61ccf  comparator.json
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+2026-12-13T16:37:33+00:00

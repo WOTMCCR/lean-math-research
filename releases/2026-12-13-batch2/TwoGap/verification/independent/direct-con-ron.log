@@ -1,0 +1,25 @@
+2026-12-13T13:01:48Z
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: parse done: 7875 fold records — 7867 declarations after the 8 built-in prelude records (7 stream copies of prelude records dropped) t=1.451s (parse 1.451s)
+con-ron: install 0/7875 basis t=1.451s
+con-ron: install 1000/7875 thm Nat.dvd_refl t=12.813s
+con-ron: install 2000/7875 thm Function.Injective.preorder._proof_1 t=13.138s
+con-ron: install 3000/7875 thm Multiset.mem_add t=13.521s
+con-ron: install 4000/7875 thm Lean.Grind.CommRing.Poly.denote_pow t=13.793s
+con-ron: install 5000/7875 thm Lean.Grind.eqRec_heq t=14.335s
+con-ron: install 6000/7875 thm Multiset.powerset_coe' t=14.697s
+con-ron: install 7000/7875 def Sigma.noConfusionType t=15.361s
+con-ron: install done: 7875/7875 declarations installed, 7532 checks pending t=30.176s (install 28.725s)
+con-ron: check 1000/7532 theorem Lean.Omega.IntList.dot_nil_right t=30.747s
+con-ron: check 2000/7532 definition Lean.Data.AC.EvalInformation.evalOp t=31.465s
+con-ron: check 3000/7532 definition cond.match_1 t=32.305s
+con-ron: check 4000/7532 theorem Int.instLawfulOrderLeftLeaningMin t=34.314s
+con-ron: check 5000/7532 theorem DFinsupp.mem_support_iff t=36.296s
+con-ron: check 6000/7532 definition Lean.Grind.CommRing.instBEqPoly t=37.673s
+con-ron: check 7000/7532 theorem inf_sdiff_assoc t=41.008s
+con-ron: check done: 7532/7532 t=47.443s (check 17.267s)
+con-ron: done: parse 1.451s, install 28.725s, check 17.267s, 1 worker t=47.444s
+con-ron: accepted 7844 declarations (--verified)
+direct-con-ron exit=0
+2026-12-13T13:02:36Z

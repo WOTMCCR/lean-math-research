@@ -1,0 +1,21 @@
+PASS public definitions: CactusDefs 538 dbeb289008bd9fbd131722c2e3aede962fff2041a6f2055fb04cda2f41957ae0
+PASS public definitions: CactusDefs 1009 b63f99f6614acf508e1a62e0f9118a1e8a07335f4164229705892c810d577840
+PASS public definitions: CactusEdges 552 3ad3a5edebe51c96f8dcdb92fa8ddc0199c3024179bc85f519c90ce82d963a09
+PASS public definitions: TreeCode 403 b302a4b1709f1e957744eea527c8097b44aa0560a9a3f066f5319fe677cf8883
+PASS public definitions: CactusForms 577 61d87d6496a23f0c9277bc00dd51fbb7c97d6e78fc6aa6ecbba5ae1035d66a02
+PASS public definitions: Hexagons 595 7a4271af5fc46a95c9132735af15b622e5e21e1ea919c372ce5d9144dd1844c8
+PASS identical full statement: cactus 74e768c1913113dec56bf2ac74553bb7c9611d22874041aa33bfe9d037889f80
+PASS identical full statement: block_graph c7cbc0506dbe48aa13c62e3e3d2ec4e978d02057e17b2fb4238267cac503a444
+PASS identical full statement: triangle b9a9dc142ab0e9d028e116cbb83bc46ab1154d70c1e5369985d5c4de85c761b7
+PASS identical full statement: criterion acad5b4cff26e348105835af90f42845f645f3386521bd8b48a3ee50e6d80af7
+PASS identical full statement: identified_hexagons 278d0309e109dd928a2d8173d097116336d2ce70fba59dc1b2fe64fd7672c000
+PASS: 37 modules, five theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Formal Conjectures source revision 8d74a57aadafa82413b97f04af34c2b363427eef
+Domination.lean 280c9718798d667f2e08836455f16e61821f2002b17a84c8d5f4f58020c53b34
+PASS: exact source including body: IsTotalDominating lines 82 through 83
+PASS: exact source including body: IsTotalNDominatingSet lines 86 through 89
+PASS: exact source including body: totalDominationNumber lines 92 through 93
+Degrees.lean 0513b1ca92d4b81334f9ab14d7be8966758a0f87716b275cdad31b95d093c01f
+PASS: exact source including body: degreeMultiset lines 43 through 44
+AnnihilationNumber.lean a15dd8645d5bffab9bc921dec0dfec1fbc4048dc40fdb10deed65f8d52b9bd2f
+PASS: exact source including body: annihilationNumber lines 31 through 38

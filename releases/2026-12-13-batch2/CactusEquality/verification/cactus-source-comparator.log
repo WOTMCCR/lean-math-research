@@ -1,0 +1,9 @@
+2026-12-13T08:50:15+00:00
+lake comparator --config $TMP/cactus-source.json
+Standard sandbox, ephemeral kernel list derived from comparator.json; pinned lean prefix
+87f97067d2bca102dade068b9f11aa6cd8617dbc5292b0ff2b84c05b6d954c36  comparator.json
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+exit 1
+2026-12-13T08:50:15+00:00

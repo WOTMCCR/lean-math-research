@@ -1,0 +1,6 @@
+2026-12-13T16:57:28Z
+bwrap: Can't create file [sandbox path]: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+official-source-comparator exit=1
+2026-12-13T16:57:29Z

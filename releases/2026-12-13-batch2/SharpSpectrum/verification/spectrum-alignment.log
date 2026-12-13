@@ -1,0 +1,19 @@
+PASS public definitions: DegreeShape 371 4029c4fe55abaca71b2e262ed9ed318debbae2e555fd6bab5a6c3b03ff013b0d
+PASS public definitions: ProfileIff 190 360d018334e7872114293976b711aa8b852672ad7594be074b1d18f5c7767e78
+PASS public definitions: RankSpectrum 248 3e05e944bb766432666d1ebe6c6ca228a376c5eae7866dbf4369e082127ffd52
+PASS public definitions: RankSpectrum 87 32ecfaedd2ca2e478accae47a618ca2483d10f975165a74c9186ccf67c5faa21
+PASS identical full statement: degree_sequence 941d7bf05fd7ec537c614aa5ae4b62383f110e427d09cb8bd8ad32c5ffc251cc
+PASS identical full statement: parameters 1f89dc5cb99ef5ed1da0d8c3432c8c7c2e4badd04869500cf1350f2ff2b0532b
+PASS identical full statement: sizes 7724f62a7b7d487b7b22cf9b57caad8480b40fa271e0e816782e1d487d1653f4
+PASS identical full statement: maximum 0cfcd16d66928e5426fa54f2a3d17de58256aac361d5b31e3952998a1ce84717
+PASS identical full statement: wowii299 9848d93dbff58dd90b408b878e6d189043853204e3b5c5e1e541d52bf24a7f36
+PASS: 67 modules, five theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Formal Conjectures source revision 8d74a57aadafa82413b97f04af34c2b363427eef
+Domination.lean 280c9718798d667f2e08836455f16e61821f2002b17a84c8d5f4f58020c53b34
+PASS: exact source including body: IsTotalDominating lines 82 through 83
+PASS: exact source including body: IsTotalNDominatingSet lines 86 through 89
+PASS: exact source including body: totalDominationNumber lines 92 through 93
+Degrees.lean 0513b1ca92d4b81334f9ab14d7be8966758a0f87716b275cdad31b95d093c01f
+PASS: exact source including body: degreeMultiset lines 43 through 44
+AnnihilationNumber.lean a15dd8645d5bffab9bc921dec0dfec1fbc4048dc40fdb10deed65f8d52b9bd2f
+PASS: exact source including body: annihilationNumber lines 31 through 38

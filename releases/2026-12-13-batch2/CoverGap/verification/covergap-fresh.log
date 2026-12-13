@@ -1,0 +1,16 @@
+2026-12-13T16:58:14+00:00
+Strict isolated replay from newly built objects; lookup includes only same directory plus pinned dependencies.
+4d80778e41fa82032f99b5f00f0061557f5e8d33a7b905d9d177c2f1f2369a86 Axioms.lean
+840aacc802b9ca0d0f61026a99891354282c0f874c653b734dd4a44ce5cc1bac CComplete.lean
+50b11bba7ff1dcfb62b9b3fd4960d5bc5faa5e0fd636ddb2756225a7b3586873 CDomain.lean
+b5253a098bbd24df31ce8a94b4c9b10f2224e0120e8866e03ebe2cc8fc583cb4 CLift.lean
+72ec394979a2ff55f405d80f6cfe2a812895898ed1df902eb17e875e10add4b3 CLocal.lean
+59b5d7648ee918ea47144d46fda17bdb6bdefd8cecded19ce0fa5cc9f85e9cee CMath.lean
+c9ff76a9f2aba4b73f67491a712d3e20f94b53d3013ccbab6a62460dd8dcbd60 CMsg.lean
+5cc54c466149d642d43508e60446a5688ff21b1a598f72a6e8f8ca9591a4833c CRows.lean
+2a0e8302613839814a0757680a75509e0183f5f5301fb0f0de89ab150e44f8d4 Challenge.lean
+4c0821baee6d718f5a84f48eb97b047e9b826062e2087be2eab6cac9ed863167 Solution.lean
++ leanchecker -v --fresh Solution
+replaying Solution with --fresh
+exit 0
+2026-12-13T17:13:58+00:00

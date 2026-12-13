@@ -1,0 +1,17 @@
+# Question, sources and scope
+
+* Jun Yue, Shizhen Zhang, Yiping Zhu, Sandi Klavžar and Yongtang Shi, [The annihilation number does not bound the 2-domination number from the above](https://doi.org/10.1016/j.disc.2019.111707), Discrete Mathematics 343 (2020), 111707. [Section 5, preprint page 13](https://arxiv.org/pdf/1904.12141#page=13) asks which connected graphs satisfy the inequality (Problem 5.2) and which attain equality (general question following the numbered cactus Problem 5.3). Their Section 2 already constructs large positive gaps using decorated squares. Our target is **not** to re-disprove the proposed inequality. The reported problem numbers follow the linked manuscript. A complexity obstruction is not a structural characterization. The paper's cactus questions are distinct.
+* Richard M. Karp, [Reducibility among Combinatorial Problems](https://doi.org/10.1007/978-1-4684-2001-2_9), 1972, Main Theorem, CLIQUE and NODE COVER. [Scan](https://www2.seas.gwu.edu/~simhaweb/champalg/tsp/papers/KarpOriginal.pdf). We use the usual decision problem with size at least r; a clique of size at least r contains one of size r.
+* Christos H. Papadimitriou and Mihalis Yannakakis, [The Complexity of Facets (and Some Facets of Complexity)](https://doi.org/10.1016/0022-0000(84)90068-0), JCSS 28 (1984), Theorem 1. EXACT CLIQUE asks that the **largest** clique have the prescribed size. The DP result here concerns this language, not the class of all differences of arbitrary languages.
+* Nearby but different questions include [recognizing equality of independence and annihilation](https://www.sciencedirect.com/science/article/abs/pii/S0020019023000303) and [ordinary domination compared with 2-domination](https://geodesic.mathdoc.fr/item/DMGT_2024_44_1_a19/). The comparison in this project uses neither total domination nor a condition on vertices inside D.
+
+## Source fidelity
+
+The four invariant definitions and the relevant decision instance are reassembled verbatim from the [pinned Formal Conjectures graph utilities](https://github.com/google-deepmind/formal-conjectures/tree/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjecturesForMathlib/Combinatorics/SimpleGraph): Domination.lean, Degrees.lean and AnnihilationNumber.lean. They are available under Apache-2.0; original authorship is credited. The [alignment check](verification/hardgap-align.log) records digests and lines. No upstream proof or theorem statement is being replaced. The reduction statements are proposed here.
+
+## Bounded prior-art check
+
+On 13 December 2026, searches by the two parameter names, inequality and equality, graph recognition, NP-hardness, Exact Clique and the cited problem numbers did not identify a matching recognition theorem. [Palomar keyword receipts](verification/hardgap-palomar.log) include a result on independence, annihilation and residue, not this claim. The broad 2-domination query is truncated; it is not an exhaustive registry search. Neither absence in these results nor a kernel check establishes originality. A future submission should refresh both literature and registry checks. No priority or author endorsement is claimed.
+
+The supporting calculations, proof search, writing and formalization were automated with GPT-6.3 Astra under the research goals set by CCR (WOTMCCR). A separate automated reviewer checked the exact proof core. The human did not supply a mathematical argument. This is not human peer review.
+

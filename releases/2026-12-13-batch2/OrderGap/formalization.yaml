@@ -1,0 +1,134 @@
+version: v0.4
+project:
+  name: The joint cost of a gap between ordinary 2-domination and annihilation
+  description: For a connected finite simple graph on at least two vertices a gap of at least r+1 requires
+    at least 18r+2 vertices, 21r+1 edges and cycle rank at least 3r. All three minima hold simultaneously
+    on one graph for every nonnegative r. A marked-subgraph bound is included.
+  authors:
+  - CCR (WOTMCCR)
+  responsible_maintainers:
+  - CCR (WOTMCCR)
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C69
+  - 05C07
+  - 05C35
+sources:
+- title: The joint cost of a gap between ordinary 2-domination and annihilation
+  type: original-proof
+  relationship: other
+  note: The envelope is an independent extremal follow-up to a previously refuted conjecture. No claim of
+    absolute historical priority.
+- title: The annihilation number does not bound the 2-domination number from the above
+  type: paper
+  id: arXiv:1904.12141
+  location: https://arxiv.org/abs/1904.12141
+  authors:
+  - Jun Yue
+  - Shizhen Zhang
+  - Yiping Zhu
+  - Sandi Klavžar
+  - Yongtang Shi
+  relationship: background
+  note: The earlier G(t;1,...,1) examples have slope 1/21 in order. This project proves sharp slope 1/18.
+    Lemma 3.2(i) already addresses low cutoff. We do not solve the classification questions in Section 5.
+  author_endorsement: not-contacted
+- title: Relating the annihilation number and the 2-domination number of a tree
+  type: paper
+  id: https://www.sciencedirect.com/science/article/pii/S0012365X13004792
+  location: https://www.sciencedirect.com/science/article/pii/S0012365X13004792
+  authors:
+  - W. J. Desormeaux
+  - Michael A. Henning
+  - Douglas F. Rall
+  - Anders Yeo
+  relationship: background
+  note: Tree case.
+  author_endorsement: not-contacted
+- title: Relating the annihilation number and the 2-domination number for unicyclic graphs
+  type: paper
+  id: https://doi.org/10.2298/FIL2402637H
+  location: https://journal.pmf.ni.ac.rs/filomat/index.php/filomat/article/view/20290
+  authors:
+  - Xinying Hua
+  relationship: background
+  note: Unicyclic case.
+  author_endorsement: not-contacted
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/tree/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjecturesForMathlib/Combinatorics/SimpleGraph
+  relationship: builds-on
+  note: The four graph-invariant definitions in GapDomain and Challenge reproduce the pinned Apache 2.0 sources.
+    No upstream theorem statement is attributed to this project.
+status:
+  scope: Five public theorems in Solution.lean. The enumeration, literature searches, and historical priority
+    are not formalized.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: autonomous
+    models:
+    - OpenAI GPT-6.3 Astra
+    framework: Persistent research agent
+    tool_setup: Autonomous mathematical argument, primary-source triage, arithmetic diagnostics, Lean proof
+      development, traditional kernel replays and local Comparator checks.
+    cost:
+      wall_time: Mathematical core frozen 13:36 UTC on 13 December 2026 within the multi-target research window
+        begun at 05:37 UTC, with interruption. Further verification and packaging separate.
+      spend_usd: not tracked
+      hardware: Cloud Linux x86-64, pinned Lean and Mathlib dependency cache
+    prompting_notes: Autonomous mathematical research with primary-source checks, formal verification, and
+      no unsupported priority claims.
+  spend_usd: not tracked
+  notes: The human commissioned and scoped the research. The autonomous model selected the target, derived
+    the mathematical arguments, wrote the formalization and prose and ran the checks. Additional automated
+    mathematical reviewers tested the argument and recounted the source alignment. No human mathematical authorship
+    or human review of the proof is implied.
+fidelity:
+  divergences: The independently formulated statements give joint resource minima, not the original false
+    universal inequality or a classification. k-domination quantifies only over vertices outside the set.
+    Degree submultisets retain multiplicities. The natural-number subtraction for m+1 minus n is exact by
+    connectivity.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Separate automated proof and statement review within the same research project
+  notes: Independent automated checking of graph semantics, exact small instances, mathematical proof, prior
+    art, axiom lists and kernel replay. Not human peer review or registry review.
+alignment:
+  namespace: TwoGapOrder
+  statements:
+  - source: Report, Main theorem, order bound
+    lean: TwoGapOrder.order_bound
+    module: Solution
+    status: proved
+    note: 'Universal bound: 18 times the gap is at most n+16.'
+  - source: Report, Main theorem, necessary conditions
+    lean: TwoGapOrder.minimum_parameters
+    module: Solution
+    status: proved
+    note: Simultaneous lower bounds on the order, size and cycle rank at gap r+1.
+  - source: Report, Main theorem, attainment
+    lean: TwoGapOrder.joint_attainment
+    module: Solution
+    status: proved
+    note: One connected graph attains all three minima.
+  - source: Report, Main theorem, equivalence
+    lean: TwoGapOrder.budget_iff
+    module: Solution
+    status: proved
+    note: Exact feasibility criterion with all three budgets.
+  - source: Report, Section 2, equation (2)
+    lean: TwoGapOrder.critical_capacity
+    module: Solution
+    status: proved
+    note: The cap-three packing lemma with arbitrary labels above induced degree.
+acknowledgements: Lean and Mathlib contributors, and the mathematical sources identified in SOURCES.md. The
+  proof is independent of the diagnostic scripts.

@@ -1,0 +1,23 @@
+Frozen commit 825a309ddfe20582de8716cbcdff510e660cb95d
+Frozen project tree b6670185585d30638930d142e7c7b122f38966c3
+PASS all 23 tracked entries match literal Git objects.
+PASS dependency tracked tree clean: mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+PASS dependency tracked tree clean: plausible e50948299c4dc4a4c21b1c34b6a6a4fddc19f912
+PASS dependency tracked tree clean: LeanSearchClient 95e037bfdc31d3916ac615446847fb01960e2719
+PASS dependency tracked tree clean: importGraph 10930f8138f0462dbd744a91fc03a16fae0e046f
+PASS dependency tracked tree clean: proofwidgets 4c70ac059693669e5756e32a7a94b57ee1e99dc5
+PASS dependency tracked tree clean: aesop 75d936c7af167cc93fac0d31237682fc2204591d
+PASS dependency tracked tree clean: Qq 786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334
+PASS dependency tracked tree clean: batteries ed9b316aabe389fec1ef43c3326ab48c7e59be42
+PASS dependency tracked tree clean: Cli 2842b9871b04862f944c032e34052cb9448ccb71
+Proof import closure within the project: CComplete, CDomain, CLift, CLocal, CMath, CMsg, CRows, Solution
+External imports: Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected, Mathlib.Combinatorics.SimpleGraph.DegreeSum, Mathlib.Data.Fintype.Sigma, Mathlib.Data.Multiset.Interval, Mathlib.Order.Lattice.Nat
+Endpoint byte comparison: CoverGap.capacity PASS
+Endpoint byte comparison: CoverGap.transfer PASS
+Endpoint byte comparison: CoverGap.recognition PASS
+Endpoint byte comparison: CoverGap.shape PASS
+Endpoint byte comparison: CoverGap.indistinguishable PASS
+Endpoint byte comparison: CoverGap.girth PASS
+PASS all 136 explicitly named project theorem/lemma declarations on the proof side individually audited;
+135 nonempty permitted lists, 1 axiom-free SG.lift_reach. All six endpoints use exactly propext, Classical.choice, Quot.sound.
+These are source and axiom checks; consult separate full-replay and export logs.

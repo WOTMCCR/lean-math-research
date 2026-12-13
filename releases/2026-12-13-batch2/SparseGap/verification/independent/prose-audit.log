@@ -1,0 +1,15 @@
+same padded profile across source relations and original thresholds 40
+order-only profile 1 [(1, 228), (3, 258)]
+order-only profile 2 [(1, 732), (3, 800)]
+order-only profile 3 [(1, 1692), (3, 1814)]
+component joining 2 -> 6 alpha increment 2 output vertices 386 embedding Euler characteristic 2
+component joining 2 -> 6 alpha increment 2 output vertices 836 embedding Euler characteristic 2
+component joining 5 -> 21 alpha increment 8 output vertices 5126 embedding Euler characteristic 2
+component joining 5 -> 21 alpha increment 8 output vertices 10256 embedding Euler characteristic 2
+component joining 5 -> 17 alpha increment 6 output vertices 3536 embedding Euler characteristic 2
+component joining 5 -> 17 alpha increment 6 output vertices 7094 embedding Euler characteristic 2
+component joining 6 -> 22 alpha increment 8 output vertices 5896 embedding Euler characteristic 2
+component joining 6 -> 22 alpha increment 8 output vertices 11794 embedding Euler characteristic 2
+component joining 5 -> 13 alpha increment 4 output vertices 1926 embedding Euler characteristic 2
+component joining 5 -> 13 alpha increment 4 output vertices 3888 embedding Euler characteristic 2
+PASS

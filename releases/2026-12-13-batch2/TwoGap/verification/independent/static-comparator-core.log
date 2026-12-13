@@ -1,0 +1,12 @@
+2026-12-13T13:03:10.033588+00:00
+Static checks only. Not an isolated end-to-end result.
+Targets: TwoDomination.cyclomatic_bound TwoDomination.attainment TwoDomination.degree_cap TwoDomination.leaf_edge TwoDomination.cutoff_refinement
+Legal axioms: propext Classical.choice Quot.sound
+Primitive targets: Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Challenge.ndjson a12b3eb6f424527a51ffe6b659f0647c29fe5279ac340a5eaadc1c17868f387c
+Solution.ndjson 41496cd19543e4ecd5df63591fce53dcc3a8e4ca6be8ec84c3381685aa21f046
+libLake_shared.so 3a90c61f6819ae03f2bb4e9564207812f68639fac13449caf843d44d73e5d7b1
+PASS Lake.Check.compareAt: exported theorem targets and transitive statement constants.
+PASS Lake.Check.checkAxioms: exported proof dependencies under the configured whitelist.
+exit 0
+2026-12-13T13:03:28.333577+00:00

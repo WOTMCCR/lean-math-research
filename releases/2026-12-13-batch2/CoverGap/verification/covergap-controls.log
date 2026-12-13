@@ -1,0 +1,20 @@
+2026-12-13T16:58:23.137026+00:00
+Controls only: original exports unchanged; all modified data in temporary directories.
+Challenge.ndjson 7a88ae77daf5b8b87e069b4b8642848bdc505647aa37a0824b656ebaee1a61ca
+Solution.ndjson 7d2e3bb422dd6978a29a69c60f10f2fb0be2f760f0a5f2da0b9a00f4e910f099
+Change the threshold in the reduction.
+error: Challenge and solution theorem statement do not match: 'CoverGap.recognition' exit 1
+Change the girth guarantee.
+error: Challenge and solution theorem statement do not match: 'CoverGap.girth' exit 1
+Change the path baseline by one.
+error: Const does not match between challenge and target 'SG.Board.load' exit 1
+Alter the time argument in multiset messages.
+error: Const does not match between challenge and target 'SG.states._f' exit 1
+Changed 2-domination predicate: strict rather than weak demand.
+error: Const does not match between challenge and target 'SimpleGraph.IsKDominating' exit 1
+Changed annihilation predicate: strict rather than weak threshold.
+error: Const does not match between challenge and target 'SimpleGraph.annihilationNumber' exit 1
+Changed permissions only: disallow classical choice.
+error: Illegal axiom detected: 'Classical.choice' exit 1
+PASS: all seven altered inputs were rejected for the intended reason.
+2026-12-13T17:02:52.254564+00:00

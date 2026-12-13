@@ -1,0 +1,30 @@
+2026-12-13T10:06:09+00:00
+g++ (Debian 14.2.0-19) 14.2.0
+8c933d7d6e2ed7b58d66b201982577e58ecd0f896cdf60ed1515a3015ff98020  checks/profiles.cpp
++ g++ -std=c++17 -O3 -Wall -Wextra -Werror checks/profiles.cpp -o profiles
+0002354f1ab3344a2706626a037ad15367bf23a2163aa68f552c3a169ca9a036  graph8c.g6
+ad4fda3b6c7157e6711270cdc9cefdc06ac5154d7bd6ce295e1ac41808755c65  graph9c.g6
+ddabd151a69913720065bcbc09fcbcddc56f57f95c66a5728338177ec26fd56a  graph10c.g6.gz
++ { cat graph8c.g6 graph9c.g6; gzip -dc graph10c.g6.gz; } | ./profiles
+order,connected_inputs,observed_degree_sequences,positive_inputs,all_multisets,admissible,mixed,labeled_positive
+3,4,2,1,4,1,0,1
+4,38,6,0,15,0,0,0
+5,728,19,12,56,1,0,12
+6,26704,68,420,210,2,0,420
+7,1866256,236,360,792,1,0,360
+8,11117,863,0,3003,0,0,0
+9,261080,3137,2,11440,2,1,201600
+10,11716571,11636,4,43758,4,2,4717440
+labeled 222 1 all-realizations-sharp=1
+labeled 22222 12 all-realizations-sharp=1
+labeled 112222 360 all-realizations-sharp=1
+labeled 222222 60 all-realizations-sharp=1
+labeled 2222222 360 all-realizations-sharp=1
+labeled 111222223 181440 all-realizations-sharp=0
+labeled 222222222 20160 all-realizations-sharp=1
+labeled 1122222222 1814400 all-realizations-sharp=1
+labeled 1222222223 1814400 all-realizations-sharp=0
+labeled 2222222222 181440 all-realizations-sharp=1
+labeled 2222222233 907200 all-realizations-sharp=0
+PASS: existential degree sequences (including absence checks), degree-two bound and labeled counts
+2026-12-13T10:07:28+00:00

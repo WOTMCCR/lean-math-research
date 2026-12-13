@@ -1,0 +1,249 @@
+2026-12-13T16:32:48.384804+00:00
++ lean --version
+exit 0
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+71ec669f9f658eab92e5622fddd52f3e81cd04c461931b62f485a99f42a6f1fe Axioms.lean
+10bf71bd6409cbbb4b4945bfcd9f487538477936afb56fe7b658ac0b3f751dd9 Challenge.lean
+63dabdf767dbc01fb327b4237f6bde1f1e4cea1cd7b9dfb52f136af678b75658 HAnn.lean
+5bba556ba9147ef7d6e7c9306ddb31a994662dff981c3e67006f470a6b1138e2 HCounts.lean
+8169a8785d1ab1ae45e968a478bf9fa6117b5a5d99162c858148e72dec89d8b8 HDomain.lean
+09bdf431091a2d020f7b802ed9e8e186c1c93947ad96633e11571f0467bf2f71 HGeo.lean
+19592e5a4b20abdcb81c396a2c8bc8b1d0b6c5cd479cb4ae4912d515db77437d HHit.lean
+d081dc7152f7908fdb0e7ab8217e2dce46a765d18bb0cd8b7d3d737d4b5d0b7f HLower.lean
+c0d1ce9f44c7b9c328b57e2babebcdf4058809978333d384e8dc5b3c77b045b3 HRead.lean
+2ece3c4a331fe60ca0fcaee2ef0ce8051036cc567c42f334bd84aa04e6921fa8 HSparse.lean
+03d5a53253f6f860db7d48f9bd965e672c182c7da3d3bcb9d44aaac8f88a4c65 HSum.lean
+258c1415275545dc66fb2c30cc6c45168f7b5d5b108d866355de170377110a37 HUpper.lean
+3b60101922a3f9c519191437144b72b96ff82459af87f7dc9771cb32313f6d1d HWeights.lean
+a9a3ef85e26c9551a2700076fb20f3be3c6cdae547efcb51ed4b59a81993d3cb Solution.lean
+20e6cad0910faeab961aa0c101f8004f34e24923c84d2b29fe87852c543e01d7 WBlind.lean
+15ef25aeb0de8a83ffa6892fec2d030f2f3f3fece019713bc1968475b89c88a4 WCost.lean
+c9ff13f480fcaf234cb884cf08cd2da65260c7aae53e20e265cd21a4377e4c2c WDomain.lean
+e09390f154e0bb74931c486f1f531d4ce1d8a27cbb760dc5ddfc97e1d3b7b462 WFreq.lean
+4c8534aa6ac25df120ed29dfb605fd143cd87053e4a50aba7e99f98300c74352 WHit.lean
+21a489de6fda80c2539bcc98398f744d4bad367d3ac02335902bc0f4f5f96447 WMessages.lean
+caf3300036e5c72d952e6e3f7f0b36da4aa76cf8109c873a807f20bf3225c420 WPairs.lean
+4b2beaa86175a9f119626f717606befbcb9d98bf83c4b6c7a7d09aa11fc8036b WQuot.lean
+cb7519832ab488554727afee3ffa97900348af7adfab5f9e6b439dd71999e7ec WRange.lean
+c517d48260a09203ffe18a64afe9e3dcc78edccd23b6aafcf246a1641e1865a1 WRegular.lean
+10e7d9bf7e12e20f54b9be3cf255d45e1cbf6c72cce0df7270d757c6a09a091d WSix.lean
+70a87a198f30dc92e3f256775acec8b2ce37a1d61f608c807c63b78fe6f61ccf comparator.json
+7e1fedafd6f61bbe5c604c7d8a7739ba2e0af6625d29221ca140d1198a0c18dd lake-manifest.json
+9615a792d0ad29c190312cc37237c323aae4838a8213a1394199cef3f28b8586 lakefile.toml
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a lean-toolchain
++ python3 scripts/align.py
+PASS: the independent definitions in Challenge and the HDomain and WDomain definition sections are byte-aligned.
+PASS Domain bytes and SHA-256 12257 dd275f00594c1bc059edef88553905fbcf3675c1685c640ae2f23cd5b3c5b2f7
+PASS identical full statement: coding f9851aedd15709d853556bf8c412a42bd005478ae942c52a0a8e7822c6697f3e
+PASS identical full statement: balance 8b658ccb911f27f2a7f1097aff209d44758f9037297a545daf64df764d516235
+PASS identical full statement: shape 32e9df153ab9aa585a0e9f1acd101ef6596b86e3d337a42cb6e7fb2a85187732
+PASS identical full statement: recognition 10c9b7a2b8686e194db3730490a098ebb3048ad215fe9e0ba1aa8c4cdab270ce
+PASS identical full statement: indistinguishable 82146a838cd9812cdc557af9aca30c405eb3a95588c12f5829460c4bfac033e8
+PASS identical full statement: interval 5d9f54a5aefa06bdde024cd52caeaab4720b4fb45f3116afee6763a4d7455546
+PASS: 25 modules, six theorem holes only in Challenge.lean, no definition holes. Token check is not a substitute for the kernel.
+Optional upstream source comparison omitted. See README for the three files.
+exit 0
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HDomain.olean HDomain.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HSum.olean HSum.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HWeights.olean HWeights.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HGeo.olean HGeo.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HCounts.olean HCounts.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HSparse.olean HSparse.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HAnn.olean HAnn.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HHit.olean HHit.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HLower.olean HLower.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HUpper.olean HUpper.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/HRead.olean HRead.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WDomain.olean WDomain.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WPairs.olean WPairs.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WHit.olean WHit.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WFreq.olean WFreq.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WRegular.olean WRegular.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WQuot.olean WQuot.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WMessages.olean WMessages.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WBlind.olean WBlind.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WSix.olean WSix.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WCost.olean WCost.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/WRange.olean WRange.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Solution.olean Solution.lean
+exit 0
+
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o $WORK/Axioms.olean Axioms.lean
+exit 0
+'RefineGap.coding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefineGap.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefineGap.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefineGap.recognition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefineGap.indistinguishable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefineGap.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.point_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.dummy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.conn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.ind_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.count_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.count_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.degen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.annihilation_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.bag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.exact_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.lower_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.dom_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.lite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.tile_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.exact_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.exactly_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.greatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.read_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HG.Mask.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.tri_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.entry_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.exists_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.code_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.code_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.cover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.capsplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.min_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.free_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.cover_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.chosen_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.chosen_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.tri_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.switch_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.group_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.tiles_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.all_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.local_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.compare_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.blind_of_equitable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.eq_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.inv' depends on axioms: [propext]
+'WG.Six.free' depends on axioms: [propext]
+'WG.Six.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.two_sided' depends on axioms: [propext]
+'WG.Six.ne' depends on axioms: [propext]
+'WG.Six.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.six_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.exact_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.low_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.price_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.numbered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WG.Six.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 94 axiom audits, no axioms outside the three allowed.
++ lean -j2 --root $PROJECT -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=false -o $WORK/Challenge.olean Challenge.lean
+exit 0
+Challenge.lean:361:8: warning: declaration uses `sorry`
+Challenge.lean:366:8: warning: declaration uses `sorry`
+Challenge.lean:375:8: warning: declaration uses `sorry`
+Challenge.lean:382:8: warning: declaration uses `sorry`
+Challenge.lean:391:8: warning: declaration uses `sorry`
+Challenge.lean:398:8: warning: declaration uses `sorry`
++ leanexport Challenge -- Quot Quot.mk Quot.lift Quot.ind RefineGap.coding RefineGap.balance RefineGap.shape RefineGap.recognition RefineGap.indistinguishable RefineGap.interval propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Challenge.ndjson
+28231887 c508487ec5e76558d45e154f2f7d644cf8bc75f610536d0ece366558adbe1fdd Challenge.ndjson
++ leanexport Solution -- Quot Quot.mk Quot.lift Quot.ind RefineGap.coding RefineGap.balance RefineGap.shape RefineGap.recognition RefineGap.indistinguishable RefineGap.interval propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam > Solution.ndjson
+40556923 f6bd3ebeecbe47988b407c1ddaa3d3a0d003371a88fb54f3361118a33cf530c3 Solution.ndjson
+Direct checker runs below are distinct from the subsequent sandboxed Lake command.
++ leanchecker --from-export $WORK/Solution.ndjson
+Lean default kernel accepts the solution
+exit 0
++ con-ron --verified --jobs=1 $WORK/Solution.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8093 declarations (--verified)
+exit 0
++ nanoda_bin $WORK/nanoda.json
+exit 0
+PASS: direct Lean default, con-ron and NanoDa checks.
+2026-12-13T16:41:04.169487+00:00
++ lake comparator --config $WORK/local-comparator.json --challenge-from-export $WORK/Challenge.ndjson --solution-from-export $WORK/Solution.ndjson
+exit 1
+Running con-ron kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+con-ron kernel rejected the solution
+Running nanoda kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+nanoda kernel rejected the solution
+Running Lean default kernel on solution
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+error: con-ron exited with 1
+Lean default kernel rejected the solution
+Sandboxed export-mode Comparator exit code: 1
+2026-12-13T16:41:11.507624+00:00

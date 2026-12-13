@@ -1,0 +1,11 @@
+same profile: alpha,g,a,girth,degree histogram 1 531 529 16 [(1, 390), (3, 408)]
+same profile: alpha,g,a,girth,degree histogram 2 530 529 16 [(1, 390), (3, 408)]
+same profile: alpha,g,a,girth,degree histogram 3 529 529 16 [(1, 390), (3, 408)]
+word optimizer cache CacheInfo(hits=118933, misses=3492, maxsize=None, currsize=3492)
+acyclic final graphs 7
+boards with repeated unordered records 30
+calibrated boards 20
+independent exact boards 56
+maximum output order 798
+nonpositive-t cases checked 1461
+PASS

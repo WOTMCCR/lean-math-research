@@ -1,0 +1,6 @@
+n=10, exact total domination, all nonisomorphic connected graph6 fixtures=11716571, sharp=4
+1 1 2 2 2 2 2 2 2 2 : m=9, count=1, example=I?ABA_gc?
+1 2 2 2 2 2 2 2 2 3 : m=10, count=1, example=I?ABAaGM?
+2 2 2 2 2 2 2 2 2 2 : m=10, count=1, example=I?BDA_gE?
+2 2 2 2 2 2 2 2 3 3 : m=11, count=1, example=I?BDA_ge?
+PASS

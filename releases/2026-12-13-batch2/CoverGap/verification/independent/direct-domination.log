@@ -1,0 +1,8 @@
+n=2 d=1 R=1: 1 inputs. (g, a, elimination width): multiplicity {(37, 37, 4): 1}
+n=3 d=1 R=1: 2 inputs. (g, a, elimination width): multiplicity {(56, 56, 4): 2}
+n=4 d=1 R=1: 9 inputs. (g, a, elimination width): multiplicity {(74, 74, 4): 8, (74, 74, 5): 1}
+n=5 d=1 R=1: 44 inputs. (g, a, elimination width): multiplicity {(93, 93, 4): 32, (93, 93, 5): 12}
+n=2 d=2 R=1: 1 inputs. (g, a, elimination width): multiplicity {(89, 89, 6): 1}
+n=3 d=2 R=1: 4 inputs. (g, a, elimination width): multiplicity {(134, 134, 8): 1, (134, 134, 9): 3}
+n=4 d=2 R=1: 81 inputs. (g, a, elimination width): multiplicity {(178, 178, 6): 28, (178, 178, 7): 5, (178, 178, 9): 4, (178, 178, 10): 1, (178, 178, 11): 5, (178, 178, 12): 2, (179, 178, 8): 8, (179, 178, 9): 4, (179, 178, 10): 14, (179, 178, 11): 4, (179, 178, 12): 5, (179, 178, 13): 1}
+PASS: 142 ordered fixed-point-free inputs, including repeated layers and disconnected sources.

@@ -1,0 +1,6 @@
+PASS: v0.4 JSON schema 25ff6b25ca4511635aff4443cf20480c15e59dddf19591c730950b442ea54fce
+math.CO Combinatorics
+05C69 Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)
+05C07 Vertex degrees
+05C35 Extremal problems in graph theory
+PASS: seven declarations, permitted axioms, licence, package name, root revision and module set.

@@ -1,0 +1,19 @@
+The kernels wrapper only records completion of the series; consult individual statuses.
+leanexport Challenge 0
+leanexport Solution 0
+comparator-static 0
+direct-con-ron 0
+direct-domination 0
+direct-lean-export 0
+direct-nanoda 0
+finite-audit 0
+full-closure 0
+generator-crosscheck 0
+independent-audit 0
+kernels 0
+official-export-comparator 1
+official-source-comparator 1
+pair-example 0
+rebuild 0
+triple-example 0
+upstream 0

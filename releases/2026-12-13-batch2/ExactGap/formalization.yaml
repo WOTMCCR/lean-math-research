@@ -1,0 +1,140 @@
+version: v0.4
+project:
+  name: 'Ordinary 2-domination minus annihilation: the full positive spectrum at fixed order'
+  description: In a connected finite simple graph with n vertices the positive gap r+1 is attainable exactly
+    when n is at least 18r+2 and not 18r+3 unless r=0. We determine the sharp minimum rank and size at every
+    feasible pair and characterize all graphs attaining a positive excess r at minimum order.
+  authors:
+  - CCR (WOTMCCR)
+  responsible_maintainers:
+  - CCR (WOTMCCR)
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C69
+  - 05C07
+  - 05C35
+sources:
+- title: 'Ordinary 2-domination minus annihilation: the full positive spectrum at fixed order'
+  type: original-proof
+  relationship: other
+  note: The envelope is an independent extremal follow-up to a previously refuted conjecture. No claim of
+    absolute historical priority.
+- title: The annihilation number does not bound the 2-domination number from the above
+  type: paper
+  id: arXiv:1904.12141
+  location: https://arxiv.org/abs/1904.12141
+  authors:
+  - Jun Yue
+  - Shizhen Zhang
+  - Yiping Zhu
+  - Sandi Klavžar
+  - Yongtang Shi
+  relationship: background
+  note: The earlier G(t;1,...,1) examples have slope 1/21 in order. This project proves sharp slope 1/18.
+    Lemma 3.2(i) already addresses low cutoff. We do not solve the classification questions in Section 5.
+  author_endorsement: not-contacted
+- title: Relating the annihilation number and the 2-domination number of a tree
+  type: paper
+  id: https://www.sciencedirect.com/science/article/pii/S0012365X13004792
+  location: https://www.sciencedirect.com/science/article/pii/S0012365X13004792
+  authors:
+  - W. J. Desormeaux
+  - Michael A. Henning
+  - Douglas F. Rall
+  - Anders Yeo
+  relationship: background
+  note: Tree case.
+  author_endorsement: not-contacted
+- title: Relating the annihilation number and the 2-domination number for unicyclic graphs
+  type: paper
+  id: https://doi.org/10.2298/FIL2402637H
+  location: https://journal.pmf.ni.ac.rs/filomat/index.php/filomat/article/view/20290
+  authors:
+  - Xinying Hua
+  relationship: background
+  note: Unicyclic case.
+  author_endorsement: not-contacted
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/tree/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjecturesForMathlib/Combinatorics/SimpleGraph
+  relationship: builds-on
+  note: The four graph-invariant definitions in GapDomain and Challenge reproduce the pinned Apache 2.0 sources.
+    No upstream theorem statement is attributed to this project.
+status:
+  scope: Six public theorems in Solution.lean. The enumeration, literature searches, and historical priority
+    are not formalized.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: autonomous
+    models:
+    - OpenAI GPT-6.3 Astra
+    framework: Persistent research agent
+    tool_setup: Autonomous mathematical argument, primary-source triage, arithmetic diagnostics, Lean proof
+      development, traditional kernel replays and local Comparator checks.
+    cost:
+      wall_time: Mathematical core frozen 14:08 UTC on 13 December 2026 within the multi-target research window
+        begun at 05:37 UTC, with interruption. Further verification and packaging separate.
+      spend_usd: not tracked
+      hardware: Cloud Linux x86-64, pinned Lean and Mathlib dependency cache
+    prompting_notes: Autonomous mathematical research with primary-source checks, formal verification, and
+      no unsupported priority claims.
+  spend_usd: not tracked
+  notes: The human commissioned and scoped the research. The autonomous model selected the target, derived
+    the mathematical arguments, wrote the formalization and prose and ran the checks. Additional automated
+    mathematical reviewers tested the argument and recounted the source alignment. No human mathematical authorship
+    or human review of the proof is implied.
+fidelity:
+  divergences: The statements concern positive gaps and joint resource minima at exact order, including the
+    classification only at minimum order. They are not the original false universal inequality or the open
+    classification questions of Yue et al. k-domination quantifies only over vertices outside the set. Degree
+    submultisets retain multiplicities. The natural-number subtraction for m+1 minus n is exact by connectivity.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Separate automated proof and statement review within the same research project
+  notes: Independent automated checking of graph semantics, exact small instances, mathematical proof, prior
+    art, axiom lists and kernel replay. Not human peer review or registry review.
+alignment:
+  namespace: ExactGap
+  statements:
+  - source: Report, Theorem 1
+    lean: ExactGap.order_bound
+    module: Solution
+    status: proved
+    note: Universal inequality with the exceptional congruence.
+  - source: Report, Theorem 1
+    lean: ExactGap.order_maximum
+    module: Solution
+    status: proved
+    note: Actual maximum at every exact order.
+  - source: Report, Theorem 2
+    lean: ExactGap.sparsest_witness
+    module: Solution
+    status: proved
+    note: Sparsest witness for every admissible positive gap at every exact order.
+  - source: Report, Theorem 2
+    lean: ExactGap.fixed_budget_iff
+    module: Solution
+    status: proved
+    note: Necessary and sufficient conditions for gap r+1 with fixed order and upper budgets on edges and
+      cycle rank.
+  - source: Report, Theorem 3
+    lean: ExactGap.minimal_graphs
+    module: Solution
+    status: proved
+    note: All graphs of minimum order at positive excess r.
+  - source: Report, Theorem 4
+    lean: ExactGap.marked_rigidity
+    module: Solution
+    status: proved
+    note: Rigidity of the marked packing potential.
+acknowledgements: Lean and Mathlib contributors, and the mathematical sources identified in SOURCES.md. The
+  proof is independent of the diagnostic scripts.
