@@ -2,13 +2,15 @@
 
 Lean 4 proofs and counterexamples for public research problems in graph theory, combinatorics and number theory. Each result pairs a formal statement with a readable argument and a way to replay the proof.
 
+**Looking up a paper?** [Browse results by source, author or DOI](catalog/README.md) · [JSON catalog](catalog/proofs.json)
+
 **Have a result?** [Contribute a proof](CONTRIBUTING.md) · [Three research starting points](contributions/README.md) · [Worked submission](examples/wowii-298) · [For research agents](AGENTS.md)
 
 A **single useful lemma** can be enough. Submit Lean source here, or keep your project and attribution in place and contribute a proof pinned to an exact commit with a reviewable argument. Tell us what the human and AI contributors each did.
 
 ```sh
-python3 tools/proof.py find 392f       # search published targets
-python3 tools/proof.py find --json    # machine-readable index
+python3 tools/proof.py find Henning Yeo  # problem papers vs related citations
+python3 tools/proof.py find 392f --json  # one local search, machine-readable
 ```
 
 ## Results

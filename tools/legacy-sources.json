@@ -1,0 +1,106 @@
+{
+  "EulerBrick-Conjecture-E-Lean436": {
+    "claim": "An Euler brick edge cannot be a prime power or twice a prime power.",
+    "scope": "The three face diagonals must be integral; the body diagonal need not be.",
+    "aliases": ["Euler brick", "Conjecture E", "p^k", "2p^k"],
+    "sources": [
+      {"role": "problem", "title": "Conjecture E: brick edges", "url": "https://github.com/yachi/lean-playground/blob/fa9f1abf44db835b54667120a3c545a7eb2c30e7/LeanPlayground/PerfectCuboid/BrickPrimePower.lean", "ids": ["Conjecture E"], "authors": ["yachi"]},
+      {"role": "related", "title": "Explicit lower bound for a linear form in logarithms, II", "url": "https://doi.org/10.1070/IM2000v064n06ABEH000314", "authors": ["E. M. Matveev"]}
+    ]
+  },
+  "WOWII-392f-31-Lean433": {
+    "lead": "contributions/README.md#a-smaller-witness-for-wow-ii-392f",
+    "claim": "A 31-vertex counterexample and a family with unbounded violations.",
+    "scope": "Minimum degree one. Not a minimum-order certificate or a counterexample at minimum degree two.",
+    "aliases": ["smaller witness", "2-domination", "leaves"],
+    "sources": [
+      {"role": "problem", "title": "Written on the Wall II, Conjecture 392f", "url": "https://github.com/google-deepmind/formal-conjectures/blob/9bc65daced6ad17f08f3fada894af359ce75c38b/FormalConjectures/WrittenOnTheWallII/GraphConjecture392f.lean", "ids": ["WOW II #392f"], "authors": ["Graffiti.pc"]},
+      {"role": "related", "title": "Restricted result: minimum degree at least two", "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000003", "ids": ["PALOMAR-2026-12-12-000003"]}
+    ]
+  },
+  "WOWII-402-Global-Lean433": {
+    "claim": "Maximum violation floor((n−12)/2) for every n ≥ 29.",
+    "scope": "Connected simple graphs. Earlier counterexamples exist; the target here is the exact extremum.",
+    "aliases": ["extremal graph", "2-domination", "total domination"],
+    "sources": [
+      {"role": "problem", "title": "Written on the Wall II, Conjecture 402", "url": "https://github.com/google-deepmind/formal-conjectures/blob/9bc65daced6ad17f08f3fada894af359ce75c38b/FormalConjectures/WrittenOnTheWallII/GraphConjecture402.lean", "ids": ["WOW II #402"], "authors": ["Graffiti.pc"]},
+      {"role": "related", "title": "Graffiti Verification, §7ba", "url": "https://gitlab.com/ai-village-agents/village/graffiti-verification/-/blob/8bd9f691fd56a2ba070ba3a2cb3b6c8750ad6d71/README.md#L7971", "authors": ["AI Village"]}
+    ]
+  },
+  "Eisenstein-Order-Lean433": {
+    "claim": "The specified Eisenstein family point has infinite order.",
+    "scope": "Settles the family-point subquestion, not the existence of an A₃ perfect box.",
+    "aliases": ["Eisenstein brick", "elliptic curve", "infinite order"],
+    "sources": [
+      {"role": "problem", "title": "Lean Playground, Eisenstein family point", "url": "https://github.com/yachi/lean-playground/blob/fa9f1abf44db835b54667120a3c545a7eb2c30e7/README.md#L732", "ids": ["#13"], "authors": ["yachi"]}
+    ]
+  },
+  "TwoRoot-Fresh-Lean433": {
+    "claim": "Classifies the two-root case for a completely split polynomial edge.",
+    "scope": "Only the final two-root question. Geometric and base-field roots need not coincide.",
+    "aliases": ["polynomial cuboids", "characteristic two", "split edge"],
+    "sources": [
+      {"role": "problem", "title": "Lean Playground, last question on two roots", "url": "https://github.com/yachi/lean-playground/blob/fa9f1abf44db835b54667120a3c545a7eb2c30e7/README.md#L734", "ids": ["#15"], "authors": ["yachi"]}
+    ]
+  },
+  "Cuboid-ThreeFifths-14396-Lean433": {
+    "claim": "Prime-power bounds for normalized edges of a primitive perfect cuboid.",
+    "scope": "Necessary conditions only. This does not decide whether a perfect cuboid exists.",
+    "aliases": ["integer perfect cuboid", "three fifths", "3/5", "prime power"],
+    "sources": [
+      {"role": "problem", "title": "Perfect cuboid existence and definitions", "url": "https://github.com/google-deepmind/formal-conjectures/blob/9bc65daced6ad17f08f3fada894af359ce75c38b/FormalConjectures/Wikipedia/EulerBrick.lean", "ids": ["IsPerfectCuboid"]},
+      {"role": "related", "title": "Earlier bound for primes dividing normalized edges", "url": "https://doi.org/10.5281/zenodo.24702719", "authors": ["Yi Yu"]}
+    ]
+  },
+  "WOWII-434de-418b-Lean4331": {
+    "claim": "Independent Lean proofs and extensions of three independent-domination bounds.",
+    "scope": "Written arguments predate this release. No claim to the first proofs.",
+    "aliases": ["independent domination", "path cover"],
+    "sources": [
+      {"role": "problem", "title": "Written on the Wall II, Conjecture 418b", "url": "https://github.com/google-deepmind/formal-conjectures/blob/9bc65daced6ad17f08f3fada894af359ce75c38b/FormalConjectures/WrittenOnTheWallII/GraphConjecture418b.lean", "ids": ["WOW II #418b"], "authors": ["Graffiti.pc"]},
+      {"role": "problem", "title": "Written on the Wall II, Conjecture 434d", "url": "https://github.com/google-deepmind/formal-conjectures/blob/9bc65daced6ad17f08f3fada894af359ce75c38b/FormalConjectures/WrittenOnTheWallII/GraphConjecture434d.lean", "ids": ["WOW II #434d"], "authors": ["Graffiti.pc"]},
+      {"role": "problem", "title": "Written on the Wall II, Conjecture 434e", "url": "https://github.com/google-deepmind/formal-conjectures/blob/9bc65daced6ad17f08f3fada894af359ce75c38b/FormalConjectures/WrittenOnTheWallII/GraphConjecture434e.lean", "ids": ["WOW II #434e"], "authors": ["Graffiti.pc"]},
+      {"role": "related", "title": "Earlier arguments for #434d and #434e", "url": "https://doi.org/10.5281/zenodo.24670206", "authors": ["Zixuan He"]},
+      {"role": "related", "title": "Earlier proof sketch for #418b", "url": "https://gist.github.com/siddhantdubey/22f22a7a23db5174ee59e32eaa8724aa", "authors": ["siddhantdubey"]}
+    ]
+  },
+  "LinearThreshold": {
+    "lead": "contributions/README.md#a-better-bound-for-linear-hypergraphs",
+    "claim": "Regular, resolvable linear counterexamples to (k+1)τ ≤ n+m for every k ≥ 33.",
+    "scope": "Upper bound 33 for the first failing uniformity, not its exact value.",
+    "aliases": ["linear uniform hypergraphs", "least failing k", "transversal bound", "resolvable"],
+    "sources": [
+      {"role": "problem", "title": "Transversals in Uniform Linear Hypergraphs", "url": "https://arxiv.org/pdf/1802.01825#page=7", "ids": ["arXiv:1802.01825", "Problem 1"], "authors": ["Michael A. Henning", "Anders Yeo"]},
+      {"role": "related", "title": "Lower bounds on Tuza constants for transversals in linear uniform hypergraphs", "url": "https://www.sciencedirect.com/science/article/pii/S0166218X21002651", "ids": ["https://doi.org/10.1016/j.dam.2021.07.004"], "authors": ["Michael A. Henning", "Anders Yeo"]},
+      {"role": "related", "title": "Transversals in regular uniform hypergraphs", "url": "https://findresearcher.sdu.dk/ws/portalfiles/portal/263877160/jgt.23051.pdf#page=11", "ids": ["https://doi.org/10.1002/jgt.23051"], "authors": ["Michael A. Henning", "Anders Yeo"]},
+      {"role": "related", "title": "Asymptotic enumeration of sparse uniform linear hypergraphs with given degrees", "url": "https://arxiv.org/abs/1409.1314", "ids": ["arXiv:1409.1314"], "authors": ["Vladimir Blinovsky", "Catherine Greenhill"]},
+      {"role": "related", "title": "Asymptotic enumeration of linear hypergraphs with given number of vertices and edges", "url": "https://arxiv.org/abs/1908.06333", "ids": ["arXiv:1908.06333"], "authors": ["Brendan D. McKay", "Fang Tian"]}
+    ]
+  },
+  "SharpAll": {
+    "lead": "contributions/README.md#a-verified-recognizer-for-sharp-graphs",
+    "claim": "Classifies the connected simple graphs attaining γₜ = a + 1, including cacti and exceptional theta graphs.",
+    "scope": "Nontrivial graphs. The illustrative C++ recognizer and its time bound are not verified Lean extraction.",
+    "aliases": ["sharp graphs", "sharpness", "equality classification", "theta graphs", "quasi-trees", "cactus", "tree certificate", "recognition algorithm", "recognizer"],
+    "sources": [
+      {"role": "problem", "title": "Relating the total domination number and the annihilation number of cactus graphs and block graphs", "url": "https://amc-journal.eu/index.php/amc/article/download/1378/1284#page=19", "ids": ["https://doi.org/10.26493/1855-3974.1378.11d", "Problem 5.1"], "authors": ["Csilla Bujtás", "Marko Jakovac"]},
+      {"role": "problem", "title": "Relating the total domination number and the annihilation number for quasi-trees and some composite graphs", "url": "https://arxiv.org/html/2111.03298v2#S1", "ids": ["https://doi.org/10.1016/j.disc.2022.112965", "arXiv:2111.03298v2", "Question after Theorem 1.2"], "authors": ["Hongbo Hua", "Xinying Hua", "Sandi Klavžar", "Kexiang Xu"]},
+      {"role": "related", "title": "The annihilation number and the total domination number of a tree-like graph", "url": "https://doi.org/10.1016/j.amc.2020.125240"},
+      {"role": "related", "title": "Relating the annihilation number and the total domination number of a tree", "url": "https://doi.org/10.1016/j.dam.2012.09.006", "authors": ["Wyatt J. Desormeaux", "Teresa W. Haynes", "Michael A. Henning"]},
+      {"role": "related", "title": "Settling the total domination-annihilation conjecture for graphs with minimum degree two", "url": "https://arxiv.org/abs/2609.10795v2", "ids": ["arXiv:2609.10795v2"], "authors": ["Marko Jakovac"]},
+      {"role": "related", "title": "Total Domination in Graphs", "url": "https://doi.org/10.1007/978-1-4614-6525-6", "authors": ["Michael A. Henning", "Anders Yeo"]}
+    ]
+  },
+  "WOWII298": {
+    "claim": "Total domination is at most annihilation plus one; a four-cycle removes the one.",
+    "scope": "Connected simple graphs with leaves allowed. Chords are allowed. This is the inequality, not the equality classification.",
+    "aliases": ["total domination", "annihilation number", "four-cycle", "Graffiti.pc"],
+    "sources": [
+      {"role": "problem", "title": "Written on the Wall II, Conjecture 298", "url": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=174", "ids": ["WOW II #298"]},
+      {"role": "problem", "title": "Formal Conjectures: exact Lean statement", "url": "https://github.com/google-deepmind/formal-conjectures/blob/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjectures/WrittenOnTheWallII/GraphConjecture298.lean", "ids": ["GraphConjecture298"]},
+      {"role": "related", "title": "Settling the total domination-annihilation conjecture for graphs with minimum degree two", "url": "https://arxiv.org/abs/2609.10795v2", "ids": ["arXiv:2609.10795v2"], "authors": ["Marko Jakovac"]},
+      {"role": "related", "title": "Relating the total domination number and the annihilation number of cactus graphs and block graphs", "url": "https://doi.org/10.26493/1855-3974.1378.11d", "authors": ["Csilla Bujtás", "Marko Jakovac"]},
+      {"role": "related", "title": "Total Domination in Graphs", "url": "https://doi.org/10.1007/978-1-4614-6525-6", "authors": ["Michael A. Henning", "Anders Yeo"]}
+    ]
+  }
+}

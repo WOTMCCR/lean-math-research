@@ -165,5 +165,73 @@ class IntakeTest(unittest.TestCase):
         self.assertIn("permitted axioms", bad.stderr)
 
 
+class DiscoveryTest(unittest.TestCase):
+    def hits(self, query):
+        return {row["problem"]: row["match"]["role"] for row in proof.search(proof.ROOT, query)
+                if row["path"].startswith("releases/2026-12-13-batch1/")}
+
+    def test_source_topic_and_prior_work_are_distinct(self):
+        for term in ("linear uniform hypergraphs", "arXiv:1802.01825", "https://arxiv.org/abs/1802.01825"):
+            self.assertEqual(self.hits(term), {"LinearThreshold": "problem"})
+        for term in ("Henning Yeo", "YEO & HENNING", "Henning–Yeo"):
+            self.assertEqual(self.hits(term), {"LinearThreshold": "problem", "SharpAll": "related",
+                                               "WOWII298": "related"})
+        for term in ("Tuza", "10.1016/j.dam.2021.07.004", "https://doi.org/10.1016/j.dam.2021.07.004"):
+            self.assertEqual(self.hits(term), {"LinearThreshold": "related"})
+        self.assertEqual(self.hits("Bujtas Jakovac"), {"SharpAll": "problem", "WOWII298": "related"})
+        self.assertEqual(self.hits("sharp graphs"), {"SharpAll": "topic"})
+
+    def test_negatives_and_cross_paper_matches(self):
+        for term in ("Tuza triangle packing", "Tuza Blinovsky", "10.1016/j.dam.2021.07.0049",
+                     "10.1016/j.dam.2021.004.07", "Marie Curie", "arXiv:1802.01826", "!!!"):
+            with self.subTest(term=term):
+                self.assertEqual(self.hits(term), {})
+
+    def test_unquoted_cli_and_scope(self):
+        cmd = [sys.executable, "-I", "-B", str(proof.ROOT / "tools/proof.py"), "find", "Henning", "Yeo", "--json"]
+        hits = json.loads(subprocess.check_output(cmd))
+        match = next(row for row in hits if row["problem"] == "LinearThreshold")
+        self.assertIn("not its exact value", match["scope"])
+        self.assertIn("arXiv:1802.01825", match["match"]["ids"])
+
+    def test_new_batch_and_stale_outputs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name, value in (("snapshot/PACKAGES.json", "[]"), ("tools/legacy-sources.json", "{}"),
+                                ("contributions/README.md", "Test only")):
+                (root / name).parent.mkdir()
+                (root / name).write_text(value)
+            batch = root / "releases/mock"
+            project = batch / "TestProject"
+            project.mkdir(parents=True)
+            (project / "README.md").write_text("# Test only")
+            (project / "comparator.json").write_text('{"theorem_names":["Test.bound"]}')
+            (project / "lean-toolchain").write_text("leanprover/lean4:v4.35.0-rc2")
+            manifest = batch / "proof-release.json"
+            item = dict(project=project.name, claim="Fixture only", scope="Upper bound only",
+                        source_url="https://example.org/problem")
+            for enrich in (False, True):
+                if enrich:
+                    item.update(source_title="Fixture question", source_ids=["Case 147"],
+                                source_authors=["Sample Author"], aliases=["Mock estimate"],
+                                related=[dict(title="Earlier work", url="https://example.org/earlier")])
+                manifest.write_text(json.dumps(dict(schema=1, projects=[item])))
+                self.assertEqual(proof.generate(root), 1)
+                proof.generate(root, check=True)
+                records = json.loads((root / "catalog/proofs.json").read_text())["records"]
+                self.assertEqual(records, proof.search(root, ""))
+                self.assertIn(item["scope"], (root / "catalog/README.md").read_text())
+            self.assertEqual(proof.search(root, "Earlier work")[0]["match"]["role"], "related")
+            self.assertEqual(proof.search(root, "Case 147")[0]["match"]["role"], "problem")
+            for name in ("proofs.json", "README.md"):
+                (root / "catalog" / name).write_text("hand-edited")
+                with self.assertRaisesRegex(ValueError, "stale"):
+                    proof.generate(root, check=True)
+                proof.generate(root)
+            manifest.write_text(json.dumps(dict(schema=1, projects=[item, item])))
+            with self.assertRaisesRegex(ValueError, "duplicate"):
+                proof.generate(root)
+
+
 if __name__ == "__main__":
     unittest.main()

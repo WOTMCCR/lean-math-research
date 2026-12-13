@@ -4,8 +4,9 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 KINDS = ("proof", "counterexample", "extension", "partial", "formalization", "correction")
@@ -168,29 +169,154 @@ def entries(root):
         yield {"path": f"contributions/{folder.name}", **record}
 
 
+def release_notes(folder):
+    ledger = folder / "proof-release.json"
+    if not ledger.is_file():
+        return {}
+    manifest = read_json(text(ledger))
+    require(manifest.get("schema") == 1 and isinstance(manifest.get("projects"), list),
+            f"{folder.name}: expected proof-release.json schema 1")
+    notes = {}
+    for item in manifest["projects"]:
+        name = item["project"]
+        require(Path(name).name == name and name not in {"", ".", ".."} and name not in notes
+                and (folder / name / "comparator.json").is_file(), "missing or duplicate release project")
+        source = dict(role="problem", title=item.get("source_title") or name, url=item["source_url"],
+                      authors=item.get("source_authors", []), ids=item.get("source_ids", []))
+        related = [dict(ref, role="related") for ref in item.get("related", [])]
+        notes[name] = dict(claim=item["claim"], scope=item["scope"], aliases=item.get("aliases", []),
+                           sources=[source, *related])
+    return notes
+
+
 def catalog(root):
+    legacy = read_json(text(root / "tools/legacy-sources.json"))
     for p in json.loads(text(root / "snapshot/PACKAGES.json")):
-        path = "snapshot/sources/" + p["name"].removesuffix(".zip")
+        name = p["name"].removesuffix(".zip")
+        path = "snapshot/sources/" + name
         yield dict(path=path, problem=p["short"], title=text(root / path / "README.md").splitlines()[0].lstrip("# "),
-                   theorems=p["main"].split(" / "), toolchain="leanprover/lean4:v" + p["v"])
-    for meta in sorted((root / "releases").glob("*/*/comparator.json")):
-        project = meta.parent
-        yield dict(path=project.relative_to(root).as_posix(), problem=project.name,
-                   title=text(project / "README.md").splitlines()[0].lstrip("# "),
-                   theorems=read_json(text(meta))["theorem_names"],
-                   toolchain=text(project / "lean-toolchain").strip())
+                   theorems=p["main"].split(" / "), toolchain="leanprover/lean4:v" + p["v"], **legacy[name])
+    for batch in sorted((root / "releases").iterdir()):
+        if not batch.is_dir():
+            continue
+        notes = release_notes(batch)
+        for meta in sorted(batch.glob("*/comparator.json")):
+            project = meta.parent
+            info = notes.get(project.name)
+            if info is None and batch.name == "2026-12-13-batch1":
+                info = legacy.get(project.name)
+            require(info is not None, f"add {project.name} to {batch.name}/proof-release.json")
+            yield dict(path=project.relative_to(root).as_posix(), problem=project.name,
+                       title=text(project / "README.md").splitlines()[0].lstrip("# "),
+                       theorems=read_json(text(meta))["theorem_names"],
+                       toolchain=text(project / "lean-toolchain").strip(), **info)
     for row in entries(root):
         row["theorems"] = [row.pop("theorem")]
-        yield row
+        source = dict(role="problem", title=row["problem"], url=row["source"])
+        yield dict(row, claim=row["title"], scope=f"{row['kind']}: see the contributor's statement and scope.",
+                   aliases=[], sources=[source])
+
+
+def terms(*values):
+    phrase = unicodedata.normalize("NFKD", " ".join(values).casefold())
+    phrase = "".join(c for c in phrase if not unicodedata.combining(c))
+    phrase = re.sub(r"https?://(?:(?:dx\.)?doi\.org/|arxiv\.org/(?:pdf|abs|html)/)|\b(?:doi|arxiv):", "", phrase)
+    phrase = re.sub(r"\bwow\s*ii\b", "wowii", phrase)
+    phrase = re.sub(r"\b(hypergraph|graph)s\b", r"\1", phrase)
+    phrase = re.sub(r"(\d{4}\.\d{4,5})(v\d+)\b", r"\1 \2", phrase)
+    words = set(re.findall(r"[^\W_]+", phrase)) - {"of", "the", "and", "in", "for", "on"}
+    # Keep whole identifiers as well: a different DOI with the same words is not a match.
+    words.update(x.rstrip(".,;") for x in re.findall(r"\b10\.\d{4,9}/[\w./-]+", phrase))
+    return words
 
 
 def search(root, query):
-    def normalize(value):
-        return re.sub(r"[\W_]", "", value.casefold())
+    rows = list(catalog(root))
+    if not query.strip():
+        return rows
+    wanted = terms(query)
+    if not wanted:
+        return []
+    hits = {"problem": [], "topic": [], "related": []}
+    for row in rows:
+        topic = terms(row["path"], row["title"], row["problem"], row["claim"], *row["aliases"],
+                      *row["theorems"], row["toolchain"])
+        candidates = {}
+        if wanted <= topic:
+            candidates["topic"] = {"role": "topic"}
+        for source in row["sources"]:
+            citation = terms(source["title"], source["url"], *source.get("ids", []), *source.get("authors", []))
+            # Never assemble a purported paper match across two different references.
+            if wanted <= citation:
+                candidates.setdefault(source["role"], source)
+            elif wanted <= citation | topic:
+                role = "related" if source["role"] == "related" else "topic"
+                candidates.setdefault(role, {"role": role, "title": source["title"], "url": source["url"]})
+        for role in hits:
+            if role in candidates:
+                hits[role].append(dict(row, match=candidates[role]))
+                break
+    return [row for group in hits.values() for row in group]
 
-    needle = normalize(query)
-    return [row for row in catalog(root)
-            if any(needle in normalize(str(value)) for value in row.values())]
+
+def markdown(value):
+    return re.sub(r"([\\`*_\[\]<>|])", r"\\\1", " ".join(value.split()))
+
+
+def render(rows):
+    lines = ["# Lean proof catalog", "",
+             "[Machine-readable records](proofs.json) · [Contribute](../CONTRIBUTING.md) · "
+             "[Research leads](../contributions/README.md)", "",
+             "Search this page by author, problem, DOI or theorem. **Problem** identifies a source question; "
+             "**related** identifies background, not a duplicate. Check the exact statement and limits. "
+             "Neither a match nor a miss establishes novelty.", "",
+             "Links to results are relative to this checkout. A staged copy is not a public release or external registration.",
+             "", "<!-- Generated by python3 tools/proof.py catalog. Do not edit by hand. -->"]
+    for row in rows:
+        path = quote(row["path"])
+        lines += ["", f"## [{markdown(row['problem'])}](../{path}/)", "", markdown(row["claim"]), "",
+                  "**Scope:** " + markdown(row["scope"]), ""]
+        for ref in row["sources"]:
+            for field in (ref.get("authors", []), ref.get("ids", []), row["aliases"]):
+                require(isinstance(field, list) and all(isinstance(v, str) and v.strip() for v in field),
+                        "authors, ids and aliases must be string arrays")
+            require(all(isinstance(ref.get(k), str) and ref[k].strip() for k in ("title", "url")),
+                    "each reference needs a title and URL")
+            url = urlsplit(ref["url"])
+            require(url.scheme == "https" and url.hostname and "@" not in url.netloc,
+                    "expected public HTTPS reference")
+            link = quote(ref["url"], safe=":/?#=&%+,-._~")
+            detail = [*ref.get("authors", []), *ref.get("ids", [])]
+            if url.hostname == "doi.org":
+                detail.append(url.path.lstrip("/"))
+            suffix = " · " + markdown(" · ".join(detail)) if detail else ""
+            lines.append(f"- **{ref['role'].capitalize()}:** [{markdown(ref['title'])}]({link}){suffix}")
+        lines += ["", "**Lean:** " + markdown(" · ".join(row["theorems"]))]
+        if row["aliases"]:
+            lines += ["", "**Keywords:** " + markdown(" · ".join(row["aliases"]))]
+        if row.get("lead"):
+            lines += ["", f"[Research lead](../{row['lead']})"]
+    return "\n".join(lines) + "\n"
+
+
+def generate(root, check=False):
+    rows = list(catalog(root))
+    data = dict(schema=1, notice="Checkout index only. Matches do not establish novelty, duplication or registration.",
+                records=rows)
+    outputs = {"README.md": render(rows),
+               "proofs.json": json.dumps(data, ensure_ascii=False, indent=2) + "\n"}
+    folder = root / "catalog"
+    require(not folder.is_symlink(), "unsafe catalog directory")
+    for name, data in outputs.items():
+        file = folder / name
+        require(not file.is_symlink(), "unsafe catalog output")
+        if check:
+            require(file.is_file() and file.read_bytes() == data.encode(),
+                    f"catalog/{name} stale; run python3 tools/proof.py catalog")
+        else:
+            folder.mkdir(exist_ok=True)
+            file.write_bytes(data.encode())
+    return len(rows)
 
 
 def main():
@@ -200,22 +326,36 @@ def main():
     start.add_argument("id")
     start.add_argument("--project", type=Path, help="read lean-toolchain and first Comparator target")
     find = commands.add_parser("find", help="search archive, release and contribution metadata")
-    find.add_argument("query", nargs="?", default="")
+    find.add_argument("query", nargs="*")
     find.add_argument("--json", action="store_true")
+    export = commands.add_parser("catalog", help="refresh the GitHub and JSON catalogs")
+    export.add_argument("--check", action="store_true", help="fail if either generated file is stale")
     check = commands.add_parser("check", help="check structure only, not proof validity")
     check.add_argument("--incoming", type=Path, default=ROOT, help="candidate checkout (only contributions/ is read)")
     args = parser.parse_args()
     if args.command == "new":
         new(ROOT, args.id, args.project)
+    elif args.command == "catalog":
+        count = generate(ROOT, args.check)
+        print(f"Catalog {'checked' if args.check else 'generated'}: {count} records")
     elif args.command == "find":
-        results = search(ROOT, args.query)
+        results = search(ROOT, " ".join(args.query))
         if args.json:
             print(json.dumps(results, indent=2, ensure_ascii=False))
         elif not results:
             print("No local metadata match. This does not establish novelty.")
         else:
             for r in results:
-                print(f"{r['problem']}  {r['title']}\n  {' / '.join(r['theorems'])}\n  {r['path']}/")
+                match = r.get("match")
+                tag = f"[{match['role']}] " if match else ""
+                print(f"{tag}{r['problem']}: {r['claim']}\n  Scope: {r['scope']}")
+                if match and "url" in match:
+                    print(f"  Matched: {match['title']} · {match['url']}")
+                print(f"  {' / '.join(r['theorems'])}\n  {r['path']}/")
+                if r.get("lead"):
+                    print(f"  Research lead: {r['lead']}")
+            if args.query:
+                print("Search relevance only. Compare statements before inferring duplication.")
     else:
         check_folder(ROOT / "examples/wowii-298")
         count = sum(1 for _ in entries(args.incoming))
