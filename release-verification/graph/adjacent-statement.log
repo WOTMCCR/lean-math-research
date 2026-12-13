@@ -1,0 +1,3 @@
+PASS: pinned #392e proposition text, with original hypotheses, universally closed at Type 0 and negated.
+0890c523cc31c35916e8ef6ceff0f8ba3dbdc49979f4f40de5d135b7f3a66fd9 GraphConjecture392e.lean
+44ffe327efe8f46ddb0445db784b86436e10b5eb6aea34898566f931658e6263 Adjacent392e.lean

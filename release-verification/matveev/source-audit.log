@@ -1,0 +1,4 @@
+PASS: 252 Git blob identities from the fetched dependency at 4ecdc9f1dc6bac40a7f61ca41f620b176704e550.
+Matveev/Statement.lean SHA-256 ca35444af5c17a4be597bd6d0256ccccaca568e8b4b2ac3ae2d47bb34ae172ca
+matveev_real declaration: verified explicit number-field, height, coefficient and nontriviality hypotheses.
+This is source provenance, not a new Lean replay.

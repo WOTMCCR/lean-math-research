@@ -1,6 +1,6 @@
 # Contribution and priority assessment
 
-Assessment date: 2026-12-13 UTC. I distinguish mathematical scope, evidence of novelty, and machine verification. This is a scoped check of cited primary sources, not an exhaustive priority investigation.
+Assessment by the AI research and verification team for CCR, 2026-12-13 UTC. Mathematical scope, novelty, and machine verification are assessed separately. This is a scoped source check, not an exhaustive priority investigation.
 
 ## 1. Euler brick Conjecture E — strongest standalone theorem
 
@@ -10,7 +10,7 @@ The released Lean proof closes the exact reduction using finitely many certifica
 
 ## 2. WOW II #392f — easiest result for an independent reviewer to check
 
-The [original statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/WrittenOnTheWallII/GraphConjecture392f/) permits leaves. The [Palomar entry PALOMAR-2026-12-12-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000003) and [PR #10255](https://github.com/google-deepmind/formal-conjectures/pull/10255) prove the result with minimum degree at least 2; our witness has minimum degree 1. For the unrestricted statement the values are 17 > 14 + 0 + 2, and the family has gap k−2. No earlier exact refutation was located in the sources checked. Neither minimum witness size nor first-ever refutation is asserted.
+The [original statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/WrittenOnTheWallII/GraphConjecture392f/) permits leaves. The [Palomar entry PALOMAR-2026-12-12-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000003) and [PR #10255](https://github.com/google-deepmind/formal-conjectures/pull/10255) prove the result with minimum degree at least 2; our witness has minimum degree 1. For the unrestricted statement the values are 17 > 14 + 0 + 2, and the family has gap k−2. The same construction also refutes #392e because both terms count exactly the two leaves. The [WOW II register](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/comments.json) records Yuval Dobzinski’s earlier #392e submission. Its graph is not linked in the public record, so it is unknown whether it also refutes #392f. No claim of priority or minimum witness size is made.
 
 ## 3. WOW II #402 — strongest extremal graph-theory result, not a first disproof
 
@@ -18,6 +18,6 @@ The [original statement](https://google-deepmind.github.io/formal-conjectures/sr
 
 ## Record and next review
 
-This public archive records the content and its attribution; the date of public upload is not the date Lean first accepted it privately or a registration of mathematical priority. To cite it, use the repository owner, exact commit, and the result-specific file. No external submissions, issues, or PRs are part of this release.
+This public archive records the content and its attribution; the date of public upload is not the date Lean first accepted it privately or a registration of mathematical priority. To cite it, use the repository owner, exact commit, and the result-specific file. No submission to another project, registry, or journal is part of this release. See the [verification addendum](release-verification/README.md) for reproducibility checks and remaining limits.
 
 For future external review: the [original WOW II register](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) is the natural place for a short #392f witness. [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/CONTRIBUTING.md) indexes statements and generally links long research proofs through [Palomar](https://palomar-registry.org/how-to-submit). A public repository is not a substitute for human review of the statement or prior work.

@@ -1,0 +1,12 @@
+PASS: 665 odd x=3..1331; residue classes checked: 916
+t distribution: [(1, 596), (2, 14), (3, 22), (4, 8), (5, 6), (6, 3), (7, 10), (8, 1), (10, 3), (17, 1), (21, 1)]
+largest q: 2403263
+largest e: 1201631
+floor(1333^8/226800): 43953973812086865452
+constant check: 1.4*30^6*3^5 = 248005800000
+VERBATIM def IsEulerBrick Foundation
+VERBATIM def IsPerfectCuboid Foundation
+VERBATIM structure IsEulerBrick Source
+VERBATIM def BrickEq BrickReduction
+NEGATION theorem conjecture_E {p : ℕ} (hp : p.Prime) : ¬ ∃ k b c, IsEulerBrick (p ^ k) b c
+NEGATION theorem no_equation {p : ℕ} (hp : p.Prime) : ¬ ∃ m s, 0 < m ∧ 0 < s ∧ BrickEq p m s

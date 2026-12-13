@@ -1,0 +1,13 @@
+Sun Dec 13 00:33:07 UTC 2026
+PASS: 43 source identities checked against the sealed aggregate; 141 axiom listings.
+Aggregate SHA256: 5c125a75dd7870f419fd9f066edfbc5d39d346c7fb6b68e6ccefd2a9d814d904
+Embedded ZIP SHA256: 163bab0014d15433264388590207a87f580e9d1fba14ff04e7297fd30f26f85f
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+0218d2bf4272f6e3247e52f36517b46aabfb95d31593744a2c1ace6ebb0bb96b  FinalClaims.lean
+'final_claims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.Comparison.beyond_two_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.Comparison.improved_concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sun Dec 13 00:33:09 UTC 2026
+replaying FinalClaims with --fresh
+PASS: leanchecker --fresh FinalClaims (all 43 source modules and external dependencies).
+Sun Dec 13 00:36:09 UTC 2026

@@ -1,0 +1,44 @@
+Compiled 32 published modules with warnings as errors; following lines are selected from the run.
+PASS Graph402 267c3d0724e870115e1dd8b45780995e2d4a2a509aff24ef4e867c5514287e37
+PASS Direct402 35c5e36b1494520ecd94f1b307ae0cc18088c8f4b1376be97f5f25f6046b30f6
+PASS Envelope402 47a127e5f48ce9a7e1c3fcd5a359c2ce51acb098121b6b3486b5a9892310244b
+PASS: source pins and exact negation after opening binders at Type 0.
+PASS: independent exhaustive subset checks.
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Proof: Graph402
+Proof: Cheap402
+Proof: Square402
+Proof: SquareExact402
+Proof: TwoSided402
+Proof: Cutoff402
+Proof: Booster402
+Proof: Near402
+Proof: BoosterExact402
+Proof: Strict402
+Proof: Pressure402
+Proof: Peaks402
+Proof: Plus402
+Proof: Local402
+Proof: Budget402
+Proof: Edge402
+Proof: Triad402
+Proof: TriadLayers402
+Proof: TriadCost402
+Proof: TriadLower402
+Proof: Packing402
+Proof: Optimal402
+Proof: Stop402
+Proof: Axis402
+Proof: Count402
+Proof: Large402
+Proof: Small402
+Proof: Image402
+Proof: Spare402
+Proof: Total402
+Proof: Even402
+Proof: Absolute402
+'Global402.exact_with_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.exact_with_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. #402 original invariants and complete extremal module with fresh kernel replay.

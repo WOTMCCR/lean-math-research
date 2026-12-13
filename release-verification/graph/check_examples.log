@@ -1,0 +1,3 @@
+PASS #392f/#392e witness: 31 vertices, 44 edges; 17 > 14+0+2
+PASS #402: exhaustive 11-vertex witness (gamma_2, RHS)=(5,4); 47-vertex comparison 10 vs 17
+PASS Euler-brick example boundaries (not a substitute for the universal Lean proof)
