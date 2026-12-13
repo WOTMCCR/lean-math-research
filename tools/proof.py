@@ -189,7 +189,7 @@ def release_notes(folder):
     return notes
 
 
-def catalog(root):
+def base_catalog(root):
     legacy = read_json(text(root / "tools/legacy-sources.json"))
     for p in json.loads(text(root / "snapshot/PACKAGES.json")):
         name = p["name"].removesuffix(".zip")
@@ -217,23 +217,91 @@ def catalog(root):
                    aliases=[], sources=[source])
 
 
+def catalog(root):
+    # Bind annotations to one package AND citation, without editing the archived release records.
+    rows = {r["path"]: r for r in base_catalog(root)}
+    for batch, groups in read_json(text(root / "tools/questions.json")).items():
+        for group in groups:
+            binding = group["source"]
+            extra = {k: v for k, v in group.items() if k not in ("source", "projects")}
+            for project in group["projects"]:
+                row = rows.get(f"releases/{batch}/{project}")
+                require(row is not None, f"unknown question project: {batch}/{project}")
+                if isinstance(binding, dict):
+                    row["sources"].append(dict(binding, role="problem"))
+                key = binding["ids"][0] if isinstance(binding, dict) else binding
+                refs = [ref for ref in row["sources"]
+                        if ref["role"] == "problem" and key in ref.get("ids", [])]
+                require(len(refs) == 1 and not refs[0].keys() & extra.keys(),
+                        f"{project}: expected a unique unannotated source for {key}")
+                seen = set()
+                for part in extra.get("questions", [extra]):
+                    pair = part.get("question"), part.get("clause")
+                    require(pair not in seen and part.get("note") and part.get("relationship") in
+                            {"criterion", "exact", "obstruction", "extension", "corollary"},
+                            f"{project}: duplicate or incomplete question")
+                    seen.add(pair)
+                    require("theorem" not in part or part["theorem"] in row["theorems"],
+                            f"{project}: unknown question theorem")
+                ref = refs[0]
+                ref.update(extra)
+                ref["ids"] = [v for v in ref["ids"] if not v.startswith(("Problem ", "Problems "))]
+    yield from rows.values()
+
+
 def terms(*values):
     phrase = unicodedata.normalize("NFKD", " ".join(values).casefold())
     phrase = "".join(c for c in phrase if not unicodedata.combining(c))
     phrase = re.sub(r"https?://(?:(?:dx\.)?doi\.org/|arxiv\.org/(?:pdf|abs|html)/)|\b(?:doi|arxiv):", "", phrase)
-    phrase = re.sub(r"\bwow\s*ii\b", "wowii", phrase)
+    phrase = re.sub(r"\bwow\s*ii(?:\b|(?=\d))", "wowii ", phrase)
     phrase = re.sub(r"\b(hypergraph|graph)s\b", r"\1", phrase)
     phrase = re.sub(r"(\d{4}\.\d{4,5})(v\d+)\b", r"\1 \2", phrase)
     words = set(re.findall(r"[^\W_]+", phrase)) - {"of", "the", "and", "in", "for", "on"}
     # Keep whole identifiers as well: a different DOI with the same words is not a match.
+    words.update(re.findall(r"\b\d{4}\.\d{4,5}\b", phrase))
     words.update(x.rstrip(".,;") for x in re.findall(r"\b10\.\d{4,9}/[\w./-]+", phrase))
     return words
+
+
+def citation_terms(ref):
+    return terms(ref["title"], ref["url"], *ref.get("ids", []), *ref.get("authors", []))
+
+
+def numbered(rows, query):
+    # Match a decimal question as a unit, never as separate digits or across papers.
+    # An unknown reference returns [], not a fallback to a bag-of-words match.
+    number = re.search(r"(?<![\w./])\d{1,3}\.\d{1,3}(?!\w|\.\w|/)", query)
+    if not number or re.search(r"\b(?:theorem|lemma)\s*$", query[:number.start()], re.I):
+        return None
+    rest = query[:number.start()] + " " + query[number.end():]
+    rest = re.sub(r"\b(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?(?:#(?:page=|s)\d+)?\b", r"\1", rest, flags=re.I)
+    words = terms(rest) - {"doi", "arxiv", "problem", "problems", "question", "questions", "et", "al", "clause"}
+    general = {"general", "following", "after"}
+    clause = "general" if words & general else None
+    words -= general | {"sentence"}
+    if "cacti" in words:
+        words = words - {"cacti"} | {"cactus"}
+    scope = words & {"cactus", "block"}
+    matches = []
+    for row in rows:
+        for ref in row["sources"]:
+            for part in ref.get("questions", []):
+                if part["question"] != number[0] or part.get("clause") != clause:
+                    continue
+                citation = citation_terms(ref)
+                if words - scope - {"graph"} <= citation and scope <= terms(part["note"]):
+                    source = {k: v for k, v in ref.items() if k != "questions"}
+                    matches.append(dict(row, match={**source, **part}))
+    return matches
 
 
 def search(root, query):
     rows = list(catalog(root))
     if not query.strip():
         return rows
+    exact = numbered(rows, query)
+    if exact is not None:
+        return exact
     wanted = terms(query)
     if not wanted:
         return []
@@ -245,7 +313,7 @@ def search(root, query):
         if wanted <= topic:
             candidates["topic"] = {"role": "topic"}
         for source in row["sources"]:
-            citation = terms(source["title"], source["url"], *source.get("ids", []), *source.get("authors", []))
+            citation = citation_terms(source)
             # Never assemble a purported paper match across two different references.
             if wanted <= citation:
                 candidates.setdefault(source["role"], source)
@@ -259,6 +327,19 @@ def search(root, query):
     return [row for group in hits.values() for row in group]
 
 
+def relationships(ref):
+    for part in ref.get("questions", [ref]):
+        if "relationship" not in part:
+            continue
+        label = part.get("question", "")
+        if part.get("clause") == "general":
+            label = f"General question after {label}"
+        if label:
+            label += " · "
+        target = f" → {part['theorem']}" if part.get("theorem") else ""
+        yield f"{label}{part['relationship']}: {part['note']}{target}"
+
+
 def markdown(value):
     return re.sub(r"([\\`*_\[\]<>|])", r"\\\1", " ".join(value.split()))
 
@@ -270,6 +351,10 @@ def render(rows):
              "Search this page by author, problem, DOI or theorem. **Problem** identifies a source question; "
              "**related** identifies background, not a duplicate. Check the exact statement and limits. "
              "Neither a match nor a miss establishes novelty.", "",
+             "Run `python3 tools/proof.py find` with an author or paper ID and question number. "
+             "`Yue 5.2` is about ordinary 2-domination, `Bujtás Jakovac 5.2` about total domination. `Yue 5.3` means "
+             "cacti; use `Yue 5.3 general` for the following sentence. **Obstruction** does not "
+             "mean classification. **Extension** is not another answer to the cited question.", "",
              "Links to results are relative to this checkout. A staged copy is not a public release or external registration.",
              "", "<!-- Generated by python3 tools/proof.py catalog. Do not edit by hand. -->"]
     for row in rows:
@@ -287,10 +372,11 @@ def render(rows):
                     "expected public HTTPS reference")
             link = quote(ref["url"], safe=":/?#=&%+,-._~")
             detail = [*ref.get("authors", []), *ref.get("ids", [])]
-            if url.hostname == "doi.org":
+            if url.hostname == "doi.org" and url.path.lstrip("/") not in detail:
                 detail.append(url.path.lstrip("/"))
             suffix = " · " + markdown(" · ".join(detail)) if detail else ""
             lines.append(f"- **{ref['role'].capitalize()}:** [{markdown(ref['title'])}]({link}){suffix}")
+            lines.extend(f"  - {markdown(label)}" for label in relationships(ref))
         lines += ["", "**Lean:** " + markdown(" · ".join(row["theorems"]))]
         if row["aliases"]:
             lines += ["", "**Keywords:** " + markdown(" · ".join(row["aliases"]))]
@@ -350,6 +436,8 @@ def main():
                 tag = f"[{match['role']}] " if match else ""
                 print(f"{tag}{r['problem']}: {r['claim']}\n  Scope: {r['scope']}")
                 if match and "url" in match:
+                    for label in relationships(match):
+                        print(f"  {label}")
                     print(f"  Matched: {match['title']} · {match['url']}")
                 print(f"  {' / '.join(r['theorems'])}\n  {r['path']}/")
                 if r.get("lead"):

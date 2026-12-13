@@ -12,9 +12,15 @@ Start with [three concrete leads](contributions/README.md) or your own public pr
 python3 tools/proof.py find Henning Yeo
 python3 tools/proof.py find 10.1016/j.dam.2021.07.004 --json
 python3 tools/proof.py find "sharp graphs"
+python3 tools/proof.py find arXiv:1904.12141 Problem 5.2 --json
+python3 tools/proof.py find Bujtás Jakovac 5.2
 ```
 
 Search by author, DOI, arXiv ID, topic, problem number or theorem. `problem` matches a problem source, `topic` the local research, and `related` background only. For example, the DOI above is a **prior bound**, not the local proof for every k ≥ 33. A match does not decide duplication. Follow `path` to compare hypotheses and conclusions. Some archival `theorems` abbreviate namespaces.
+
+**Question numbers belong to a paper.** The first 5.2 above is about ordinary 2-domination: four recognition obstructions, not a classification. The second asks about total domination on block graphs. Use `Yue 5.3` for the cactus criterion or `Yue 5.3 general` for the separate sentence after it. A bare `5.2` can list both papers. Use the citation alone for wider context.
+
+For indexed questions inspect `match.question`, optional `match.clause`, `match.relationship` and `match.note`. A `criterion` is scoped to the stated class; an `obstruction` is not a classification. An `extension` is not a second answer. A `corollary` can prove a separate statement: `WOW II #299` points directly to `SharpSpectrum.wowii299`. These labels describe the mathematical relationship, not external acceptance.
 
 Check [open PRs](https://github.com/WOTMCCR/lean-math-research/pulls), the original source, literature and [Palomar](https://palomar-registry.org/) separately. Cite the nearest result and what changes. A search miss is not evidence of priority.
 
@@ -67,3 +73,5 @@ Reviewers should compare source definitions and quantifiers, inspect licensing a
 Contributors change only their entry. After review, maintainers run `python3 tools/proof.py catalog`, then `python3 tools/proof.py catalog --check` and `python3 -B tools/test_proof.py`. Both rendered files come from the same records as `find`. They describe the checkout used to build them, not the status of any external registration.
 
 The initial archives use the existing snapshot and Comparator metadata with [curated source notes](tools/legacy-sources.json). For later batches use `releases/<batch>/proof-release.json` (schema 1) containing `projects`. Each record supplies `project` (folder), `claim`, `scope` and `source_url`. Optional `source_title`, `source_ids`, `source_authors`, `aliases` and `related` enrich search. IDs, authors and aliases are string arrays. Each related citation has a title, HTTPS URL (`url`) and optional `ids` and `authors`. Keep related work separate from the original question. Do not hand-edit generated catalogs.
+
+For numbered questions in fixed releases, [question annotations](tools/questions.json) bind a batch and project to one source ID or an additional citation. Use separate question numbers and label the scope. Annotations are optional for a new batch; never rewrite a release to change discovery metadata.

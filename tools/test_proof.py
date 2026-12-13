@@ -194,6 +194,59 @@ class DiscoveryTest(unittest.TestCase):
         self.assertIn("not its exact value", match["scope"])
         self.assertIn("arXiv:1802.01825", match["match"]["ids"])
 
+    def test_paper_qualified_questions_via_cli(self):
+        cmd = [sys.executable, "-I", "-B", str(proof.ROOT / "tools/proof.py"), "find"]
+        barriers = {k: "obstruction" for k in ("HardGap", "SparseGap", "RefineGap", "CoverGap")}
+        cactus = {"CactusGap": "criterion"}
+        total = {"CactusEquality": "exact"}
+        for query, expected in [
+            ("arXiv:1904.12141 Problem 5.1", cactus),
+            ("Yue 5.3 cactus", cactus),
+            ("Yue et al. Problem 5.3", cactus),
+            ("arXiv:1904.12141 Problem 5.2", barriers),
+            ("arXiv 1904.12141v1 5.2", barriers),
+            ("https://doi.org/10.1016/j.disc.2019.111707 5.2", barriers),
+            ("Yue 5.3 general", barriers),
+            ("https://arxiv.org/pdf/1904.12141#page=13 general question following 5.3", barriers),
+            ("Bujtás Jakovac Problem 5.2", total),
+            ("Bujtas–Jakovac 5.1", total),
+            ("10.26493/1855-3974.1378.11d Problem 5.2", total),
+            ("Problem 5.2", {**barriers, **total}),
+            ("Yue Problem 5.4", {}),
+            ("Yue Problem 2.5", {}),
+            ("DOI 10.1016/j.disc.2019.111708 5.2", {}),
+            ("Yue 5.2 cactus", {}),
+            ("Yue Jakovac 5.2", {}),
+            ("arXiv:1904.12142 Problem 5.2", {}),
+            ("Bujtás Jakovac 5.3", {}),
+            ("WOW II #299", {"SharpSpectrum": "corollary"}),
+        ]:
+            with self.subTest(query=query):
+                rows = json.loads(subprocess.check_output(cmd + query.split() + ["--json"]))
+                self.assertEqual(len(rows), len(expected))
+                self.assertEqual({r["problem"]: r["match"]["relationship"] for r in rows}, expected)
+                for row in rows:
+                    self.assertEqual(row["match"]["role"], "problem")
+                    self.assertIn(row["match"]["question"], query)
+                    if row["problem"] in barriers:
+                        self.assertIn("not a structural classification", row["match"]["note"])
+                    if row["problem"] == "SharpSpectrum":
+                        self.assertIn("uhd.edu", row["match"]["url"])
+                        self.assertEqual(row["match"]["theorem"], "SharpSpectrum.wowii299")
+        printed = subprocess.check_output(cmd + ["Yue", "5.2"], text=True)
+        self.assertEqual(printed.count("5.2 · obstruction"), 4)
+        self.assertNotIn("CactusGap", printed)
+
+    def test_broad_search_keeps_extensions_and_registry_hits(self):
+        def matches(q):
+            return {r["problem"]: r["match"] for r in proof.search(proof.ROOT, q)}
+        self.assertEqual(len(matches("10.1016/j.disc.2019.111707")), 8)
+        self.assertEqual(matches("Bujtas Jakovac")["SharpSpectrum"]["relationship"], "extension")
+        self.assertEqual(matches("#384b")["WOWII384b"]["role"], "problem")
+        self.assertEqual(matches("Question after Theorem 1.2")["SharpAll"]["role"], "problem")
+        self.assertEqual(matches("WOWII299")["SharpSpectrum"]["relationship"], "corollary")
+        self.assertEqual(matches("10.1016/j.dam.2021.07.0049"), {})
+
     def test_new_batch_and_stale_outputs(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -201,6 +254,7 @@ class DiscoveryTest(unittest.TestCase):
                                 ("contributions/README.md", "Test only")):
                 (root / name).parent.mkdir()
                 (root / name).write_text(value)
+            (root / "tools/questions.json").write_text("{}")
             batch = root / "releases/mock"
             project = batch / "TestProject"
             project.mkdir(parents=True)
@@ -227,6 +281,16 @@ class DiscoveryTest(unittest.TestCase):
                 (root / "catalog" / name).write_text("hand-edited")
                 with self.assertRaisesRegex(ValueError, "stale"):
                     proof.generate(root, check=True)
+                proof.generate(root)
+            annotation = dict(projects=[project.name], source="Wrong citation",
+                              questions=[dict(question="5.1", relationship="exact", note="Only a fixture.")])
+            (root / "tools/questions.json").write_text(json.dumps({"mock": [annotation]}))
+            with self.assertRaisesRegex(ValueError, "unannotated source"):
+                proof.generate(root)
+            annotation["source"] = "Case 147"
+            annotation["questions"][0]["theorem"] = "Missing.target"
+            (root / "tools/questions.json").write_text(json.dumps({"mock": [annotation]}))
+            with self.assertRaisesRegex(ValueError, "unknown question theorem"):
                 proof.generate(root)
             manifest.write_text(json.dumps(dict(schema=1, projects=[item, item])))
             with self.assertRaisesRegex(ValueError, "duplicate"):

@@ -394,13 +394,14 @@
           "title": "Relating the total domination number and the annihilation number of cactus graphs and block graphs",
           "url": "https://amc-journal.eu/index.php/amc/article/download/1378/1284#page=19",
           "ids": [
-            "https://doi.org/10.26493/1855-3974.1378.11d",
-            "Problem 5.1"
+            "https://doi.org/10.26493/1855-3974.1378.11d"
           ],
           "authors": [
             "Csilla Bujtás",
             "Marko Jakovac"
-          ]
+          ],
+          "relationship": "extension",
+          "note": "Extends the total-domination classification to all connected nontrivial graphs. For the two specific questions see CactusEquality."
         },
         {
           "role": "problem",
@@ -550,8 +551,21 @@
             "Marko Jakovac"
           ],
           "ids": [
-            "10.26493/1855-3974.1378.11d",
-            "Problems 5.1 and 5.2"
+            "10.26493/1855-3974.1378.11d"
+          ],
+          "questions": [
+            {
+              "question": "5.1",
+              "relationship": "exact",
+              "note": "Total domination: characterize equality on connected nontrivial cactus graphs.",
+              "theorem": "CactusExtremality.cactus"
+            },
+            {
+              "question": "5.2",
+              "relationship": "exact",
+              "note": "No connected non-tree block graph other than K₃ attains total-domination equality.",
+              "theorem": "CactusExtremality.block_graph"
+            }
           ]
         }
       ]
@@ -597,6 +611,20 @@
           "ids": [
             "arXiv:1904.12141",
             "10.1016/j.disc.2019.111707"
+          ],
+          "questions": [
+            {
+              "question": "5.1",
+              "relationship": "criterion",
+              "note": "Ordinary 2-domination: inequality on connected cactus graphs of order ≥ 2 only.",
+              "theorem": "CactusGap.class_51"
+            },
+            {
+              "question": "5.3",
+              "relationship": "criterion",
+              "note": "Ordinary 2-domination: equality on connected cactus graphs of order ≥ 2 only.",
+              "theorem": "CactusGap.class_53"
+            }
           ]
         }
       ]
@@ -640,6 +668,19 @@
           "ids": [
             "arXiv:1904.12141",
             "10.1016/j.disc.2019.111707"
+          ],
+          "questions": [
+            {
+              "question": "5.2",
+              "relationship": "obstruction",
+              "note": "Ordinary 2-domination: recognition barrier for the inequality, not a structural classification."
+            },
+            {
+              "question": "5.3",
+              "clause": "general",
+              "relationship": "obstruction",
+              "note": "Ordinary 2-domination: recognition barrier for equality in the general question after 5.3, not a structural classification."
+            }
           ]
         }
       ]
@@ -683,7 +724,9 @@
           "ids": [
             "arXiv:1904.12141",
             "10.1016/j.disc.2019.111707"
-          ]
+          ],
+          "relationship": "extension",
+          "note": "Extremal gaps for ordinary 2-domination, not answers to the classification questions."
         }
       ]
     },
@@ -724,6 +767,19 @@
           "ids": [
             "arXiv:1904.12141",
             "10.1016/j.disc.2019.111707"
+          ],
+          "questions": [
+            {
+              "question": "5.2",
+              "relationship": "obstruction",
+              "note": "Ordinary 2-domination: recognition barrier for the inequality, not a structural classification."
+            },
+            {
+              "question": "5.3",
+              "clause": "general",
+              "relationship": "obstruction",
+              "note": "Ordinary 2-domination: recognition barrier for equality in the general question after 5.3, not a structural classification."
+            }
           ]
         },
         {
@@ -774,7 +830,9 @@
           "ids": [
             "arXiv:1904.12141",
             "10.1016/j.disc.2019.111707"
-          ]
+          ],
+          "relationship": "extension",
+          "note": "Extremal gaps for ordinary 2-domination, not answers to the classification questions."
         }
       ]
     },
@@ -815,6 +873,19 @@
           "ids": [
             "arXiv:1904.12141",
             "10.1016/j.disc.2019.111707"
+          ],
+          "questions": [
+            {
+              "question": "5.2",
+              "relationship": "obstruction",
+              "note": "Ordinary 2-domination: recognition barrier for the inequality, not a structural classification."
+            },
+            {
+              "question": "5.3",
+              "clause": "general",
+              "relationship": "obstruction",
+              "note": "Ordinary 2-domination: recognition barrier for equality in the general question after 5.3, not a structural classification."
+            }
           ]
         },
         {
@@ -863,9 +934,22 @@
             "Marko Jakovac"
           ],
           "ids": [
-            "10.26493/1855-3974.1378.11d",
-            "Problems 5.1 and 5.2"
-          ]
+            "10.26493/1855-3974.1378.11d"
+          ],
+          "relationship": "extension",
+          "note": "Degree multisets admitting a sharp realization, not a second answer to the two total-domination questions."
+        },
+        {
+          "title": "Written on the Wall II, Conjecture 299",
+          "ids": [
+            "WOW II #299"
+          ],
+          "url": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=175",
+          "role": "problem",
+          "question": "299",
+          "relationship": "corollary",
+          "note": "Exact WOW II corollary for connected graphs of order greater than two; the additive term counts degree-two vertices.",
+          "theorem": "SharpSpectrum.wowii299"
         }
       ]
     },
@@ -907,6 +991,19 @@
           "ids": [
             "arXiv:1904.12141",
             "10.1016/j.disc.2019.111707"
+          ],
+          "questions": [
+            {
+              "question": "5.2",
+              "relationship": "obstruction",
+              "note": "Ordinary 2-domination: recognition barrier for the inequality, not a structural classification."
+            },
+            {
+              "question": "5.3",
+              "clause": "general",
+              "relationship": "obstruction",
+              "note": "Ordinary 2-domination: recognition barrier for equality in the general question after 5.3, not a structural classification."
+            }
           ]
         }
       ]
@@ -947,7 +1044,9 @@
           "ids": [
             "arXiv:1904.12141",
             "10.1016/j.disc.2019.111707"
-          ]
+          ],
+          "relationship": "extension",
+          "note": "Extremal gaps for ordinary 2-domination, not answers to the classification questions."
         }
       ]
     },
