@@ -1,0 +1,13 @@
+{
+  "problem": "WOW II #298",
+  "source": "https://github.com/google-deepmind/formal-conjectures/blob/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjectures/WrittenOnTheWallII/GraphConjecture298.lean",
+  "kind": "proof",
+  "title": "Total domination versus annihilation, including leaves and the four-cycle improvement",
+  "theorem": "WrittenOnTheWallII.GraphConjecture298.conjecture298",
+  "proof": "https://github.com/WOTMCCR/lean-math-research/blob/50e05d82ce97576d195b1f0356ad7d41c36d90d1/releases/2026-12-13-batch1/WOWII298/Solution.lean",
+  "toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "credit": "CCR (WOTMCCR) commissioned the research. Statement and definitions adapted from the Formal Conjectures Authors.",
+  "ai": "OpenAI GPT-6.3 Astra derived and formalized the argument. Separate automated review; no human peer review claimed.",
+  "license": "Apache-2.0 (proof project; see its LICENSE and attribution)"
+}

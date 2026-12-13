@@ -1,13 +1,25 @@
 # Lean Mathematics Research
 
-**New:** [13 December 2026 research batch](releases/2026-12-13-batch1) · three independently replayed Lean results.
+Lean 4 proofs and counterexamples for public research problems in graph theory, combinatorics and number theory. Each result pairs a formal statement with a readable argument and a way to replay the proof.
 
-Machine-checked results for publicly posed mathematical problems, with exact statements, readable arguments, pinned Lean source and replay instructions.
+**Have a result?** [Contribute a proof](CONTRIBUTING.md) · [Three research starting points](contributions/README.md) · [Worked submission](examples/wowii-298) · [For research agents](AGENTS.md)
 
-Research initiated and commissioned by **CCR ([@WOTMCCR](https://github.com/WOTMCCR))**. The December 2026 search and Lean formalization were performed by **OpenAI Astra 6.3 Persistent** on CCR's behalf. This is an AI-generated research release, not a claim that CCR personally discovered or checked the proofs. These results have not been peer reviewed. Repository history records public disclosure, not verified priority.
+A **single useful lemma** can be enough. Submit Lean source here, or keep your project and attribution in place and contribute a proof pinned to an exact commit with a reviewable argument. Tell us what the human and AI contributors each did.
+
+```sh
+python3 tools/proof.py find 392f       # search published targets
+python3 tools/proof.py find --json    # machine-readable index
+```
+
+## Results
+
+Research initiated and commissioned by **CCR ([@WOTMCCR](https://github.com/WOTMCCR))**. The initial December 2026 search and Lean formalization were performed by **OpenAI Astra 6.3 Persistent** on CCR's behalf. This is an AI-generated research release, not a claim that CCR personally discovered or checked the proofs. These results have not been peer reviewed. Repository history records public disclosure, not verified priority.
 
 | Problem | Result | Where to read |
 | --- | --- | --- |
+| WOW II #298 | Total domination is at most annihilation plus one; remove the one when a four-cycle exists, even with chords. | [Proof](releases/2026-12-13-batch1/WOWII298/REPORT.md) · [Checks](releases/2026-12-13-batch1/WOWII298/VERIFICATION.md) |
+| Equality in the total domination bound | Structural classification for all nontrivial connected simple graphs, including cacti and exceptional theta graphs. | [Proof](releases/2026-12-13-batch1/SharpAll/REPORT.md) · [Checks](releases/2026-12-13-batch1/SharpAll/VERIFICATION.md) |
+| Linear hypergraphs | Regular, resolvable counterexamples to (k+1)τ ≤ n+m for every k ≥ 33. Not an exact minimum. | [Proof](releases/2026-12-13-batch1/LinearThreshold/REPORT.md) · [Checks](releases/2026-12-13-batch1/LinearThreshold/VERIFICATION.md) |
 | Euler brick Conjecture E | No edge is a prime power or twice a prime power. Does not require an integer body diagonal. | [Proof and replay](snapshot/sources/EulerBrick-Conjecture-E-Lean436) |
 | WOW II #392f | 31-vertex counterexample to the original statement, with unbounded violations. Minimum degree 1. | [Edge list and short proof](snapshot/sources/WOWII-392f-31-Lean433) |
 | WOW II #402 | The original inequality already had a published counterexample. Here the exact worst violation on connected n-vertex graphs is floor((n−12)/2) for n ≥ 29. | [Extremal results](snapshot/sources/WOWII-402-Global-Lean433) |
@@ -16,6 +28,7 @@ Research initiated and commissioned by **CCR ([@WOTMCCR](https://github.com/WOTM
 | Integer perfect cuboids | Stronger necessary conditions only. Existence remains unresolved. | [Proof and replay](snapshot/sources/Cuboid-ThreeFifths-14396-Lean433) |
 | WOW II #418b / #434d / #434e | Independent Lean proofs and extensions of claims with prior public written arguments. | [Proof and replay](snapshot/sources/WOWII-434de-418b-Lean4331) |
 
+- [13 December 2026 release](releases/2026-12-13-batch1): three independently replayed results. Direct kernel checks are not a successful protected Palomar preflight.
 - [公布版复核说明 / Verification addendum](release-verification/README.md) · [第三方归属与许可 / Third-party notices](THIRD-PARTY-NOTICES.md)
 - [中文导读](snapshot/REPORT.md) · [Reproduction index](snapshot/INDEX.md) · [Contribution and prior-work assessment](ASSESSMENT.md)
 - The archived snapshot keeps third-party notices and permission terms where present. Third-party material retains its original licensing. Public disclosure is not a license statement for the whole collection.

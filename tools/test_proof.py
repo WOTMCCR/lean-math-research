@@ -1,0 +1,169 @@
+"""Local regression tests: python3 -B tools/test_proof.py"""
+import contextlib
+import io
+import json
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+import proof
+
+SAMPLE = proof.ROOT / "examples/wowii-298"
+PROJECT = proof.ROOT / "releases/2026-12-13-batch1/WOWII298"
+
+
+class IntakeTest(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.base = self.root / "contributions"
+        self.folder = shutil.copytree(SAMPLE, self.base / "sample")
+        self.manifest = self.folder / "proof.json"
+        self.record = json.loads(self.manifest.read_text())
+        self.note = self.folder / "README.md"
+        self.record["proof"] = self.record["proof"].replace("WOTMCCR/lean-math-research", "example/fixture")
+        self.write()
+
+    def write(self, **changes):
+        self.manifest.write_text(json.dumps({**self.record, **changes}))
+
+    def check(self):
+        return list(proof.entries(self.root))
+
+    def local(self):
+        self.write(proof="Solution.lean")
+        for pattern in ("*.lean", "lean-toolchain", "lakefile.toml", "lake-manifest.json"):
+            for path in PROJECT.glob(pattern):
+                shutil.copy(path, self.folder)
+
+    def test_example_matches_public_project(self):
+        self.assertEqual(len(self.check()), 1)
+        self.assertEqual(self.record["toolchain"], proof.text(PROJECT / "lean-toolchain").strip())
+        self.assertIn(self.record["theorem"], json.loads(proof.text(PROJECT / "comparator.json"))["theorem_names"])
+        log = proof.text(PROJECT / "verification/298-replay-full.log")
+        self.assertIn(f"'{self.record['theorem']}' depends on axioms: [{', '.join(self.record['axioms'])}]", log)
+
+    def test_catalog_paths(self):
+        rows = list(proof.catalog(proof.ROOT))
+        self.assertTrue(any("Root392.not_conjecture392f" in r["theorems"] for r in rows))
+        self.assertTrue(any(self.record["theorem"] in r["theorems"] for r in rows))
+        for row in rows:
+            self.assertTrue((proof.ROOT / row["path"] / "README.md").is_file())
+
+    def test_draft_is_not_a_submission(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            proof.new(self.root, "draft", PROJECT)
+        folder = self.base / "draft"
+        self.assertEqual({p.name for p in folder.iterdir()}, {"proof.json", "README.md"})
+        data = json.loads(proof.text(folder / "proof.json"))
+        self.assertEqual(data["theorem"], self.record["theorem"])
+        self.assertEqual(data["toolchain"], self.record["toolchain"])
+        self.assertIsNone(data["axioms"])
+        with self.assertRaisesRegex(ValueError, "fill problem"):
+            self.check()
+        for bad in ("draft", "", "../escape", "/tmp/escape", "a b", "A1"):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                proof.new(self.root, bad)
+
+    def test_local_source_and_lock(self):
+        self.local()
+        self.assertEqual(len(self.check()), 1)
+        lock = self.folder / "lake-manifest.json"
+        lock.write_text('{"packages":[{"type":"git","rev":"main"}]}')
+        with self.assertRaisesRegex(ValueError, "full Git revisions"):
+            self.check()
+        lock.unlink()
+        with self.assertRaisesRegex(ValueError, "both Lake"):
+            self.check()
+
+    def test_local_proof_screen(self):
+        self.local()
+        helper = self.folder / "Helper.lean"
+        for snippet in ("theorem t : False := by sorry", "axiom arbitrary : False", "by admit",
+                        "by native_decide", "public import Challenge"):
+            helper.write_text(snippet)
+            with self.subTest(snippet=snippet), self.assertRaisesRegex(ValueError, "Helper.lean"):
+                self.check()
+        helper.unlink()
+        (self.folder / "Axioms.lean").unlink()
+        with self.assertRaisesRegex(ValueError, "#print axioms"):
+            self.check()
+
+    def test_bad_metadata(self):
+        for change in (dict(ai=""), dict(license="TODO"), dict(credit=None), dict(verified=True),
+                       dict(source="file:///foo"), dict(source="https://name:secret@example.org"),
+                       dict(axioms=["sorryAx"]), dict(axioms=[{}]), dict(axioms=["propext"] * 2),
+                       dict(theorem="Other.target"), dict(kind="discovery"), dict(toolchain="stable"),
+                       dict(proof="https://github.com/a/b/blob/main/Proof.lean"), dict(proof="Solution.lean"),
+                       dict(proof=self.record["proof"].replace("Solution.lean", "../Proof.lean"))):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                self.write(**change)
+                self.check()
+        self.manifest.write_text('{"key":1,"key":2}')
+        with self.assertRaisesRegex(ValueError, "duplicate JSON"):
+            self.check()
+
+    def test_axiom_receipt_must_agree_with_record(self):
+        self.write(axioms=[])
+        with self.assertRaisesRegex(ValueError, "actual axiom output"):
+            self.check()
+        self.note.write_text(self.note.read_text().replace(
+            "depends on axioms: [propext, Classical.choice, Quot.sound]", "does not depend on any axioms"))
+        self.assertEqual(len(self.check()), 1)
+
+    def test_incomplete_note(self):
+        for note in ("TODO:", "a link", self.note.read_text().replace("Proof and prior work", "Proof")):
+            self.note.write_text(note)
+            with self.assertRaises(ValueError):
+                self.check()
+
+    def test_reposting_the_sample_is_not_a_contribution(self):
+        proof.check_folder(SAMPLE)
+        shutil.copy(SAMPLE / "proof.json", self.manifest)
+        with self.assertRaisesRegex(ValueError, "already in this repository"):
+            self.check()
+
+    def test_search_normalizes_problem_ids(self):
+        for query in ("WOW II #392f", "wowii-392F", "Root392.not_conjecture392f"):
+            with self.subTest(query=query):
+                hits = proof.search(proof.ROOT, query)
+                self.assertTrue(any("Root392.not_conjecture392f" in hit["theorems"] for hit in hits))
+
+    def test_duplicate_target(self):
+        shutil.copytree(self.folder, self.base / "repeat")
+        with self.assertRaisesRegex(ValueError, "same proof"):
+            self.check()
+
+    def test_no_symlinks_binaries_or_scripts(self):
+        extra = self.folder / "LICENSE"
+        extra.symlink_to(SAMPLE / "README.md")
+        with self.assertRaisesRegex(ValueError, "non-regular"):
+            self.check()
+        extra.unlink()
+        for content in (b"\0", b"\xff", b"x" * (proof.LIMIT + 1)):
+            extra.write_bytes(content)
+            with self.assertRaises(ValueError):
+                self.check()
+        extra.rename(self.folder / "build.sh")
+        with self.assertRaisesRegex(ValueError, "unexpected file"):
+            self.check()
+
+    def test_isolated_cli_reads_candidate_as_data(self):
+        tools = self.root / "tools"
+        tools.mkdir()
+        (tools / "proof.py").write_text('raise RuntimeError("wrong checker")')
+        command = [sys.executable, "-I", "-B", str(proof.ROOT / "tools/proof.py"), "check", "--incoming", "."]
+        ok = subprocess.run(command, cwd=self.root, capture_output=True, text=True, check=True)
+        self.assertIn("Format OK: 1", ok.stdout)
+        self.write(axioms=["sorryAx"])
+        bad = subprocess.run(command, cwd=self.root, capture_output=True, text=True)
+        self.assertNotEqual(bad.returncode, 0)
+        self.assertIn("permitted axioms", bad.stderr)
+
+
+if __name__ == "__main__":
+    unittest.main()
