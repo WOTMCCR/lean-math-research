@@ -1,0 +1,12 @@
+Parameter checks passed for every n in [500,100000].
+n=500 r=10 k=19 l=215 delta=2 Delta=49 |T|=11 |D|=246 t=224 penalty=104 floor_sqrt20n=100 allowable_gain=1 edges_sha256=78955835e7b84ff9a1bb58aac70707e1303c29276f19ac8c08be5ce6362302b6
+n=501 r=10 k=20 l=214 delta=2 Delta=51 |T|=11 |D|=246 t=224 penalty=106 floor_sqrt20n=100 allowable_gain=1 edges_sha256=7be2aca0d782e3fc867ff7c10df97fe7f65482f14dfa769393fca9789585e95e
+n=604 r=10 k=25 l=258 delta=2 Delta=61 |T|=11 |D|=295 t=273 penalty=116 floor_sqrt20n=109 allowable_gain=1 edges_sha256=95d75eab96b350ae2e220358059d73bbefa1af49e023dbae9098fd299c0c7439
+n=605 r=10 k=24 l=260 delta=2 Delta=59 |T|=11 |D|=296 t=274 penalty=114 floor_sqrt20n=110 allowable_gain=1 edges_sha256=5cd47492207d3b803a53cef5944cf08f9789bbdb857c3b8585826f8a0efc0898
+n=719 r=10 k=30 l=308 delta=2 Delta=71 |T|=11 |D|=350 t=328 penalty=126 floor_sqrt20n=119 allowable_gain=1 edges_sha256=95e0ba2fd4be83a9059c2e8bb39d07b53b1626a02377d292cb37e8ef9f7bde6c
+n=720 r=12 k=23 l=318 delta=2 Delta=59 |T|=13 |D|=355 t=329 penalty=124 floor_sqrt20n=120 allowable_gain=1 edges_sha256=0d5d63fb82a21c373f8aa623062578338936691cc5a9160d1eaa4496cf7d0852
+n=721 r=12 k=24 l=317 delta=2 Delta=61 |T|=13 |D|=355 t=329 penalty=126 floor_sqrt20n=120 allowable_gain=1 edges_sha256=42428b84d4636073c1dd9915e42293109a00e95857ee77b44f98281897b17fae
+n=999 r=14 k=28 l=449 delta=2 Delta=71 |T|=15 |D|=493 t=463 penalty=146 floor_sqrt20n=141 allowable_gain=1 edges_sha256=d36bfac8f6e9e7af5703c5f0905cab7ffa27f5a77e8a514768997a7bcee313cf
+n=1000 r=14 k=29 l=448 delta=2 Delta=73 |T|=15 |D|=493 t=463 penalty=148 floor_sqrt20n=141 allowable_gain=1 edges_sha256=8dda337e3f1c69d23c68723649ee938bbd40789f0eacb5277081424baf000f70
+n=16384 r=56 k=117 l=7987 delta=2 Delta=291 |T|=57 |D|=8162 t=8048 penalty=576 floor_sqrt20n=572 allowable_gain=1 edges_sha256=add61c58323fe312ec693422846387a159b3a26740298f45c3432d5b789bc436
+n=50000 r=100 k=199 l=24650 delta=2 Delta=499 |T|=101 |D|=24951 t=24749 penalty=1004 floor_sqrt20n=1000 allowable_gain=1 edges_sha256=a886d8907f8052d14c332ae46837517ce40219b80be75878931e232e9246491a

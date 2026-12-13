@@ -1,0 +1,50 @@
+run lean -o Calibration.olean Calibration.lean
+negative control: replace the second reflexivity proof with the first (different numerals)
+nanoda true exit 0 0.00s 
+nanoda wrong exit 101 0.00s thread 'thread_0' (27) panicked at src/tc.rs:955:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'main' (26) panicked at src/tc.rs:173:26:
+A thread in `check_all_declars` panicked while being joined: Any { .. }
+con-leche true exit 0 0.01s con-leche: accepted 8 declarations (--verified)
+con-leche wrong exit 1 0.01s con-leche: invalid: type mismatch in theorem calibrationThree [at theorem calibrationThree, fold position 13] (--verified) t=0.0s
+leanchecker-paranoid true exit 0 0.01s 
+leanchecker-paranoid wrong exit 1 0.01s 
+leanchecker true exit 0 0.05s 
+leanchecker wrong exit 1 0.04s 
+lean4lean true exit 0 0.03s checked 8 declarations
+lean4lean wrong exit 1 0.02s b]
+/lib/x86_64-linux-gnu/libc.so.6(+0x1104f8) [0x7ff9866984f8]
+uncaught exception: at calibrationThree: (kernel) declaration type mismatch, 'calibrationThree' has type
+  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]
+  Eq.{1} Nat (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))
+but it is expected to have type
+  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]
+  Eq.{1} Nat (OfNat.ofNat.{0} Nat 3 (instOfNatNat 3)) (OfNat.ofNat.{0} Nat 3 (instOfNatNat 3))
+PASS: controls.
+export Sharp.ndjson 846535280 bytes 15751034 lines d471b6fef2d45bda971cb3379dddd6ccc99dc952222b549e42e1fbb310fc3e95
+declaration groups {'inductive': 1170, 'def': 14852, 'thm': 66522, 'axiom': 3, 'quot': 4, 'opaque': 2}
+axioms Classical.choice, Quot.sound, propext
+verified theorem in export: PerfectCuboid.BrickPrimePower.no_brick_eq
+verified theorem in export: PerfectCuboid.BrickPrimePower.no_equation
+verified theorem in export: PerfectCuboid.BrickPrimePower.conjecture_E
+verified theorem in export: EulerBrick.IsEulerBrick.no_prime_power
+verified theorem in export: EulerBrick.IsEulerBrick.no_twice
+verified theorem in export: EulerBrick.IsEulerBrick.two_prime_factors
+verified theorem in export: EulerBrick.sharp_odd
+verified theorem in export: EulerBrick.sharp_even
+PASS: eight requested theorem roots and exactly three standard axioms.
+Starting serial export replay.
+nanoda full exit 0 149.93s 
+con-leche full exit 0 175.29s con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 82549 declarations (--verified)
+leanchecker-paranoid full exit 0 345.46s 
+leanchecker full exit 0 309.46s 
+lean4lean full exit 0 401.58s [anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 3067
+[anonymous]:thmDecl Matveev.RS12.check_weights._proof_1_1: lean4lean took 3869
+[anonymous]:thmDecl IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen: lean4lean took 74197
+[anonymous]:thmDecl Matveev.SmallDegree.checkAll2._proof_1_1: lean4lean took 2475
+[anonymous]:thmDecl Matveev.SmallDegree.checkAll34._proof_1_1: lean4lean took 4532
+checked 82550 declarations
+PASS: all requested checkers accepted the export.

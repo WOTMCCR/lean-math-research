@@ -1,0 +1,6 @@
+'Matveev.matveev_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.orbit_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.no_brick_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.no_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.conjecture_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsEulerBrick.no_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]

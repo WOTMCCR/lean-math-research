@@ -1,0 +1,6 @@
+PASS: 94 separating arithmetic examples, j=7,...,100.
+Normalized lengths 2..1000000: old whole-power bound excludes 452608; new whole-power bound adds 16055. These are integers, not known cuboids.
+Within the survivors of the old power bound, single-prime bound alone excludes 256672 ; both new bounds overlap on 15759 ; union adds 256968
+First five additional single-prime exclusions: [(6, 3, 2), (15, 5, 3), (21, 7, 3), (28, 7, 4), (44, 11, 4)]
+First five strict whole-power exclusions after both other bounds: [(11776, 512, 23), (12696, 529, 24), (16250, 625, 26), (20412, 729, 28), (21141, 729, 29)]
+Recheck of 416 sampled primitive Euler bricks: 1 old exclusions, 7 additional exclusions, 408 neither.

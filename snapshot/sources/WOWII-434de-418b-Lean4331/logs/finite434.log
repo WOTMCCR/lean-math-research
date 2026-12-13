@@ -1,0 +1,6 @@
+n=2 connected=1 subsets=3 tight434d=1 tight434e=0 comps>=2=0 ecc(C)>=2=0
+n=3 connected=4 subsets=28 tight434d=1 tight434e=0 comps>=2=0 ecc(C)>=2=0
+n=4 connected=38 subsets=570 tight434d=16 tight434e=12 comps>=2=0 ecc(C)>=2=0
+n=5 connected=728 subsets=22568 tight434d=211 tight434e=120 comps>=2=60 ecc(C)>=2=60
+n=6 connected=26704 subsets=1682352 tight434d=4646 tight434e=3210 comps>=2=3240 ecc(C)>=2=3240
+n=7 connected=1866256 subsets=237014512 tight434d=128311 tight434e=115920 comps>=2=224280 ecc(C)>=2=237720

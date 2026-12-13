@@ -1,0 +1,22 @@
+'PerfectCuboid.PolyTwoRootGeneral.no_relation_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.PolyTwoRootGeneral.exists_parallel_of_edge_X_pow_mul_X_sub_one_pow_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyTwoRootGeneral.exists_parallel_of_two_root_edge_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyCharP.IsNondegCuboid.proportional_of_two_root_edge_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyCharP.IsNondegCuboid.proportional_of_splits_roots_card_le_two_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyCharP.IsNondegCuboid.proportional_of_roots_card_le_two_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyCharP.IsNondegCuboid.proportional_of_two_root_space_diag_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyCharP.IsCuboid.proportional_of_two_root_edge_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

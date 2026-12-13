@@ -1,0 +1,19 @@
+PASS Graph402 267c3d0724e870115e1dd8b45780995e2d4a2a509aff24ef4e867c5514287e37
+PASS Direct402 35c5e36b1494520ecd94f1b307ae0cc18088c8f4b1376be97f5f25f6046b30f6
+PASS Envelope402 47a127e5f48ce9a7e1c3fcd5a359c2ce51acb098121b6b3486b5a9892310244b
+PASS: source pins and exact negation after opening binders at Type 0.
+Eleven: n=11 edges=20 subsets=2048 min=2 max=6 I=0 X=0 total=2 gamma2=5 gap=1 feasible_total=975 feasible_gamma2=448
+Root: n=9 edges=19 subsets=512 min=2 max=5 I=0 X=0 total=2 gamma2=4 gap=0 feasible_total=281 feasible_gamma2=220
+Root: n=13 edges=35 subsets=8192 min=2 max=7 I=0 X=0 total=2 gamma2=5 gap=1 feasible_total=4173 feasible_gamma2=2458
+Root: n=17 edges=55 subsets=131072 min=2 max=9 I=0 X=0 total=2 gamma2=6 gap=2 feasible_total=65725 feasible_gamma2=28348
+Linear: n=7 edges=9 subsets=128 min=1 max=4 I=1 X=0 total=2 gamma2=3 gap=-3 feasible_total=48 feasible_gamma2=21
+Linear: n=11 edges=17 subsets=2048 min=1 max=6 I=1 X=0 total=2 gamma2=5 gap=-1 feasible_total=768 feasible_gamma2=135
+Linear: n=15 edges=25 subsets=32768 min=1 max=8 I=1 X=0 total=2 gamma2=7 gap=1 feasible_total=12288 feasible_gamma2=987
+Linear: n=18 edges=31 subsets=262144 min=1 max=10 I=1 X=0 total=2 gamma2=8 gap=2 feasible_total=98304 feasible_gamma2=4983
+Even: n=8 edges=14 subsets=256 min=1 max=5 I=1 X=0 total=2 gamma2=4 gap=-2 feasible_total=91 feasible_gamma2=52
+Even: n=10 edges=19 subsets=1024 min=1 max=6 I=1 X=0 total=2 gamma2=5 gap=-1 feasible_total=373 feasible_gamma2=132
+Even: n=12 edges=24 subsets=4096 min=1 max=7 I=1 X=0 total=2 gamma2=6 gap=0 feasible_total=1513 feasible_gamma2=350
+Even: n=14 edges=29 subsets=16384 min=1 max=8 I=1 X=0 total=2 gamma2=7 gap=1 feasible_total=6097 feasible_gamma2=960
+Even: n=16 edges=34 subsets=65536 min=1 max=9 I=1 X=0 total=2 gamma2=8 gap=2 feasible_total=24481 feasible_gamma2=2702
+Even: n=18 edges=39 subsets=262144 min=1 max=10 I=1 X=0 total=2 gamma2=9 gap=3 feasible_total=98113 feasible_gamma2=7752
+PASS: independent exhaustive subset checks.

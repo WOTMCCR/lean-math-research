@@ -1,0 +1,67 @@
+PASS: exact upstream definitions, toolchain and lockfile pins; source checks.
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Proof: Initial
+'EulerBrick.question_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.euler_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.not_perfect_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerBound.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsPerfectCuboid.local_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsPerfectCuboid.prime_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsPerfectCuboid.all_edge_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsPerfectCuboid.power_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsPerfectCuboid.common_factor_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.example_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Initial 10 standard-only audits.
+replaying Initial
+Proof: Wide
+'PowerBound.Wide.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerBound.Data.long_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Wide 2 standard-only audits.
+replaying Wide
+Proof: Approximate
+'PowerBound.Data.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerBound.Data.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerBound.Approx.deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Approximate 3 standard-only audits.
+replaying Approximate
+Proof: Saving
+'PowerBound.Approx.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerBound.Approx.gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerBound.Approx.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerBound.Data.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Saving 4 standard-only audits.
+replaying Saving
+Proof: Triangle
+'PowerBound.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerBound.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerBound.nonoriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Triangle 3 standard-only audits.
+replaying Triangle
+Proof: EdgeSaving
+'EulerBrick.IsPerfectCuboid.local_power_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsPerfectCuboid.prime_power_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsPerfectCuboid.all_edge_power_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsPerfectCuboid.edge_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsPerfectCuboid.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.separating' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: EdgeSaving 6 standard-only audits.
+replaying EdgeSaving
+Proof: PrimeFactor
+'PowerBound.prime_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerBound.no_large_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: PrimeFactor 2 standard-only audits.
+replaying PrimeFactor
+Proof: PrimeCap
+'EulerBrick.IsPerfectCuboid.all_edge_prime_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsPerfectCuboid.root_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsPerfectCuboid.factor_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: PrimeCap 3 standard-only audits.
+replaying PrimeCap
+Proof: Comparison
+'EulerBrick.Comparison.no_2163' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.Comparison.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.Comparison.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Comparison 3 standard-only audits.
+replaying Comparison
+replaying Comparison with --fresh
+PASS: nine modules, 36 exact standard-only axiom audits and module replay.

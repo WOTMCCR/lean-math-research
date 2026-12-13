@@ -1,0 +1,13 @@
+Integers 2.. 1000000 {'old whole power': 452608, 'first packet': 256968, 'neither, p<=m': 264163, 'new exclusion': 26260}
+First ten additional exclusions [20, 35, 42, 88, 99, 110, 130, 143, 156, 221]
+Same 416 primitive Euler bricks: {'first packet': 7, 'old whole power': 1, 'surviving': 402, 'new exclusion': 6}
+First five additional brick exclusions: [[2035, 828, 3120], [4599, 18368, 23760], [4599, 23760, 144832], [115889, 1364352, 16745760], [273581, 25908, 95040]]
+Cofactors 1.. 1000000 nested survivors:
+  density theorem window : 614606
+  r<m : 353552
+  512^2 r<m^2 : 307216
+  floor prime : 23011
+  balanced cofactor : 6194
+  whole-power cofactor : 6076
+First five arithmetic survivors (m,p,r,N): [(13720, 19403, 391, 266209160), (14396, 20359, 751, 293088164), (19292, 27283, 439, 526343636), (22078, 31223, 439, 689341394), (23908, 33811, 1207, 808353388)]
+These are arithmetic tests, not existence or nonexistence proofs of perfect cuboids.

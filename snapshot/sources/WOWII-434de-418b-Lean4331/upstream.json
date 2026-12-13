@@ -1,0 +1,65 @@
+{
+  "sha": "9bc65daced6ad17f08f3fada894af359ce75c38b",
+  "files": [
+    {
+      "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture418b.lean",
+      "sha": "fe1de0683f7f700d7819d55083fa6b3be4dec326"
+    },
+    {
+      "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture434d.lean",
+      "sha": "6e57e7f2f19bc695ca35a09570b0739397ad4a99"
+    },
+    {
+      "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture434e.lean",
+      "sha": "2c476b25c116668edd05d7a95ed8f0267371ccac"
+    },
+    {
+      "path": "FormalConjecturesForMathlib.lean",
+      "sha": "2882079f34bb45708a755917ad7195176a0195eb"
+    },
+    {
+      "path": "FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Connectivity.lean",
+      "sha": "8f037396a383f6d60c81d07c4393e04dd9899473"
+    },
+    {
+      "path": "FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Degrees.lean",
+      "sha": "185aee506d5a32e4e776df69137be069e04e323b"
+    },
+    {
+      "path": "FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Domination.lean",
+      "sha": "f6f96a2d2bf8e03e6bd2f7e08df97927933da397"
+    },
+    {
+      "path": "FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Eccentricity.lean",
+      "sha": "343973abcddff9bfe8990a37c96b1c22a4f5c56a"
+    },
+    {
+      "path": "FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Independence.lean",
+      "sha": "c18bfecb83d20f2b350013b376893a3f17899860"
+    },
+    {
+      "path": "FormalConjecturesForMathlib/Combinatorics/SimpleGraph/PathCover.lean",
+      "sha": "3d284848997a53b2da1cf6d37614b7eb87e670a2"
+    },
+    {
+      "path": "FormalConjecturesForMathlib/Combinatorics/SimpleGraph/VertexDistance.lean",
+      "sha": "519207092021e6872aa83d20a14b79eda2932860"
+    },
+    {
+      "path": "FormalConjecturesUtil.lean",
+      "sha": "3ef5aa095bc3148f063574f108e2d42f51513ff7"
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha": "fae5d498d3f9dc3f6d1efd7c2adc03dd5bb6c8d6"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha": "60747447a0d682d104038a393118e7d36d334199"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    }
+  ]
+}

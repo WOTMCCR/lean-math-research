@@ -1,0 +1,3 @@
+'PerfectCuboid.split_two_iff_char_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.rational_two_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.Projective.geometric_four' depends on axioms: [propext, Classical.choice, Quot.sound]

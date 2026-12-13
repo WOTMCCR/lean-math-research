@@ -1,0 +1,3757 @@
+[
+  {
+    "edges": [
+      85,
+      132,
+      720
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      117,
+      44,
+      240
+    ],
+    "perfect": false,
+    "excluded": [
+      {
+        "a": 44,
+        "N": 22,
+        "p": 11,
+        "k": 1,
+        "power": 11,
+        "m": 2,
+        "old": true,
+        "support": 2
+      }
+    ]
+  },
+  {
+    "edges": [
+      187,
+      1020,
+      1584
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      195,
+      748,
+      6336
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      231,
+      160,
+      792
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      275,
+      240,
+      252
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      429,
+      880,
+      2340
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      495,
+      4888,
+      8160
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      693,
+      140,
+      480
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      855,
+      832,
+      2640
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      935,
+      17472,
+      25704
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      1105,
+      9360,
+      35904
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      1155,
+      1008,
+      1100
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      1155,
+      6300,
+      6688
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      1575,
+      1672,
+      9120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      1755,
+      4576,
+      6732
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      1881,
+      1080,
+      14560
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      2035,
+      828,
+      3120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      2079,
+      44080,
+      65472
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      2163,
+      15840,
+      37100
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      2295,
+      1560,
+      5984
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      2475,
+      780,
+      2992
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      2925,
+      3536,
+      11220
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      4599,
+      18368,
+      23760
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      4599,
+      23760,
+      144832
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      4901,
+      4368,
+      13860
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      5491,
+      41580,
+      46512
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      5643,
+      14160,
+      21476
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      5643,
+      43680,
+      76076
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      6325,
+      528,
+      5796
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      6435,
+      24080,
+      24684
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      7579,
+      8820,
+      17472
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      7885,
+      16320,
+      85932
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      8415,
+      5720,
+      157248
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      8415,
+      157248,
+      643720
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      8789,
+      10560,
+      17748
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      9045,
+      3696,
+      121940
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      9405,
+      2964,
+      9152
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      9405,
+      23600,
+      53196
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      10395,
+      95004,
+      220400
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      10395,
+      63364,
+      327360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      10725,
+      7840,
+      9828
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      10725,
+      4928,
+      30780
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      11753,
+      10296,
+      16800
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      12075,
+      1008,
+      1100
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      12915,
+      36720,
+      290444
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      14715,
+      148148,
+      267120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      15225,
+      17792,
+      308880
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      15939,
+      18460,
+      48720
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      16929,
+      6072,
+      18560
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      17157,
+      4900,
+      23760
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      17325,
+      100320,
+      264404
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      18525,
+      71060,
+      90576
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      19175,
+      112320,
+      293832
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      19305,
+      14112,
+      15400
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      19635,
+      21964,
+      166320
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      20163,
+      33660,
+      332384
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      22473,
+      20864,
+      850080
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      23751,
+      7800,
+      29920
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      24035,
+      30636,
+      70752
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      24225,
+      22304,
+      51480
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      26649,
+      7920,
+      15232
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      26775,
+      50880,
+      176176
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      27027,
+      62700,
+      573040
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      27755,
+      42372,
+      62160
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      28083,
+      43056,
+      105820
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      29601,
+      90480,
+      156032
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      30195,
+      100100,
+      137904
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      32175,
+      169600,
+      339552
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      32375,
+      49896,
+      427200
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      33201,
+      59400,
+      362080
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      34965,
+      62900,
+      358512
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      35075,
+      23760,
+      35604
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      35321,
+      7560,
+      13728
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      35409,
+      54288,
+      79040
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      36309,
+      203680,
+      2414412
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      37835,
+      269280,
+      1244484
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      38475,
+      2964,
+      6160
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      38571,
+      21328,
+      25740
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      39195,
+      1188,
+      16016
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      42471,
+      54280,
+      59040
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      42653,
+      240240,
+      315180
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      46371,
+      210672,
+      1277980
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      46431,
+      269600,
+      3629208
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      47975,
+      84840,
+      107712
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      51129,
+      30080,
+      85800
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      51205,
+      36432,
+      51324
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      52185,
+      19800,
+      302176
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      52611,
+      83952,
+      109340
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      54087,
+      54784,
+      364320
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      57275,
+      8532,
+      36960
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      58425,
+      300608,
+      729144
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      59085,
+      166012,
+      2585616
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      59675,
+      163152,
+      587100
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      60885,
+      302064,
+      820820
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      61215,
+      121264,
+      141120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      61845,
+      9504,
+      31372
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      61975,
+      412920,
+      425568
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      62205,
+      19604,
+      55440
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      62415,
+      145464,
+      362848
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      63063,
+      5320,
+      353760
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      66495,
+      53856,
+      277160
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      66495,
+      146160,
+      313472
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      67575,
+      23936,
+      33120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      67925,
+      86580,
+      332112
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      69165,
+      566720,
+      599748
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      69355,
+      28512,
+      138516
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      69513,
+      41360,
+      83520
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      72611,
+      9180,
+      206448
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      72765,
+      326128,
+      511980
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      73017,
+      141856,
+      5196120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      74745,
+      23085952,
+      186227160
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      77805,
+      30240,
+      141284
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      83475,
+      14500,
+      29568
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      84609,
+      187488,
+      556160
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      85425,
+      810568,
+      839520
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      96075,
+      164164,
+      556320
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      97825,
+      4044096,
+      7655472
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      98549,
+      16380,
+      62832
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      99603,
+      295460,
+      654720
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      100035,
+      16016,
+      207900
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      100125,
+      199056,
+      691708
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      100485,
+      209328,
+      1131020
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      100529,
+      13997160,
+      24177120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      101565,
+      240900,
+      1041392
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      102765,
+      65520,
+      394196
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      103075,
+      28644,
+      281808
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      103095,
+      66528,
+      446600
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      104181,
+      12305540,
+      44120592
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      106227,
+      154660,
+      237120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      108031,
+      212160,
+      289800
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      108405,
+      83804,
+      432960
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      110979,
+      68172,
+      141680
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      111159,
+      122760,
+      176800
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      115115,
+      330372,
+      408096
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      115805,
+      500412,
+      5060016
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      115889,
+      1364352,
+      16745760
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      117117,
+      85956,
+      1096480
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      117469,
+      161040,
+      194220
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      117711,
+      255200,
+      450360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      118035,
+      225492,
+      748880
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      118755,
+      149600,
+      455532
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      119669,
+      481740,
+      1227600
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      128205,
+      28704,
+      247940
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      131157,
+      167440,
+      272580
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      134805,
+      118404,
+      241072
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      135861,
+      5728000,
+      12159180
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      137025,
+      737880,
+      1591744
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      141075,
+      129888,
+      536900
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      141525,
+      806652,
+      1451120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      144837,
+      363440,
+      404700
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      148005,
+      81840,
+      122636
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      151525,
+      22572,
+      56640
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      151803,
+      361200,
+      845020
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      153725,
+      1498380,
+      1622304
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      154671,
+      58400,
+      165528
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      156519,
+      47200,
+      106392
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      157157,
+      593676,
+      942480
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      160185,
+      219600,
+      375232
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      166257,
+      100776,
+      209440
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      167531,
+      168300,
+      3144960
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      168245,
+      495264,
+      533052
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      169575,
+      49088,
+      360360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      171171,
+      112860,
+      429520
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      173565,
+      257796,
+      5465920
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      176715,
+      1077188,
+      1927200
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      177177,
+      38080,
+      47736
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      179333,
+      25344,
+      109140
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      182457,
+      237120,
+      457840
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      185925,
+      191620,
+      1276704
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      186065,
+      310896,
+      3476928
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      186615,
+      321816,
+      983680
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      188859,
+      97812,
+      245440
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      190405,
+      102828,
+      252000
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      191065,
+      81576,
+      1399200
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      191345,
+      853944,
+      2126592
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      191709,
+      773300,
+      1623888
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      192465,
+      145376,
+      2796600
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      195415,
+      47736,
+      3651648
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      200165,
+      277200,
+      970596
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      200385,
+      169312,
+      211200
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      200385,
+      169312,
+      467016
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      200583,
+      9856,
+      61560
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      201285,
+      95004,
+      791120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      201663,
+      186416,
+      262080
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      206625,
+      222200,
+      421344
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      209385,
+      119680,
+      402696
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      209825,
+      223104,
+      293040
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      211327,
+      1358640,
+      2487936
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      211761,
+      1275648,
+      23330800
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      213785,
+      325008,
+      770880
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      214305,
+      46816,
+      122760
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      217217,
+      279744,
+      378000
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      218595,
+      431460,
+      544544
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      219965,
+      684372,
+      761904
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      221805,
+      315172,
+      1165104
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      224025,
+      215072,
+      434304
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      227799,
+      48960,
+      181720
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      229229,
+      1274580,
+      2380560
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      237575,
+      214368,
+      1492920
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      240669,
+      234780,
+      900592
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      242535,
+      560120,
+      713952
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      246675,
+      754000,
+      1734084
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      252637,
+      1422960,
+      3369780
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      260107,
+      774180,
+      1475760
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      263835,
+      97092,
+      1308944
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      263865,
+      3874328,
+      6763680
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      265353,
+      1104320,
+      3686760
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      267813,
+      852720,
+      4326484
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      272745,
+      101952,
+      684400
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      272987,
+      371280,
+      550116
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      273581,
+      25908,
+      95040
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      274275,
+      97152,
+      198220
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      274527,
+      7336,
+      480480
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      274911,
+      157760,
+      526680
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      278355,
+      3508388,
+      4264416
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      287287,
+      216720,
+      369984
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      291885,
+      1521036,
+      3096848
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      295113,
+      133400,
+      2100384
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      296829,
+      857472,
+      950300
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      296989,
+      943920,
+      2484300
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      299145,
+      34632,
+      66976
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      301587,
+      156960,
+      752284
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      301645,
+      201300,
+      204336
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      303195,
+      66700,
+      1050192
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      305877,
+      135700,
+      147600
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      306603,
+      77004,
+      769360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      306891,
+      2821500,
+      4562800
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      308499,
+      588068,
+      1750320
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      316173,
+      167440,
+      12515580
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      316635,
+      120320,
+      204516
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      317889,
+      1134880,
+      39258648
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      318175,
+      3357792,
+      6431880
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      323323,
+      112320,
+      300900
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      325975,
+      1063392,
+      4995144
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      326895,
+      211640,
+      645696
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      330165,
+      672220,
+      3502992
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      331177,
+      483840,
+      1550736
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      331485,
+      350020,
+      379008
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      331721,
+      475200,
+      1914960
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      332469,
+      314160,
+      422300
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      332633,
+      4695600,
+      27536256
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      335049,
+      187200,
+      2734600
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      335825,
+      426360,
+      753984
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      341649,
+      4114240,
+      5538768
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      343827,
+      149500,
+      1050960
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      348957,
+      501600,
+      10339420
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      350493,
+      7531524,
+      8448640
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      352275,
+      485316,
+      1608880
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      354123,
+      934800,
+      1490020
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      356235,
+      3983980,
+      6656832
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      361665,
+      57904,
+      116928
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      362349,
+      267168,
+      30979780
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      362805,
+      1901900,
+      4880304
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      366125,
+      694260,
+      746592
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      370125,
+      699600,
+      4421956
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      373175,
+      1055808,
+      1932840
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      376363,
+      96900,
+      205920
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      384615,
+      3293000,
+      5075136
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      387849,
+      1143040,
+      4451832
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      389367,
+      426880,
+      1190160
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      392535,
+      2069120,
+      2816208
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      400365,
+      1245332,
+      2406624
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      401115,
+      475776,
+      2941268
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      406245,
+      299884,
+      2098800
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      406315,
+      34452,
+      134064
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      407407,
+      8655360,
+      11840400
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      412425,
+      4267872,
+      4657400
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      414869,
+      294492,
+      327600
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      415989,
+      1233980,
+      3321648
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      416075,
+      1106772,
+      2165760
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      419525,
+      1421244,
+      1847040
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      421245,
+      537152,
+      2297700
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      426105,
+      2307360,
+      2619904
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      426173,
+      2873340,
+      2923536
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      430355,
+      134640,
+      948948
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      430911,
+      5748160,
+      6307152
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      432837,
+      2403500,
+      9397200
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      441595,
+      16998540,
+      50649984
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      442035,
+      142912,
+      892620
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      448533,
+      1489620,
+      2845744
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      449757,
+      1439900,
+      2280720
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      450225,
+      5368,
+      163680
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      451269,
+      568480,
+      937860
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      455895,
+      1055488,
+      57255360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      460845,
+      233772,
+      653200
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      461619,
+      261580,
+      1000800
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      462825,
+      109600,
+      130152
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      463095,
+      359040,
+      2530528
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      469395,
+      75152,
+      413364
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      472549,
+      3175380,
+      12180432
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      474045,
+      2837536,
+      8004348
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      474145,
+      72864,
+      143640
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      474903,
+      348920,
+      2503296
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      477369,
+      263120,
+      691008
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      477763,
+      296400,
+      3654540
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      486875,
+      108108,
+      250800
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      489555,
+      875472,
+      996740
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      489991,
+      105600,
+      2110680
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      492765,
+      1890196,
+      12701520
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      495349,
+      180180,
+      215760
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      500175,
+      80080,
+      229824
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      503685,
+      102080,
+      343476
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      504075,
+      461916,
+      5216288
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      504735,
+      623480,
+      1789344
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      508635,
+      497904,
+      627628
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      508875,
+      1444300,
+      2738736
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      512325,
+      1043100,
+      1782352
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      512533,
+      6215220,
+      7694544
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      518661,
+      230100,
+      271040
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      523341,
+      2056912,
+      4357980
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      524349,
+      273840,
+      609620
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      524797,
+      2711280,
+      3672900
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      526311,
+      245520,
+      914048
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      536877,
+      127136,
+      452100
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      539847,
+      42240,
+      63296
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      545675,
+      7650720,
+      12061644
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      556605,
+      457028,
+      1025904
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      561105,
+      759360,
+      1329328
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      564311,
+      128520,
+      459360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      567153,
+      535920,
+      4647104
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      567801,
+      201960,
+      1758400
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      570505,
+      164808,
+      411840
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      570843,
+      234960,
+      1128524
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      574425,
+      134288,
+      732480
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      575575,
+      2152512,
+      5678640
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      576375,
+      204160,
+      1175328
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      581009,
+      4063488,
+      4809240
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      588945,
+      1313128,
+      1805760
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      592999,
+      524160,
+      2700432
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      600357,
+      153076,
+      570960
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      601315,
+      2017008,
+      19445580
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      603075,
+      84420,
+      1570016
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      607725,
+      2627148,
+      6231280
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      607959,
+      286400,
+      25632000
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      611325,
+      264860,
+      562848
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      613795,
+      471276,
+      979440
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      615195,
+      322400,
+      767052
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      615615,
+      2086200,
+      3564704
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      616605,
+      70700,
+      134064
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      617419,
+      835380,
+      946608
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      617715,
+      1723984,
+      3873012
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      625053,
+      277300,
+      848160
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      631125,
+      209300,
+      644688
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      631533,
+      514080,
+      2257244
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      636115,
+      708180,
+      2203344
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      636361,
+      29388000,
+      40811400
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      638685,
+      86508,
+      102256
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      641355,
+      509860,
+      880992
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      642915,
+      140448,
+      64886900
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      645975,
+      230112,
+      256360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      647955,
+      978576,
+      1798940
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      657041,
+      251160,
+      465120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      667575,
+      390816,
+      1343320
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      667755,
+      599676,
+      1675600
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      673475,
+      77268,
+      99360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      683675,
+      2368080,
+      10764468
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      685425,
+      631072,
+      3674880
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      686565,
+      1712580,
+      3991328
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      689481,
+      146960,
+      1110720
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      699567,
+      3345056,
+      9719640
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      700557,
+      1848924,
+      2141360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      712725,
+      102340,
+      643104
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      720005,
+      2661660,
+      3782064
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      720291,
+      1029600,
+      1175300
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      720375,
+      2200352,
+      59852520
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      733623,
+      801864,
+      3053120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      735885,
+      823680,
+      1814516
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      736255,
+      539352,
+      1815840
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      749133,
+      701760,
+      2079844
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      749595,
+      1187316,
+      3801200
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      750295,
+      154440,
+      308448
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      758043,
+      336300,
+      1902160
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      772145,
+      1041408,
+      4848000
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      777483,
+      2536380,
+      4145200
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      779331,
+      4117680,
+      4493500
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      784125,
+      2115828,
+      5159440
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      799389,
+      351648,
+      452980
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      803471,
+      7374840,
+      14145120
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      806949,
+      284700,
+      437360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      807675,
+      252000,
+      401212
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      811965,
+      181792,
+      272844
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      820105,
+      1619904,
+      2502072
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      828723,
+      1451164,
+      12831840
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      833745,
+      492800,
+      504648
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      838071,
+      7846240,
+      10690680
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      839475,
+      432432,
+      1947500
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      839575,
+      216720,
+      272832
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      847665,
+      1631872,
+      1705704
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      851499,
+      580060,
+      799920
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      853655,
+      812448,
+      1339464
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      855855,
+      3362304,
+      4511360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      859815,
+      68672,
+      313896
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      863811,
+      391248,
+      2966660
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      865305,
+      83776,
+      1244760
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      873015,
+      638176,
+      18547200
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      876645,
+      774384,
+      2433860
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      884247,
+      5930496,
+      36713600
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      894861,
+      406980,
+      2026640
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      904797,
+      2953104,
+      24404380
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      908105,
+      943488,
+      1029600
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      910665,
+      776776,
+      7915200
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      918099,
+      118000,
+      265980
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      922077,
+      1721764,
+      2574000
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      933075,
+      332384,
+      837540
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      935253,
+      761904,
+      1967420
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      935715,
+      80496,
+      380380
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      939339,
+      2889348,
+      4319840
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      950797,
+      4326300,
+      12735360
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      954771,
+      403172,
+      5377680
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      963699,
+      8061300,
+      22432160
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      968253,
+      328320,
+      430996
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      970437,
+      1487200,
+      6195420
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      970783,
+      66456,
+      542400
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      978167,
+      4068240,
+      12718656
+    ],
+    "perfect": false,
+    "excluded": []
+  },
+  {
+    "edges": [
+      992405,
+      914628,
+      1049040
+    ],
+    "perfect": false,
+    "excluded": []
+  }
+]

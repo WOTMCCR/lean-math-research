@@ -1,0 +1,85 @@
+PASS: checksums, lockfiles, ten upstream files, source scan
+PASS: transformed files and upstream-facing proof
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Upstream dependency: PolyCharP
+Upstream dependency: PolyNegOne
+Upstream dependency: PolyPythagoras
+Upstream dependency: PolyGenusOne
+Upstream dependency: Basic
+Upstream dependency: CongruentRank
+Upstream dependency: ConfigCuboid
+Upstream dependency: PolynomialCuboid
+Upstream dependency: PolyQuadraticEdge
+Upstream dependency: PolyTwoRootGeneral
+Proof: Sparse
+'Hexagon.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.span_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.Hex.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.Hex.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.trailing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.before_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.low_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.low_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.high_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.relation_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.left_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.bottom_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.top_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.expand_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.chain_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.no_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse 20 checks: only standard Lean axioms
+replaying Sparse
+Proof: Boundary
+'PerfectCuboid.PolyCharP.charTwo_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Boundary 1 checks: only standard Lean axioms
+replaying Boundary
+Proof: TwoRoot
+'PerfectCuboid.PolyTwoRootGeneral.no_relation_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.PolyTwoRootGeneral.exists_parallel_of_edge_X_pow_mul_X_sub_one_pow_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyTwoRootGeneral.exists_parallel_of_two_root_edge_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyCharP.IsNondegCuboid.proportional_of_two_root_edge_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyCharP.IsNondegCuboid.proportional_of_splits_roots_card_le_two_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyCharP.IsNondegCuboid.proportional_of_roots_card_le_two_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyCharP.IsNondegCuboid.proportional_of_two_root_space_diag_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.PolyCharP.IsCuboid.proportional_of_two_root_edge_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TwoRoot 8 checks: only standard Lean axioms
+replaying TwoRoot
+Proof: Mobius
+'PerfectCuboid.Projective.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.Projective.roots_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Mobius 2 checks: only standard Lean axioms
+replaying Mobius
+Proof: Projective
+'PerfectCuboid.Projective.points_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.Projective.edge_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.Projective.four_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.Projective.geometric_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Projective 4 checks: only standard Lean axioms
+replaying Projective
+Proof: Answers
+'PerfectCuboid.split_two_iff_char_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.rational_two_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.Projective.geometric_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Answers 3 checks: only standard Lean axioms
+replaying Answers
+replaying Answers with --fresh
+PASS. Output: out/check.N1plk0

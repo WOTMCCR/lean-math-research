@@ -1,0 +1,95 @@
+PASS upstream unchanged: Basic.lean 28874551b166e4e19e50c4114da70a97db1b2b86301c2a12e0f06d9574b16cf7
+PASS upstream unchanged: EdgePrimePower.lean 0797372a4b8b7fc273abdaba1c92b031c10d94556daca8b278b62c7239824755
+PASS upstream unchanged: BrickPrimePower.lean 6ddfd16f07380a2ee51cd16e426a0ae35a704ca9ce8a4352225c23e6dee86446
+removed duplicate definition in copy: BrickReduction.lean def BrickEq
+removed duplicate definition in copy: Source.lean structure IsEulerBrick
+=== upstream: Basic ===
+=== upstream: EdgePrimePower ===
+=== upstream: BrickPrimePower ===
+=== proof: Foundation ===
+'EulerBrick.question_iff' depends on axioms: [propext, Quot.sound]
+'EulerBrick.euler_example' depends on axioms: [propext, Quot.sound]
+'EulerBrick.not_perfect_example' depends on axioms: [propext, Quot.sound]
+=== proof: PrimeTerminal ===
+=== proof: PrimeDescent ===
+'PrimeBrick.solve_pell' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: BrickReduction ===
+'PerfectCuboid.BrickPrimePower.BrickEq.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.BrickEq.not_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.BrickEq.dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.BrickEq.four_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: BrickLeg ===
+'EulerBrick.IsEulerBrick.power_edge_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsEulerBrick.no_power_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Orbit ===
+'PrimeBrick.sequence_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.index_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Digits ===
+'PrimeBrick.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.digit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.BrickEq.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Fast ===
+=== proof: Exclude ===
+'PrimeBrick.Cert.good.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.BrickEq.no_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Table ===
+=== proof: Cover ===
+'PrimeBrick.Cert.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Trillion ===
+'PerfectCuboid.BrickPrimePower.BrickEq.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.BrickEq.trillion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsEulerBrick.power_edge_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsEulerBrick.no_small_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Quartic ===
+'PrimeBrick.taylor4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.index4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.ratio4' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Shape ===
+'PerfectCuboid.BrickPrimePower.BrickEq.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.BrickEq.quintillion' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: DirectLarge ===
+'EulerBrick.IsEulerBrick.no_small_power_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Source ===
+'PerfectCuboid.source_equiv' depends on axioms: [propext, Quot.sound]
+'PerfectCuboid.exists_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Quadratic ===
+'PrimeBrick.Logs.root_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.abs_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: LogGrowth ===
+'PrimeBrick.Logs.growth_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Arch ===
+'PrimeBrick.Logs.orbit_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.orbit_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Coeff ===
+'PrimeBrick.Logs.args_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.sizes_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.exps_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.mapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.sizes_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Scale ===
+'PrimeBrick.Logs.constant3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: ConjectureE ===
+'Matveev.matveev_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBrick.Logs.orbit_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.no_brick_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.no_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.conjecture_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsEulerBrick.no_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== proof: Sharp ===
+'EulerBrick.IsEulerBrick.no_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsEulerBrick.two_prime_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.sharp_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.sharp_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.BrickPrimePower.exists_isEulerBrick_prime_pow_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PerfectCuboid.BrickPrimePower.direct_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DirectOriginal
+PASS: direct original reduction and kernel module replay.
+replaying DirectOriginal with --fresh
+PASS: direct original reduction, empty-environment kernel replay.

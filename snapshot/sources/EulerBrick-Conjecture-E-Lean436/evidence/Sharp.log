@@ -1,0 +1,4 @@
+'EulerBrick.IsEulerBrick.no_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.IsEulerBrick.two_prime_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.sharp_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBrick.sharp_even' depends on axioms: [propext, Classical.choice, Quot.sound]

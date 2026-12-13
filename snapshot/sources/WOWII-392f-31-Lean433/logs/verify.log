@@ -1,0 +1,37 @@
+PASS Graph392 378d2eb9266f7ba414dd9789db7367fd44e9abd63bcbfc0127144d3e7f3b6caf
+PASS Direct392 069338421bb59878eec6c8d2daa650954029f2564d2f5315070ab14c15c25ff4
+PASS pinned upstream; explicit negation at Type 0, opening the binders only
+PASS local block: exempt 0, all 512 subsets tested, feasible: 101 minimum: 5
+PASS k=3, n=31, edges=44, gamma2=17, matching=14, matching_R=0, X=2, gap=1
+PASS k=5, n=49, edges=72, gamma2=27, matching=22, matching_R=0, X=2, gap=3
+PASS k=17, n=157, edges=240, gamma2=87, matching=70, matching_R=0, X=2, gap=15
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Build completed successfully (8993 jobs).
+'Root392.local_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.matching_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.matching_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.gamma_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.thirty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.gamma_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.no_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.not_conjecture392f' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Graph392
+PASS: Graph392 original statement negated, warnings-as-errors, axiom audit, and leanchecker module replay.
+'Root392.local_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.matching_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.matching_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.gamma_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.thirty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.gamma_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.no_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root392.not_conjecture392f' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Direct392
+PASS: Direct392 original statement negated, warnings-as-errors, axiom audit, and leanchecker module replay.
+replaying Graph392 with --fresh
+PASS: leanchecker --fresh Graph392 from an empty environment.

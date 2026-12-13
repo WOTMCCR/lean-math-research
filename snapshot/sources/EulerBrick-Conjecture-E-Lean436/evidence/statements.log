@@ -1,0 +1,6 @@
+VERBATIM def IsEulerBrick Foundation
+VERBATIM def IsPerfectCuboid Foundation
+VERBATIM structure IsEulerBrick Source
+VERBATIM def BrickEq BrickReduction
+NEGATION theorem conjecture_E {p : ℕ} (hp : p.Prime) : ¬ ∃ k b c, IsEulerBrick (p ^ k) b c
+NEGATION theorem no_equation {p : ℕ} (hp : p.Prime) : ¬ ∃ m s, 0 < m ∧ 0 < s ∧ BrickEq p m s

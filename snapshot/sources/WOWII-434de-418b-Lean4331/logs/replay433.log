@@ -1,0 +1,36 @@
+Git blob checks: 15 files from 9bc65daced6ad17f08f3fada894af359ce75c38b
+AllDirect.lean verbatim WrittenOnTheWallII.GraphConjecture418b.conjecture418b
+AllDirect.lean verbatim WrittenOnTheWallII.GraphConjecture434d.conjecture434d
+AllDirect.lean verbatim WrittenOnTheWallII.GraphConjecture434e.conjecture434e
+AllDirect.lean sha256 15a1c660ff36696741a8aff343aae7504ebd7dae4711df0f949e299b759a0fd7
+Proofs.lean verbatim WrittenOnTheWallII.GraphConjecture418b.conjecture418b
+Proofs.lean verbatim WrittenOnTheWallII.GraphConjecture434d.conjecture434d
+Proofs.lean verbatim WrittenOnTheWallII.GraphConjecture434e.conjecture434e
+Proofs.lean sha256 df3d4cc5fc03a5b188023af947b09cb10e15638f85fb2d82f0c13a1879768afd
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Build completed successfully (8993 jobs).
+'PathExcess.arbitrary_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenOnTheWallII.GraphConjecture418b.conjecture418b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterBound.core_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterBound.eccentricity_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterBound.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenOnTheWallII.GraphConjecture434e.conjecture434e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingBound.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingBound.arbitrary_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenOnTheWallII.GraphConjecture434d.conjecture434d' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AllDirect
+PASS: AllDirect original signatures, warnings-as-errors, axiom audit, and leanchecker module replay.
+'PathExcess.arbitrary_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenOnTheWallII.GraphConjecture418b.conjecture418b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterBound.core_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterBound.eccentricity_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterBound.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenOnTheWallII.GraphConjecture434e.conjecture434e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingBound.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingBound.arbitrary_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenOnTheWallII.GraphConjecture434d.conjecture434d' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Proofs
+PASS: Proofs original signatures, warnings-as-errors, axiom audit, and leanchecker module replay.
+replaying Proofs with --fresh
+PASS: leanchecker --fresh Proofs from an empty environment.

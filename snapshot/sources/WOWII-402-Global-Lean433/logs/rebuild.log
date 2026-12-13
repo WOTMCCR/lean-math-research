@@ -1,0 +1,317 @@
+PASS Graph402 267c3d0724e870115e1dd8b45780995e2d4a2a509aff24ef4e867c5514287e37
+PASS Direct402 35c5e36b1494520ecd94f1b307ae0cc18088c8f4b1376be97f5f25f6046b30f6
+PASS Envelope402 47a127e5f48ce9a7e1c3fcd5a359c2ce51acb098121b6b3486b5a9892310244b
+PASS: source pins and exact negation after opening binders at Type 0.
+Eleven: n=11 edges=20 subsets=2048 min=2 max=6 I=0 X=0 total=2 gamma2=5 gap=1 feasible_total=975 feasible_gamma2=448
+Root: n=9 edges=19 subsets=512 min=2 max=5 I=0 X=0 total=2 gamma2=4 gap=0 feasible_total=281 feasible_gamma2=220
+Root: n=13 edges=35 subsets=8192 min=2 max=7 I=0 X=0 total=2 gamma2=5 gap=1 feasible_total=4173 feasible_gamma2=2458
+Root: n=17 edges=55 subsets=131072 min=2 max=9 I=0 X=0 total=2 gamma2=6 gap=2 feasible_total=65725 feasible_gamma2=28348
+Linear: n=7 edges=9 subsets=128 min=1 max=4 I=1 X=0 total=2 gamma2=3 gap=-3 feasible_total=48 feasible_gamma2=21
+Linear: n=11 edges=17 subsets=2048 min=1 max=6 I=1 X=0 total=2 gamma2=5 gap=-1 feasible_total=768 feasible_gamma2=135
+Linear: n=15 edges=25 subsets=32768 min=1 max=8 I=1 X=0 total=2 gamma2=7 gap=1 feasible_total=12288 feasible_gamma2=987
+Linear: n=18 edges=31 subsets=262144 min=1 max=10 I=1 X=0 total=2 gamma2=8 gap=2 feasible_total=98304 feasible_gamma2=4983
+Even: n=8 edges=14 subsets=256 min=1 max=5 I=1 X=0 total=2 gamma2=4 gap=-2 feasible_total=91 feasible_gamma2=52
+Even: n=10 edges=19 subsets=1024 min=1 max=6 I=1 X=0 total=2 gamma2=5 gap=-1 feasible_total=373 feasible_gamma2=132
+Even: n=12 edges=24 subsets=4096 min=1 max=7 I=1 X=0 total=2 gamma2=6 gap=0 feasible_total=1513 feasible_gamma2=350
+Even: n=14 edges=29 subsets=16384 min=1 max=8 I=1 X=0 total=2 gamma2=7 gap=1 feasible_total=6097 feasible_gamma2=960
+Even: n=16 edges=34 subsets=65536 min=1 max=9 I=1 X=0 total=2 gamma2=8 gap=2 feasible_total=24481 feasible_gamma2=2702
+Even: n=18 edges=39 subsets=262144 min=1 max=10 I=1 X=0 total=2 gamma2=9 gap=3 feasible_total=98113 feasible_gamma2=7752
+PASS: independent exhaustive subset checks.
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Build completed successfully (8993 jobs).
+'Root402.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.isolates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.total_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.gamma_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.not_conjecture402' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper402.extension_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper402.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper402.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper402.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Linear402.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Linear402.prescribed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Linear402.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Linear402.sharp_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Graph402
+PASS: Graph402, exact negation, 25 axiom checks, warnings-as-errors, kernel module replay.
+'Root402.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.isolates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.total_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.gamma_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root402.not_conjecture402' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eleven402.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper402.extension_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper402.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper402.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper402.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Linear402.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Linear402.prescribed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Linear402.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Linear402.sharp_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Direct402
+PASS: Direct402, exact negation, 25 axiom checks, warnings-as-errors, kernel module replay.
+'Sharp402.neighborhood_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp402.clean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp402.degree_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp402.sharp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp402.all_but_even_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp402.sharp_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp402.optimal_every_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairs402.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairs402.Pairing.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairs402.Pairing.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact402.top_isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact402.other_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact402.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact402.top_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact402.large_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact402.no_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact402.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact402.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact402.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Envelope402
+PASS: Envelope402, 19 axiom checks, warnings-as-errors, kernel module replay.
+Proof: Cheap402
+'Cheap402.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cheap402.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cheap402.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cheap402.high_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cheap402.degree_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cheap402.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cheap402.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cheap402.no_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Cheap402 8 axiom checks, standard only.
+replaying Cheap402
+Proof: Square402
+'Square402.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.rhs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.cycle_onto' depends on axioms: [propext]
+'Square402.fibre_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.every_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Square402 10 axiom checks, standard only.
+replaying Square402
+Proof: SquareExact402
+'Square402.total_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.lower_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.gamma_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.params' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: SquareExact402 4 axiom checks, standard only.
+replaying SquareExact402
+Proof: TwoSided402
+'Square402.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.tune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square402.sharp_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cheap402.strict_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cheap402.quadratic_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cheap402.sharp_no_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: TwoSided402 6 axiom checks, standard only.
+replaying TwoSided402
+Proof: Cutoff402
+'Cutoff402.resources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff402.absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff402.full_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff402.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Cutoff402 4 axiom checks, standard only.
+replaying Cutoff402
+Proof: Booster402
+'Booster402.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Booster402.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Booster402.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Booster402.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Booster402.saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Booster402.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Booster402 6 axiom checks, standard only.
+replaying Booster402
+Proof: Near402
+'Booster402.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Booster402.tune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Booster402.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Booster402.within_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Near402 4 axiom checks, standard only.
+replaying Near402
+Proof: BoosterExact402
+'Booster402.total_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Booster402.gamma_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Booster402.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: BoosterExact402 3 axiom checks, standard only.
+replaying BoosterExact402
+Proof: Strict402
+'Fine402.strict_greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.strict_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Strict402 2 axiom checks, standard only.
+replaying Strict402
+Proof: Pressure402
+'Fine402.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.large_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.five_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Pressure402 4 axiom checks, standard only.
+replaying Pressure402
+Proof: Peaks402
+'Fine402.other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.min_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.three_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Peaks402 4 axiom checks, standard only.
+replaying Peaks402
+Proof: Plus402
+'Fine402.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.all_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.exact_off_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Plus402 4 axiom checks, standard only.
+replaying Plus402
+Proof: Local402
+'Fine402.handshake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.strict_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.ex_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.in_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Local402 5 axiom checks, standard only.
+replaying Local402
+Proof: Budget402
+'Fine402.size_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.peak_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.two_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.tight_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Budget402 4 axiom checks, standard only.
+replaying Budget402
+Proof: Edge402
+'Fine402.five_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Edge402 3 axiom checks, standard only.
+replaying Edge402
+Proof: Triad402
+'Triad402.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triad402.dp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triad402.dk' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Triad402 3 axiom checks, standard only.
+replaying Triad402
+Proof: TriadLayers402
+'Triad402.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triad402.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triad402.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triad402.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: TriadLayers402 4 axiom checks, standard only.
+replaying TriadLayers402
+Proof: TriadCost402
+'Triad402.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triad402.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triad402.saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: TriadCost402 3 axiom checks, standard only.
+replaying TriadCost402
+Proof: TriadLower402
+'Triad402.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: TriadLower402 1 axiom checks, standard only.
+replaying TriadLower402
+Proof: Packing402
+'Triad402.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triad402.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triad402.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triad402.mark_inj' depends on axioms: [propext, Quot.sound]
+'Triad402.tune' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Packing402 5 axiom checks, standard only.
+replaying Packing402
+Proof: Optimal402
+'Fine402.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.attain_basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.attain_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fine402.exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Optimal402 5 axiom checks, standard only.
+replaying Optimal402
+Proof: Stop402
+'Stop402.deficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stop402.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stop402.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Stop402 3 axiom checks, standard only.
+replaying Stop402
+Proof: Axis402
+'Global402.Axis.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.Axis.Frame.loose' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Axis402 2 axiom checks, standard only.
+replaying Axis402
+Proof: Count402
+'Global402.Axis.Frame.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.Axis.Frame.force_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.Axis.Frame.Tight.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Count402 3 axiom checks, standard only.
+replaying Count402
+Proof: Large402
+'Global402.Axis.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.Axis.Frame.Tight.fix_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Large402 2 axiom checks, standard only.
+replaying Large402
+Proof: Small402
+'Global402.Axis.Frame.Tight.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.Axis.Frame.Tight.Corner.linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Small402 2 axiom checks, standard only.
+replaying Small402
+Proof: Image402
+'Global402.Axis.Frame.Tight.Corner.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.Axis.Frame.Tight.Corner.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Image402 2 axiom checks, standard only.
+replaying Image402
+Proof: Spare402
+'Global402.Axis.Frame.Tight.Corner.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.Axis.Frame.Tight.Corner.bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.Axis.Frame.Tight.Corner.fix_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.Axis.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Spare402 4 axiom checks, standard only.
+replaying Spare402
+Proof: Total402
+'Global402.isolated_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.pendant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Total402 4 axiom checks, standard only.
+replaying Total402
+Proof: Even402
+'Even402.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even402.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even402.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Even402 3 axiom checks, standard only.
+replaying Even402
+Proof: Absolute402
+'Even402.lower_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even402.gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.exact_with_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global402.exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: Absolute402 5 axiom checks, standard only.
+replaying Absolute402
+replaying BoosterExact402 with --fresh
+replaying Optimal402 with --fresh
+replaying Absolute402 with --fresh
+PASS: the 31 extra modules, 122 axiom checks, warnings-as-errors, kernel module replay.
+replaying Envelope402 with --fresh
+PASS: leanchecker --fresh Envelope402 from an empty environment.

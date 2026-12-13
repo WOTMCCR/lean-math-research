@@ -1,0 +1,2086 @@
+{
+  "sha": "4ecdc9f1dc6bac40a7f61ca41f620b176704e550",
+  "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/trees/4ecdc9f1dc6bac40a7f61ca41f620b176704e550",
+  "tree": [
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9aae1158998d74948c33c7e01c2cb0afe46bf6e1",
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/trees/9aae1158998d74948c33c7e01c2cb0afe46bf6e1"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "17b954e2ca57d00f85d2f75554f12e4a253656bd",
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/trees/17b954e2ca57d00f85d2f75554f12e4a253656bd"
+    },
+    {
+      "path": ".github/workflows/docs.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e197a289a00d787537f45275df4098ca7654c85",
+      "size": 5393,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9e197a289a00d787537f45275df4098ca7654c85"
+    },
+    {
+      "path": ".github/workflows/lean_action_ci.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94cd6e6a76eb7f87535e278d6643f1cf4a51e3e2",
+      "size": 714,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/94cd6e6a76eb7f87535e278d6643f1cf4a51e3e2"
+    },
+    {
+      "path": ".github/workflows/update.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96b7622a72a1c6d92e3927a2f494656c0797fc00",
+      "size": 1950,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/96b7622a72a1c6d92e3927a2f494656c0797fc00"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfb30ec8c762cc74d4ee1593ab48fc091d04ca4c",
+      "size": 7,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/bfb30ec8c762cc74d4ee1593ab48fc091d04ca4c"
+    },
+    {
+      "path": "CITATION.cff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb6924afb75d11bdd18e6646de145090f8eb1e5a",
+      "size": 1693,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/bb6924afb75d11bdd18e6646de145090f8eb1e5a"
+    },
+    {
+      "path": "CLAUDE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62f852b8128fe4acc7fc2448d77d81be7008f3eb",
+      "size": 1174,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/62f852b8128fe4acc7fc2448d77d81be7008f3eb"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d44d97c5a7f5621e304adf0742d1a8ca791b2c8d",
+      "size": 1443,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/d44d97c5a7f5621e304adf0742d1a8ca791b2c8d"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dada3edaf50dbc082c9a125058f25def75e625a",
+      "size": 11357,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/8dada3edaf50dbc082c9a125058f25def75e625a"
+    },
+    {
+      "path": "Matveev.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a95087530044165958e3d50ba16dc9af8428c668",
+      "size": 5838,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/a95087530044165958e3d50ba16dc9af8428c668"
+    },
+    {
+      "path": "Matveev",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bfa6b32a120aca9d8be30662531d6e74f0b3f8c7",
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/trees/bfa6b32a120aca9d8be30662531d6e74f0b3f8c7"
+    },
+    {
+      "path": "Matveev/AdditiveForm.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "857b62c623efd26e7a5ebacf8a07be2cfb677378",
+      "size": 24931,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/857b62c623efd26e7a5ebacf8a07be2cfb677378"
+    },
+    {
+      "path": "Matveev/Apply192.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc44fee75b4676aa9c12f7ee350987a1f0803100",
+      "size": 4830,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/dc44fee75b4676aa9c12f7ee350987a1f0803100"
+    },
+    {
+      "path": "Matveev/ApproxSchwarz.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84cc933196b4e80395f5596d393af3b3a1e4b4d7",
+      "size": 20750,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/84cc933196b4e80395f5596d393af3b3a1e4b4d7"
+    },
+    {
+      "path": "Matveev/ApproxSchwarzNat.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a9eaa7b75f82c9b08fd376fc706ae61f24b02e0",
+      "size": 9401,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/2a9eaa7b75f82c9b08fd376fc706ae61f24b02e0"
+    },
+    {
+      "path": "Matveev/ApproxSchwarzSharp.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e75486fd285d0be351b0a830a4a9435a23e393d9",
+      "size": 12111,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/e75486fd285d0be351b0a830a4a9435a23e393d9"
+    },
+    {
+      "path": "Matveev/AssembleY.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d568907b695e7ef9b07551cb3d1cc6cea2c446e1",
+      "size": 8232,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/d568907b695e7ef9b07551cb3d1cc6cea2c446e1"
+    },
+    {
+      "path": "Matveev/Assembly20.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b9bd1b86e07a2271d70b400b09f7aa812048884",
+      "size": 2759,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/5b9bd1b86e07a2271d70b400b09f7aa812048884"
+    },
+    {
+      "path": "Matveev/AuxFunctions.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "905f8c936d531d6977204085c1585ae434199837",
+      "size": 25578,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/905f8c936d531d6977204085c1585ae434199837"
+    },
+    {
+      "path": "Matveev/AuxHyp.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "670dbd48702c8c95ed9de55068dac2bf3a51e421",
+      "size": 5725,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/670dbd48702c8c95ed9de55068dac2bf3a51e421"
+    },
+    {
+      "path": "Matveev/AuxSystem.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9359ca74fc64feebe5cb805c85a564ba8d979b87",
+      "size": 5830,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9359ca74fc64feebe5cb805c85a564ba8d979b87"
+    },
+    {
+      "path": "Matveev/Baker",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cc0b1adb0895216b33555845bd4a1cbad7a45300",
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/trees/cc0b1adb0895216b33555845bd4a1cbad7a45300"
+    },
+    {
+      "path": "Matveev/Baker/AuxFunction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98653b590c1b77415dbd7eb73e4c39719873bab7",
+      "size": 6973,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/98653b590c1b77415dbd7eb73e4c39719873bab7"
+    },
+    {
+      "path": "Matveev/Baker/AuxGen.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae25c93712ba2cb3bfa6dc685342cd7cf52316b6",
+      "size": 9377,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/ae25c93712ba2cb3bfa6dc685342cd7cf52316b6"
+    },
+    {
+      "path": "Matveev/Baker/Elimination.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b4719aabf37966497b65111bb7d1d44f7d46d7c",
+      "size": 7239,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/6b4719aabf37966497b65111bb7d1d44f7d46d7c"
+    },
+    {
+      "path": "Matveev/Baker/Extraction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db0b2019137c1abe5f4b0fd46361ed12e50b56ac",
+      "size": 12160,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/db0b2019137c1abe5f4b0fd46361ed12e50b56ac"
+    },
+    {
+      "path": "Matveev/Baker/ExtrapCh3.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "486406b04a29f3324722def7b4a6d7ca51696e9a",
+      "size": 10650,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/486406b04a29f3324722def7b4a6d7ca51696e9a"
+    },
+    {
+      "path": "Matveev/Baker/Extrapolation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42ae6ac460858b43094cfc261242536e9db0e934",
+      "size": 5786,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/42ae6ac460858b43094cfc261242536e9db0e934"
+    },
+    {
+      "path": "Matveev/Baker/IntegralTerms.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b450f2991128e660cda63224667e6896dffcc50",
+      "size": 12293,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/4b450f2991128e660cda63224667e6896dffcc50"
+    },
+    {
+      "path": "Matveev/Baker/Lemma2.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "686a0a53895153c372cd840ab646df613a82497e",
+      "size": 22576,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/686a0a53895153c372cd840ab646df613a82497e"
+    },
+    {
+      "path": "Matveev/Baker/Lemma4.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "148b9bfbfb0b20dc8355ca6f1466f8f3f39bf069",
+      "size": 15115,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/148b9bfbfb0b20dc8355ca6f1466f8f3f39bf069"
+    },
+    {
+      "path": "Matveev/Baker/Lemma5.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6f8d2d7ae228085c524e67c52ff65cfa7e0ee94",
+      "size": 15723,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/d6f8d2d7ae228085c524e67c52ff65cfa7e0ee94"
+    },
+    {
+      "path": "Matveev/Baker/Lemma6.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "788d4b76c89060d8450a22729c2d474701e293cc",
+      "size": 15494,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/788d4b76c89060d8450a22729c2d474701e293cc"
+    },
+    {
+      "path": "Matveev/Baker/Lemma6Ch3.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c5253c5f60d14ad4e9d508affcc78d2f65c99bc",
+      "size": 5627,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/4c5253c5f60d14ad4e9d508affcc78d2f65c99bc"
+    },
+    {
+      "path": "Matveev/Baker/Lemma6Logs.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc8094d8b482d72d5e0d57944d19e0d290472dc2",
+      "size": 11627,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/fc8094d8b482d72d5e0d57944d19e0d290472dc2"
+    },
+    {
+      "path": "Matveev/Baker/Lemma6Numerics.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52c0db6aa31cb4269733b21de688a62e87503504",
+      "size": 21113,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/52c0db6aa31cb4269733b21de688a62e87503504"
+    },
+    {
+      "path": "Matveev/Baker/Lemma6Step.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "099b8242d43598dca4aae982b6d268ac90834417",
+      "size": 21299,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/099b8242d43598dca4aae982b6d268ac90834417"
+    },
+    {
+      "path": "Matveev/Baker/Lemma7.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36276fecce80f08e337be372224280353b191ac6",
+      "size": 5258,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/36276fecce80f08e337be372224280353b191ac6"
+    },
+    {
+      "path": "Matveev/Baker/Lemma7Main.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c29d308bca77a6182e249c9f472250247157ef1",
+      "size": 5912,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9c29d308bca77a6182e249c9f472250247157ef1"
+    },
+    {
+      "path": "Matveev/Baker/Lemma7Numerics.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b1559a0975e45e852cb6af1f9849239da385caa",
+      "size": 27400,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/1b1559a0975e45e852cb6af1f9849239da385caa"
+    },
+    {
+      "path": "Matveev/Baker/Lemma8.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07ed34cc2819d9b15f9b3f07348d923ae43f2ece",
+      "size": 19426,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/07ed34cc2819d9b15f9b3f07348d923ae43f2ece"
+    },
+    {
+      "path": "Matveev/Baker/LiouvilleBox.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "735d4439c211e18c6ffe20057b554a295f584328",
+      "size": 5860,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/735d4439c211e18c6ffe20057b554a295f584328"
+    },
+    {
+      "path": "Matveev/Baker/LiouvilleFrac.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d4ce97f9e60913a1105f358c2772834a62b7d40",
+      "size": 16798,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/4d4ce97f9e60913a1105f358c2772834a62b7d40"
+    },
+    {
+      "path": "Matveev/Baker/MainStep.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff25fb2cc0abd42d7823c016fa48981b93a6efe0",
+      "size": 10269,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/ff25fb2cc0abd42d7823c016fa48981b93a6efe0"
+    },
+    {
+      "path": "Matveev/Baker/Params.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a02164d214e9dd77d5ac5397f05118a57070bc0",
+      "size": 13761,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/4a02164d214e9dd77d5ac5397f05118a57070bc0"
+    },
+    {
+      "path": "Matveev/Baker/QFormula.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dc1309dfeff4b3185542cf8f10b9e776c679624",
+      "size": 2904,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/4dc1309dfeff4b3185542cf8f10b9e776c679624"
+    },
+    {
+      "path": "Matveev/Baker/Relation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "050322d65d58f1d6a157e58e0683d6b5106bdac9",
+      "size": 12829,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/050322d65d58f1d6a157e58e0683d6b5106bdac9"
+    },
+    {
+      "path": "Matveev/Baker/SiegelCh3.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d0780526f69a171c436ef53212b7dffc83e55cb",
+      "size": 17634,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/3d0780526f69a171c436ef53212b7dffc83e55cb"
+    },
+    {
+      "path": "Matveev/Baker/SizeBox.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d89159e4eb9f4b9f845100a87d43f44cc86f2fc1",
+      "size": 9737,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/d89159e4eb9f4b9f845100a87d43f44cc86f2fc1"
+    },
+    {
+      "path": "Matveev/Baker/SizeBox3.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d71538efce77bcdb29af76e2dc7a0555b04b6d09",
+      "size": 11662,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/d71538efce77bcdb29af76e2dc7a0555b04b6d09"
+    },
+    {
+      "path": "Matveev/Baker/SmallFrac.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d176261bb32992d82d425603e94c4af44e6e797",
+      "size": 10099,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/7d176261bb32992d82d425603e94c4af44e6e797"
+    },
+    {
+      "path": "Matveev/Baker/Theorem21.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "444efa1d0f964d7751f4ea8803a92bbbf5f86305",
+      "size": 9358,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/444efa1d0f964d7751f4ea8803a92bbbf5f86305"
+    },
+    {
+      "path": "Matveev/Baker/Theorem31.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c5e9c5bb885794f9942bce907497ce016e6bc00",
+      "size": 10972,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/7c5e9c5bb885794f9942bce907497ce016e6bc00"
+    },
+    {
+      "path": "Matveev/Baker/UpperBound.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0893b66e2d5bcfc7347ae146a86976718429fb40",
+      "size": 2050,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/0893b66e2d5bcfc7347ae146a86976718429fb40"
+    },
+    {
+      "path": "Matveev/Baker/Values.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b69c802cbe0f283bcf2281b7df6b5ec7a0aa59a8",
+      "size": 5493,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/b69c802cbe0f283bcf2281b7df6b5ec7a0aa59a8"
+    },
+    {
+      "path": "Matveev/Baker/ValuesBaker.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72177f47a0a900346596ccbc6a973e2ec3deca92",
+      "size": 4448,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/72177f47a0a900346596ccbc6a973e2ec3deca92"
+    },
+    {
+      "path": "Matveev/Baker/ValuesBakerPlaces.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "653eddec29af30f18b2aa363e28f8740d62ed549",
+      "size": 11488,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/653eddec29af30f18b2aa363e28f8740d62ed549"
+    },
+    {
+      "path": "Matveev/Baker/ValuesFrac.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd4e3fdc8f78042e7ca9ccefcaf7b0f31b16e855",
+      "size": 9148,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/dd4e3fdc8f78042e7ca9ccefcaf7b0f31b16e855"
+    },
+    {
+      "path": "Matveev/Baker/ValuesGen.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b139bf418648679d20da53a265bbc9c5c5b427dc",
+      "size": 7845,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/b139bf418648679d20da53a265bbc9c5c5b427dc"
+    },
+    {
+      "path": "Matveev/Baker/ValuesHeight.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6822867b3a564e4fdaed068fef7aecb319ee7fd4",
+      "size": 6442,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/6822867b3a564e4fdaed068fef7aecb319ee7fd4"
+    },
+    {
+      "path": "Matveev/Baker/ValuesPlaces.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46b341c902d6ea525fce20dca77e63d41a46c3b2",
+      "size": 16408,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/46b341c902d6ea525fce20dca77e63d41a46c3b2"
+    },
+    {
+      "path": "Matveev/BakerWustholz.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbae5d314b94f177ba78f80699b74ba14f7f1cdd",
+      "size": 21977,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/fbae5d314b94f177ba78f80699b74ba14f7f1cdd"
+    },
+    {
+      "path": "Matveev/BinomialDenom.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1061fe33491bb6f91e31a17be8620cb8e6a75df",
+      "size": 5738,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/f1061fe33491bb6f91e31a17be8620cb8e6a75df"
+    },
+    {
+      "path": "Matveev/BinomialIndep.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5127aa6363bce11d21fae5ac69bdb0f487d943ce",
+      "size": 7709,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/5127aa6363bce11d21fae5ac69bdb0f487d943ce"
+    },
+    {
+      "path": "Matveev/BinomialLcm.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fabf65dc562c117f283658db3a3677c8c32b182",
+      "size": 5752,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/0fabf65dc562c117f283658db3a3677c8c32b182"
+    },
+    {
+      "path": "Matveev/BinomialPoly.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abfa9f1fed7837fef2dda7ee625da7f679e2a35e",
+      "size": 11027,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/abfa9f1fed7837fef2dda7ee625da7f679e2a35e"
+    },
+    {
+      "path": "Matveev/BlichfeldtProof.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7a33121232a21f554ee5148f2da61ee209ae30c",
+      "size": 8465,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/d7a33121232a21f554ee5148f2da61ee209ae30c"
+    },
+    {
+      "path": "Matveev/Bound198.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bd4e39f58a642b75a534be46390373e2a16eaff",
+      "size": 9570,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/5bd4e39f58a642b75a534be46390373e2a16eaff"
+    },
+    {
+      "path": "Matveev/Chain20.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f3d114abc10ed7494ee39263e1b00cf7ce932ee",
+      "size": 1747,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9f3d114abc10ed7494ee39263e1b00cf7ce932ee"
+    },
+    {
+      "path": "Matveev/CircleBound.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2aa41b6a1cab5c4210e0565884d8b6890c7476d8",
+      "size": 6394,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/2aa41b6a1cab5c4210e0565884d8b6890c7476d8"
+    },
+    {
+      "path": "Matveev/CircleNumerics.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94a2e67c4b8c8b6bd71e1c3e6c7611a7af172a56",
+      "size": 18401,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/94a2e67c4b8c8b6bd71e1c3e6c7611a7af172a56"
+    },
+    {
+      "path": "Matveev/Cited",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b9571c7b0e6bcf895d5c5bdfa36a32173bf50b09",
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/trees/b9571c7b0e6bcf895d5c5bdfa36a32173bf50b09"
+    },
+    {
+      "path": "Matveev/Cited/Blichfeldt.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "606fce243f9b1cb0504bb521f013f930e252976b",
+      "size": 1279,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/606fce243f9b1cb0504bb521f013f930e252976b"
+    },
+    {
+      "path": "Matveev/Cited/HeightBaseChange.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24f9288403bc185b9255c03013f84b6f40e8ae93",
+      "size": 2159,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/24f9288403bc185b9255c03013f84b6f40e8ae93"
+    },
+    {
+      "path": "Matveev/Cited/Interpolation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "377bba6f3f89528e7a16c55826e619f84ca3a7b7",
+      "size": 3816,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/377bba6f3f89528e7a16c55826e619f84ca3a7b7"
+    },
+    {
+      "path": "Matveev/Cited/Kummer.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79f1308ea0df181235333e925fbb3104b57cd5b1",
+      "size": 1483,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/79f1308ea0df181235333e925fbb3104b57cd5b1"
+    },
+    {
+      "path": "Matveev/Cited/Masser.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad4c9d2683e9de631ec9884910be8eeaae4f0ba2",
+      "size": 1709,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/ad4c9d2683e9de631ec9884910be8eeaae4f0ba2"
+    },
+    {
+      "path": "Matveev/Cited/Matveev1Lemma51.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f93dc5c476060011789eab1cd327c432915dcbd",
+      "size": 4510,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9f93dc5c476060011789eab1cd327c432915dcbd"
+    },
+    {
+      "path": "Matveev/Cited/MatveevLemma81.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e84c213145194f2b559d0dc62ccccd0fdb3100ec",
+      "size": 2569,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/e84c213145194f2b559d0dc62ccccd0fdb3100ec"
+    },
+    {
+      "path": "Matveev/Cited/MatveevProp192.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5a786f7cd82a013f4e14f0e44babc1513c214bc",
+      "size": 4813,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/a5a786f7cd82a013f4e14f0e44babc1513c214bc"
+    },
+    {
+      "path": "Matveev/Cited/MatveevProp51.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64aeee625efa50fb3e8a5003ff9055ec99aba153",
+      "size": 4122,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/64aeee625efa50fb3e8a5003ff9055ec99aba153"
+    },
+    {
+      "path": "Matveev/Cited/MatveevProp52.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bdaa1bad2d9c63a6807c5450b7ab04bf6957d3c",
+      "size": 1767,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/0bdaa1bad2d9c63a6807c5450b7ab04bf6957d3c"
+    },
+    {
+      "path": "Matveev/Cited/MatveevRelations.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ab1e9c2d0242d2f070e5626c447c65b49475acd",
+      "size": 3292,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/6ab1e9c2d0242d2f070e5626c447c65b49475acd"
+    },
+    {
+      "path": "Matveev/Cited/MatveevSiegel.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d9026c60e1a135c1e47723fb82f0831c24fa3b0",
+      "size": 2811,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/1d9026c60e1a135c1e47723fb82f0831c24fa3b0"
+    },
+    {
+      "path": "Matveev/Cited/RosserSchoenfeld.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b0ee8852bac573fee96c4f151d271549e32936c",
+      "size": 1235,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/6b0ee8852bac573fee96c4f151d271549e32936c"
+    },
+    {
+      "path": "Matveev/Coeffs9.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "858e7eb39923fc3239998b4a9baebe215c66df1d",
+      "size": 5030,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/858e7eb39923fc3239998b4a9baebe215c66df1d"
+    },
+    {
+      "path": "Matveev/CohenMacaulay.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b9a7bd25498c0b2f64d49773845c1e1c4333882",
+      "size": 19691,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/1b9a7bd25498c0b2f64d49773845c1e1c4333882"
+    },
+    {
+      "path": "Matveev/Consequences.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b393dd966e0bc546e19682042f3fc7d4e240785d",
+      "size": 22157,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/b393dd966e0bc546e19682042f3fc7d4e240785d"
+    },
+    {
+      "path": "Matveev/ConstBounds.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d1e349525402dff31064833e2f8bc006eeb587e",
+      "size": 10233,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/7d1e349525402dff31064833e2f8bc006eeb587e"
+    },
+    {
+      "path": "Matveev/ConstMono.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a6042757c4c159c35f0b3a4becf09484925b95c",
+      "size": 3459,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/1a6042757c4c159c35f0b3a4becf09484925b95c"
+    },
+    {
+      "path": "Matveev/ContractNumerics.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cae88a8b6bfecfdc0c00b34c6e0a55ed5ddfdb5c",
+      "size": 11644,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/cae88a8b6bfecfdc0c00b34c6e0a55ed5ddfdb5c"
+    },
+    {
+      "path": "Matveev/ContractReduction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f05ea3b6e005385310364e2c72b0b5f2a609196",
+      "size": 28928,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/5f05ea3b6e005385310364e2c72b0b5f2a609196"
+    },
+    {
+      "path": "Matveev/Cor23.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32f33bdb5faf891f84382463eb16166d40d34314",
+      "size": 10106,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/32f33bdb5faf891f84382463eb16166d40d34314"
+    },
+    {
+      "path": "Matveev/Cor23Numerics.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cb2d540bb1ea01ac0183835d659447ad526881a",
+      "size": 12819,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/6cb2d540bb1ea01ac0183835d659447ad526881a"
+    },
+    {
+      "path": "Matveev/Core.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00daf3a35cd11cf357e4ab5dfa886e19a7dca77b",
+      "size": 7507,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/00daf3a35cd11cf357e4ab5dfa886e19a7dca77b"
+    },
+    {
+      "path": "Matveev/Cramer.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f96911b1254873c98f88e6398e4a155ae61a389",
+      "size": 10889,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/7f96911b1254873c98f88e6398e4a155ae61a389"
+    },
+    {
+      "path": "Matveev/CramerCoeffs.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b11c42050c3d6a5de79fc3a98c1cdda9d118f0c",
+      "size": 12442,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/2b11c42050c3d6a5de79fc3a98c1cdda9d118f0c"
+    },
+    {
+      "path": "Matveev/DiscBound.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39cbb31704b59255741fa361e88ca5fff70274e1",
+      "size": 1767,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/39cbb31704b59255741fa361e88ca5fff70274e1"
+    },
+    {
+      "path": "Matveev/DiscHeight.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "972bbc1f91b191b26732ef42f8d35f9677c831f8",
+      "size": 24764,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/972bbc1f91b191b26732ef42f8d35f9677c831f8"
+    },
+    {
+      "path": "Matveev/Div18.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60be9782f6d5f5d3987ec02b1547cc4163937df5",
+      "size": 5031,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/60be9782f6d5f5d3987ec02b1547cc4163937df5"
+    },
+    {
+      "path": "Matveev/Eq177.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f984df5416428958c4e9e9d613979ca8093f25c",
+      "size": 19284,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/0f984df5416428958c4e9e9d613979ca8093f25c"
+    },
+    {
+      "path": "Matveev/Eq185.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "835795e7e7706baac76aaeabbf1ecc1f16805ed8",
+      "size": 4252,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/835795e7e7706baac76aaeabbf1ecc1f16805ed8"
+    },
+    {
+      "path": "Matveev/Eq6263.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d10207c1321a79aaefb866c61ba0b237701767c7",
+      "size": 11096,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/d10207c1321a79aaefb866c61ba0b237701767c7"
+    },
+    {
+      "path": "Matveev/ExactInterp.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66a13a2e941ffdb01dc84217df6d034fe89d0536",
+      "size": 5804,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/66a13a2e941ffdb01dc84217df6d034fe89d0536"
+    },
+    {
+      "path": "Matveev/ExpBounds.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "499e059bd51fe24928c447a38489d009fcf968cc",
+      "size": 7948,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/499e059bd51fe24928c447a38489d009fcf968cc"
+    },
+    {
+      "path": "Matveev/ExpPart.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1a9268a91255d92a71c0ce330d5cf376bf46bbf",
+      "size": 4123,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/a1a9268a91255d92a71c0ce330d5cf376bf46bbf"
+    },
+    {
+      "path": "Matveev/ExpPoly.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a491355a4775d1ec17d26ea138a21caaf77bff6",
+      "size": 2635,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/7a491355a4775d1ec17d26ea138a21caaf77bff6"
+    },
+    {
+      "path": "Matveev/Extrap.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e45177d6c94dc7bc8bedf72804f25f7f2c85d6b",
+      "size": 5917,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9e45177d6c94dc7bc8bedf72804f25f7f2c85d6b"
+    },
+    {
+      "path": "Matveev/ExtrapFun.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0c2f4359dc93050dc73ade02247cc31526dc7d7",
+      "size": 5682,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/e0c2f4359dc93050dc73ade02247cc31526dc7d7"
+    },
+    {
+      "path": "Matveev/FracLattice.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77c9a0150a5036eddb3c4a9d8445adb56e515de1",
+      "size": 10618,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/77c9a0150a5036eddb3c4a9d8445adb56e515de1"
+    },
+    {
+      "path": "Matveev/FracMult.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e192daa876e5a2ceb54fe69b81d57ddeb6a4faf6",
+      "size": 3984,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/e192daa876e5a2ceb54fe69b81d57ddeb6a4faf6"
+    },
+    {
+      "path": "Matveev/GenBinom.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8633e54e061ccb4b29eaec3d909db6f0c191de3e",
+      "size": 16224,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/8633e54e061ccb4b29eaec3d909db6f0c191de3e"
+    },
+    {
+      "path": "Matveev/Half18.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9de861139eefa96b56742c6fdcf8f876936a7bdf",
+      "size": 5820,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9de861139eefa96b56742c6fdcf8f876936a7bdf"
+    },
+    {
+      "path": "Matveev/Half18b.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcbd5ff8e62a878b935c55a59b47068cebfd3336",
+      "size": 14672,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/fcbd5ff8e62a878b935c55a59b47068cebfd3336"
+    },
+    {
+      "path": "Matveev/HalfField.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71d60214dbd1cfce2e160d8ae15c20ca969aa25a",
+      "size": 5237,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/71d60214dbd1cfce2e160d8ae15c20ca969aa25a"
+    },
+    {
+      "path": "Matveev/HeightArith.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52a57e2bb6016863833da55156e65aa69d1bcbe3",
+      "size": 1843,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/52a57e2bb6016863833da55156e65aa69d1bcbe3"
+    },
+    {
+      "path": "Matveev/HeightBaseChange.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9828171012a5d8adbf10bc4f9080f7b42d4dddeb",
+      "size": 7437,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9828171012a5d8adbf10bc4f9080f7b42d4dddeb"
+    },
+    {
+      "path": "Matveev/Hyp191.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e64d0a04a5751ef2a0bf42d7c2c6d14842fcad05",
+      "size": 33572,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/e64d0a04a5751ef2a0bf42d7c2c6d14842fcad05"
+    },
+    {
+      "path": "Matveev/Hyp194.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dadef53623a069468e5826b106c4af04bc8e6906",
+      "size": 8172,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/dadef53623a069468e5826b106c4af04bc8e6906"
+    },
+    {
+      "path": "Matveev/IndependentLogs.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "726e8c5946782e83312137d3fee81ae349f0cdcb",
+      "size": 4246,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/726e8c5946782e83312137d3fee81ae349f0cdcb"
+    },
+    {
+      "path": "Matveev/IndexBound.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6198dbe8dff0efdf505bbbba996b13cc191097e",
+      "size": 30605,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/e6198dbe8dff0efdf505bbbba996b13cc191097e"
+    },
+    {
+      "path": "Matveev/Induction17.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29a77ce420979f29df62550d0a233df4e8a4e7fc",
+      "size": 5578,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/29a77ce420979f29df62550d0a233df4e8a4e7fc"
+    },
+    {
+      "path": "Matveev/InitialAux.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc924cffecd4bc8882ae6d82513d5eec64a08ff9",
+      "size": 4921,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/dc924cffecd4bc8882ae6d82513d5eec64a08ff9"
+    },
+    {
+      "path": "Matveev/InterpDet.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccc141adfb077504481d6001e60dd583940f54fd",
+      "size": 29978,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/ccc141adfb077504481d6001e60dd583940f54fd"
+    },
+    {
+      "path": "Matveev/InterpFormula.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e25e33147dab1b817355513fae4cb402418d5eb",
+      "size": 20440,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/0e25e33147dab1b817355513fae4cb402418d5eb"
+    },
+    {
+      "path": "Matveev/JetBound.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84aff4b797822bb3cac5f91b13da084427fded2b",
+      "size": 7194,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/84aff4b797822bb3cac5f91b13da084427fded2b"
+    },
+    {
+      "path": "Matveev/JetCalc.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3c6fb422c0502f4cdad69eee99c39fb20a7163c",
+      "size": 4377,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/a3c6fb422c0502f4cdad69eee99c39fb20a7163c"
+    },
+    {
+      "path": "Matveev/JetNodes.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29ab9c31ac05977fbc556506c76145b26b21d166",
+      "size": 10556,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/29ab9c31ac05977fbc556506c76145b26b21d166"
+    },
+    {
+      "path": "Matveev/KernelCompletion.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fe97483f3a07b1aeb0f500feb0a365cb334f0b6",
+      "size": 8481,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/0fe97483f3a07b1aeb0f500feb0a365cb334f0b6"
+    },
+    {
+      "path": "Matveev/Kummer18.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31914b60a58a8ae76a57539d3f5f0020ff75a0e6",
+      "size": 3133,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/31914b60a58a8ae76a57539d3f5f0020ff75a0e6"
+    },
+    {
+      "path": "Matveev/KummerField.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b55b7a5a0f60b08ed5494263796ef9845a86e37",
+      "size": 9762,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/1b55b7a5a0f60b08ed5494263796ef9845a86e37"
+    },
+    {
+      "path": "Matveev/KummerProof.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5243fb561fab77085c0dbe4ec54dd9c72882d964",
+      "size": 7765,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/5243fb561fab77085c0dbe4ec54dd9c72882d964"
+    },
+    {
+      "path": "Matveev/KummerSplit.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89719aa7155da5e0af6672fdc1e003f7a10f3dbd",
+      "size": 5658,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/89719aa7155da5e0af6672fdc1e003f7a10f3dbd"
+    },
+    {
+      "path": "Matveev/LamSmall.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84d5e0283792078585e337e1cff829e42c024b39",
+      "size": 15709,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/84d5e0283792078585e337e1cff829e42c024b39"
+    },
+    {
+      "path": "Matveev/LatBasis.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22128fef300d3381ebf4f72173326f91c21f9b24",
+      "size": 3057,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/22128fef300d3381ebf4f72173326f91c21f9b24"
+    },
+    {
+      "path": "Matveev/LcmHasse.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "642bf4d2548f8b9814140bb233648cf231ed62d7",
+      "size": 5636,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/642bf4d2548f8b9814140bb233648cf231ed62d7"
+    },
+    {
+      "path": "Matveev/Lemma142.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c007eb07a4e5d96e698b451b9a0e078733724c6",
+      "size": 5804,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/4c007eb07a4e5d96e698b451b9a0e078733724c6"
+    },
+    {
+      "path": "Matveev/Lemma151.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52e72b5b08f54dcc0b24a01a073a2a50f56c5b0d",
+      "size": 40049,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/52e72b5b08f54dcc0b24a01a073a2a50f56c5b0d"
+    },
+    {
+      "path": "Matveev/Lemma152.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c5a524927da7bd49ee7c3de74f2834a29817e60",
+      "size": 21494,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/8c5a524927da7bd49ee7c3de74f2834a29817e60"
+    },
+    {
+      "path": "Matveev/Lemma161.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77174d7cf86192d75564144ac441da1df357b94f",
+      "size": 11444,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/77174d7cf86192d75564144ac441da1df357b94f"
+    },
+    {
+      "path": "Matveev/Lemma31.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fb512a6142ff9680c9e4e2bda0c5679282688cc",
+      "size": 9777,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/8fb512a6142ff9680c9e4e2bda0c5679282688cc"
+    },
+    {
+      "path": "Matveev/Lemma83.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e434f9ee7d49883d1d61134e94d1f7005e2ac8c",
+      "size": 14303,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/1e434f9ee7d49883d1d61134e94d1f7005e2ac8c"
+    },
+    {
+      "path": "Matveev/LinearForms.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d6f3930cded749a8f204b27c8b948c83fab1bc7",
+      "size": 3326,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/3d6f3930cded749a8f204b27c8b948c83fab1bc7"
+    },
+    {
+      "path": "Matveev/Liouville.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25e3061b1847f51811e3f292ff8c8584d7014d04",
+      "size": 3354,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/25e3061b1847f51811e3f292ff8c8584d7014d04"
+    },
+    {
+      "path": "Matveev/LiouvilleForm.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d16977b3b53cd25dd230d728c02f334f6be2150",
+      "size": 5288,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/3d16977b3b53cd25dd230d728c02f334f6be2150"
+    },
+    {
+      "path": "Matveev/LogSpace.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19fdae461c5a7e57a4a95a5d87c1f1afc0f2e5e4",
+      "size": 13917,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/19fdae461c5a7e57a4a95a5d87c1f1afc0f2e5e4"
+    },
+    {
+      "path": "Matveev/MahlerBound.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55d731b139514149beb17a2d76ea6e569fd48b23",
+      "size": 29466,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/55d731b139514149beb17a2d76ea6e569fd48b23"
+    },
+    {
+      "path": "Matveev/MahlerDet.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8670a8909fff472434b2e1b92c4780c142746a19",
+      "size": 16429,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/8670a8909fff472434b2e1b92c4780c142746a19"
+    },
+    {
+      "path": "Matveev/MatveevConstants.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17629f6579f434c2cd31bc02bcf2e3f66dd37f53",
+      "size": 2658,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/17629f6579f434c2cd31bc02bcf2e3f66dd37f53"
+    },
+    {
+      "path": "Matveev/MixedField.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "780303321504e13ba12877732c77104d95d0bc17",
+      "size": 5168,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/780303321504e13ba12877732c77104d95d0bc17"
+    },
+    {
+      "path": "Matveev/Multipowers.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66d5415aebbcb7da41942d97db42cadbc4074df4",
+      "size": 6571,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/66d5415aebbcb7da41942d97db42cadbc4074df4"
+    },
+    {
+      "path": "Matveev/Nodes.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ecdfcd02c6921bbb51bb9e508b9ae565e17ad62",
+      "size": 4072,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9ecdfcd02c6921bbb51bb9e508b9ae565e17ad62"
+    },
+    {
+      "path": "Matveev/Num191.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fa1218b80ec7925d6cc68a50ad6bf08a5c58f9d",
+      "size": 13866,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9fa1218b80ec7925d6cc68a50ad6bf08a5c58f9d"
+    },
+    {
+      "path": "Matveev/Num203.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfe97e93bc10008ddc9aca346aa47256de653c3a",
+      "size": 7980,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/dfe97e93bc10008ddc9aca346aa47256de653c3a"
+    },
+    {
+      "path": "Matveev/OrderOfVanishing.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3040d4bf226882dd8b3daf9ac8487472ede6a7f0",
+      "size": 2629,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/3040d4bf226882dd8b3daf9ac8487472ede6a7f0"
+    },
+    {
+      "path": "Matveev/PackedCheck.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b3f2d8be98940cbe491429c68df260ed9cf5788",
+      "size": 11268,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/5b3f2d8be98940cbe491429c68df260ed9cf5788"
+    },
+    {
+      "path": "Matveev/ParamNumerics.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2accac442b2ab25bf0ed89df5f3cc33e032fb8d7",
+      "size": 23490,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/2accac442b2ab25bf0ed89df5f3cc33e032fb8d7"
+    },
+    {
+      "path": "Matveev/Params.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a69ab73e9fd2f7cada5475bee2bcaddeda52c45",
+      "size": 23924,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/5a69ab73e9fd2f7cada5475bee2bcaddeda52c45"
+    },
+    {
+      "path": "Matveev/Params15.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ca53a6b497ad70a22cd747cb9ad8b339629f0a0",
+      "size": 33958,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/7ca53a6b497ad70a22cd747cb9ad8b339629f0a0"
+    },
+    {
+      "path": "Matveev/PeriodCheck.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0b9cc83c02ef272c677867a80956428672f8bc9",
+      "size": 12140,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/a0b9cc83c02ef272c677867a80956428672f8bc9"
+    },
+    {
+      "path": "Matveev/Phi185.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6919090198afccd51da46a0da0504370dac3f3b5",
+      "size": 29570,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/6919090198afccd51da46a0da0504370dac3f3b5"
+    },
+    {
+      "path": "Matveev/PlaceBounds.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63d3b62d0b41cc7679c9977801be7edaf9476145",
+      "size": 13792,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/63d3b62d0b41cc7679c9977801be7edaf9476145"
+    },
+    {
+      "path": "Matveev/PlaceSum.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "292258146494c849f0bd21dc969c219b416f9f74",
+      "size": 9130,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/292258146494c849f0bd21dc969c219b416f9f74"
+    },
+    {
+      "path": "Matveev/PolyBoundC.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "329002413d1457fd95d053e758f34e261247f7c4",
+      "size": 7123,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/329002413d1457fd95d053e758f34e261247f7c4"
+    },
+    {
+      "path": "Matveev/PolynomialHeight.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe05f983b536cfd4c0cd683550934ae2af9cc4a4",
+      "size": 8482,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/fe05f983b536cfd4c0cd683550934ae2af9cc4a4"
+    },
+    {
+      "path": "Matveev/PsiFinite.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7874921a2af4be327923c8ae97866c89921ad95d",
+      "size": 12487,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/7874921a2af4be327923c8ae97866c89921ad95d"
+    },
+    {
+      "path": "Matveev/PsiRecurrence.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eea86fd3bfe16a87dfc05788e70077bb51962222",
+      "size": 13209,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/eea86fd3bfe16a87dfc05788e70077bb51962222"
+    },
+    {
+      "path": "Matveev/PsiTable.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e1a50a9b78140dc7fc36c9b37d1faa4d9ca5bb9",
+      "size": 37267,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/7e1a50a9b78140dc7fc36c9b37d1faa4d9ca5bb9"
+    },
+    {
+      "path": "Matveev/RS12Weights.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a939ce3170ee67ffc0e16bdf50fa41682071666b",
+      "size": 3888,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/a939ce3170ee67ffc0e16bdf50fa41682071666b"
+    },
+    {
+      "path": "Matveev/RealReduction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9149985007cf55813a949add49feee539a39a41",
+      "size": 5477,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/a9149985007cf55813a949add49feee539a39a41"
+    },
+    {
+      "path": "Matveev/Rebase.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63f48d9348a8cd6af46cc65b5d830d582e3474e2",
+      "size": 4498,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/63f48d9348a8cd6af46cc65b5d830d582e3474e2"
+    },
+    {
+      "path": "Matveev/Reduce203.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "795aa6a5e46e4b3c5e3b622245564c3f0123b032",
+      "size": 5896,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/795aa6a5e46e4b3c5e3b622245564c3f0123b032"
+    },
+    {
+      "path": "Matveev/ReduceField.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "805297eaf7ac266c935d7aabb6f8cc37b2bc5216",
+      "size": 9436,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/805297eaf7ac266c935d7aabb6f8cc37b2bc5216"
+    },
+    {
+      "path": "Matveev/RootField2.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb676fcf1e023ee07de97f27dafae822daf8f2d9",
+      "size": 4553,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/bb676fcf1e023ee07de97f27dafae822daf8f2d9"
+    },
+    {
+      "path": "Matveev/Schwarz.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6124a99adbf226ee729f25665acb4f37ec995a78",
+      "size": 5522,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/6124a99adbf226ee729f25665acb4f37ec995a78"
+    },
+    {
+      "path": "Matveev/SectionVolume.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "209d49a8de4ed5775a6baccd7f6026ecfa9ae641",
+      "size": 22322,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/209d49a8de4ed5775a6baccd7f6026ecfa9ae641"
+    },
+    {
+      "path": "Matveev/Setup20.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd4063c58f568ef7b7d7ef2f544519ba78dddaac",
+      "size": 2987,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/bd4063c58f568ef7b7d7ef2f544519ba78dddaac"
+    },
+    {
+      "path": "Matveev/Setup7b.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec343e703fba69e1cb6dbe748485fd4d06e1b9be",
+      "size": 9768,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/ec343e703fba69e1cb6dbe748485fd4d06e1b9be"
+    },
+    {
+      "path": "Matveev/ShiftVandermonde.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64746da6fd1a464e7a6f71507cf6c38d03802d25",
+      "size": 9365,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/64746da6fd1a464e7a6f71507cf6c38d03802d25"
+    },
+    {
+      "path": "Matveev/Siegel.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3845f697e260b53789dfe8211166e357b4b17c5a",
+      "size": 6612,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/3845f697e260b53789dfe8211166e357b4b17c5a"
+    },
+    {
+      "path": "Matveev/SiegelBV.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54f5d7a8d3de27e93077731cd7444bcc77ac138a",
+      "size": 22363,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/54f5d7a8d3de27e93077731cd7444bcc77ac138a"
+    },
+    {
+      "path": "Matveev/SiegelPlaces.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a32fc988bde6e06dfd8300f1188889c731853b40",
+      "size": 11286,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/a32fc988bde6e06dfd8300f1188889c731853b40"
+    },
+    {
+      "path": "Matveev/SiegelWeighted.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa7effc7feab4bcf6b19c3d55c54a1b61de25ddc",
+      "size": 18349,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/aa7effc7feab4bcf6b19c3d55c54a1b61de25ddc"
+    },
+    {
+      "path": "Matveev/SigmaPlace.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99e42472406a60ee22e902adf6540cd70035a552",
+      "size": 4670,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/99e42472406a60ee22e902adf6540cd70035a552"
+    },
+    {
+      "path": "Matveev/Size.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f223fba314dba60e1a3a5b3bcf159f6110c12e72",
+      "size": 1959,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/f223fba314dba60e1a3a5b3bcf159f6110c12e72"
+    },
+    {
+      "path": "Matveev/Sized.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9eac355ced1c07dc31e8a1b1ef1e9b3bad03249",
+      "size": 13216,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/e9eac355ced1c07dc31e8a1b1ef1e9b3bad03249"
+    },
+    {
+      "path": "Matveev/SmallCircle.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15f5a59686f96ddb86d52a16177132e43f5d903e",
+      "size": 18828,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/15f5a59686f96ddb86d52a16177132e43f5d903e"
+    },
+    {
+      "path": "Matveev/SmallCircleIneq.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89294430adf46c754aad3307d590a2529a0df4e9",
+      "size": 17948,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/89294430adf46c754aad3307d590a2529a0df4e9"
+    },
+    {
+      "path": "Matveev/SmallDegree.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2c2cf9a571202126685a130164097ccae2700ca",
+      "size": 24250,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/f2c2cf9a571202126685a130164097ccae2700ca"
+    },
+    {
+      "path": "Matveev/SmallKernel.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2999e9fc7d8b2479511489848106342976ec1e6",
+      "size": 21138,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/c2999e9fc7d8b2479511489848106342976ec1e6"
+    },
+    {
+      "path": "Matveev/SmallOmega.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64c864a2221aa60d7056948644564322c48900d6",
+      "size": 15116,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/64c864a2221aa60d7056948644564322c48900d6"
+    },
+    {
+      "path": "Matveev/SmallRelations.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "601ed192e1e01f8538f1f250679ddaa7516ef1f1",
+      "size": 16452,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/601ed192e1e01f8538f1f250679ddaa7516ef1f1"
+    },
+    {
+      "path": "Matveev/Split18.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c69cc74e774770409445b904ee3c009265895ed",
+      "size": 6359,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/8c69cc74e774770409445b904ee3c009265895ed"
+    },
+    {
+      "path": "Matveev/Statement.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5cd048ce1d8b72a9eef735e11df1721d88dae4e3",
+      "size": 4391,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/5cd048ce1d8b72a9eef735e11df1721d88dae4e3"
+    },
+    {
+      "path": "Matveev/StatementCheck.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a819967a156a77fa4a9699035c0903706769b792",
+      "size": 9725,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/a819967a156a77fa4a9699035c0903706769b792"
+    },
+    {
+      "path": "Matveev/StatementSigned.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b98fd0d272d4c30f713d11ab51edc912e8eab766",
+      "size": 4278,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/b98fd0d272d4c30f713d11ab51edc912e8eab766"
+    },
+    {
+      "path": "Matveev/Step18.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c027b6b639e1521bf048fc0cac7c544a263c0da",
+      "size": 7021,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/8c027b6b639e1521bf048fc0cac7c544a263c0da"
+    },
+    {
+      "path": "Matveev/SubstError.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7a088f930cdfb97b87bb8babd31ddf4d766e550",
+      "size": 3057,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/e7a088f930cdfb97b87bb8babd31ddf4d766e550"
+    },
+    {
+      "path": "Matveev/SuccMinima.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbc707e1f64c23b0a78e1bb687fd75ab078aad69",
+      "size": 16153,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/bbc707e1f64c23b0a78e1bb687fd75ab078aad69"
+    },
+    {
+      "path": "Matveev/Thm21.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3512accbc6caf6310fc8402cd611b34df287e301",
+      "size": 16389,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/3512accbc6caf6310fc8402cd611b34df287e301"
+    },
+    {
+      "path": "Matveev/Thm21Irreducible.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf9a75127f7ac91dcfb08ae6e6dd5e737081365e",
+      "size": 1851,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/cf9a75127f7ac91dcfb08ae6e6dd5e737081365e"
+    },
+    {
+      "path": "Matveev/Thm21Numerics.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "831e5bcddea6e90e2a0e71b0156583b9880765f6",
+      "size": 22329,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/831e5bcddea6e90e2a0e71b0156583b9880765f6"
+    },
+    {
+      "path": "Matveev/Thm22.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d86967d869b3a9f05c80f5d5b1b1644368e6e76",
+      "size": 18119,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/4d86967d869b3a9f05c80f5d5b1b1644368e6e76"
+    },
+    {
+      "path": "Matveev/Thm22Indep.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7862f9d9665746f770bea7c321e74c7bc001fa3",
+      "size": 7691,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/f7862f9d9665746f770bea7c321e74c7bc001fa3"
+    },
+    {
+      "path": "Matveev/Thm22Mid.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eddff680757eb5813c38d88b47be37fbf9188153",
+      "size": 27783,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/eddff680757eb5813c38d88b47be37fbf9188153"
+    },
+    {
+      "path": "Matveev/Thm22MidNumerics.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5364bc330d532d0ffa03777ad7106c47e8a708b",
+      "size": 19060,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/b5364bc330d532d0ffa03777ad7106c47e8a708b"
+    },
+    {
+      "path": "Matveev/Transfer20.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "980b3c69435fb4bc0962f07b1720ce80571338c3",
+      "size": 25968,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/980b3c69435fb4bc0962f07b1720ce80571338c3"
+    },
+    {
+      "path": "Matveev/W0Numerics.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e4149b09d4e87b0bf8576e09b98c3de186a561c",
+      "size": 15269,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/1e4149b09d4e87b0bf8576e09b98c3de186a561c"
+    },
+    {
+      "path": "Matveev/WLenBaseChange.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd9c38d2b12fce7cd8c5df3f29659a1df6cc4a1c",
+      "size": 6563,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/dd9c38d2b12fce7cd8c5df3f29659a1df6cc4a1c"
+    },
+    {
+      "path": "Matveev/WeightedLength.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b277f6a4e47da20a510ca7d9754d887beb1a62d",
+      "size": 8415,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9b277f6a4e47da20a510ca7d9754d887beb1a62d"
+    },
+    {
+      "path": "Matveev/ZeroChar.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8487e7ca5240bf42ca7e3d3a614aed9962c90ad4",
+      "size": 11149,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/8487e7ca5240bf42ca7e3d3a614aed9962c90ad4"
+    },
+    {
+      "path": "Matveev/ZeroCount.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "696dd7c559e3745a754f7da4b31c5a1b0b7289a6",
+      "size": 10728,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/696dd7c559e3745a754f7da4b31c5a1b0b7289a6"
+    },
+    {
+      "path": "Matveev/ZeroDer.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5ee7b0f232d08e42f968e2a13664d98565d4f63",
+      "size": 18880,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/c5ee7b0f232d08e42f968e2a13664d98565d4f63"
+    },
+    {
+      "path": "Matveev/ZeroFinal.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e61f91255ff747473725cf41ce5582e4dfdc325",
+      "size": 42005,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/6e61f91255ff747473725cf41ce5582e4dfdc325"
+    },
+    {
+      "path": "Matveev/ZeroFunc.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90b51454302efde998fd8b12f436643880bff479",
+      "size": 13862,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/90b51454302efde998fd8b12f436643880bff479"
+    },
+    {
+      "path": "Matveev/ZeroLower.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "959001bcdbcefcf477258d0baee5f2d148f41180",
+      "size": 10125,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/959001bcdbcefcf477258d0baee5f2d148f41180"
+    },
+    {
+      "path": "Matveev/ZeroMain.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f292d9c756653141a3aa9151963f81e86c8ab102",
+      "size": 26555,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/f292d9c756653141a3aa9151963f81e86c8ab102"
+    },
+    {
+      "path": "Matveev/ZeroPoints.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52222d6a3aa86f4063289a66afc9c723690f6a61",
+      "size": 8088,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/52222d6a3aa86f4063289a66afc9c723690f6a61"
+    },
+    {
+      "path": "Matveev/ZeroReg.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "413f40af8a6b8748c2454a17d077022a60a30914",
+      "size": 8945,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/413f40af8a6b8748c2454a17d077022a60a30914"
+    },
+    {
+      "path": "Matveev/ZeroSeq.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8224bc60c42ae3a027eeef4c45b780bb6895034d",
+      "size": 20273,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/8224bc60c42ae3a027eeef4c45b780bb6895034d"
+    },
+    {
+      "path": "Matveev/ZeroShort.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb798ae7cf655ef88f794de0d09fd37b74dbd25e",
+      "size": 23972,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/bb798ae7cf655ef88f794de0d09fd37b74dbd25e"
+    },
+    {
+      "path": "Matveev/ZeroStall.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4058c99705ec69c3edac866d0bc0f35422ce99a7",
+      "size": 10501,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/4058c99705ec69c3edac866d0bc0f35422ce99a7"
+    },
+    {
+      "path": "Matveev/ZeroStatement.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0386c61ecdd75eb0935e859e7056b270d85222c",
+      "size": 1670,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/a0386c61ecdd75eb0935e859e7056b270d85222c"
+    },
+    {
+      "path": "Matveev/ZeroSub.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ed3560986c626abd8e194ac0c56838efe1060c8",
+      "size": 21647,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/9ed3560986c626abd8e194ac0c56838efe1060c8"
+    },
+    {
+      "path": "Matveev/ZeroTestGen.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1f04a5a4918681344b5e5ca446d0587abd6fb73",
+      "size": 7704,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/d1f04a5a4918681344b5e5ca446d0587abd6fb73"
+    },
+    {
+      "path": "Matveev/ZeroTestS.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c15f5e15faaa048d16456d31ff973c037bbe8055",
+      "size": 8996,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/c15f5e15faaa048d16456d31ff973c037bbe8055"
+    },
+    {
+      "path": "MatveevAudit.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e554be6b63fcb973070274cdecbec266ddb554d",
+      "size": 4559,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/7e554be6b63fcb973070274cdecbec266ddb554d"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6dfbb64331d83c973b12fb653a3a2ca80af26afe",
+      "size": 10731,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/6dfbb64331d83c973b12fb653a3a2ca80af26afe"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "24609bc002bd8921e45e81bb9a8e5227c2ac5587",
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/trees/24609bc002bd8921e45e81bb9a8e5227c2ac5587"
+    },
+    {
+      "path": "docs/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "061ad7beb23455fd413b191260780cedad5b8cd6",
+      "size": 3603,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/061ad7beb23455fd413b191260780cedad5b8cd6"
+    },
+    {
+      "path": "docs/RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2145ef6692c4435624b9f63b1fee4a7df7536846",
+      "size": 11817,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/2145ef6692c4435624b9f63b1fee4a7df7536846"
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc5894e5bb3f8d4de9041f8c6fca4bbba0d632b1",
+      "size": 18915,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/dc5894e5bb3f8d4de9041f8c6fca4bbba0d632b1"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7d3c341c63c9b6f58149a52bcff5e2d38bfa72f",
+      "size": 9898,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/a7d3c341c63c9b6f58149a52bcff5e2d38bfa72f"
+    },
+    {
+      "path": "docs/api-home.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d068114b8933c1629d78ca9318e79427a131194",
+      "size": 5373,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/2d068114b8933c1629d78ca9318e79427a131194"
+    },
+    {
+      "path": "docs/archive",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a40af5e7099b85759a5ee905488dfcc4e7f832d8",
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/trees/a40af5e7099b85759a5ee905488dfcc4e7f832d8"
+    },
+    {
+      "path": "docs/archive/matveev.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87a951bd751d24c517fe464f9e3f5a8d7ce34bd0",
+      "size": 15204,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/87a951bd751d24c517fe464f9e3f5a8d7ce34bd0"
+    },
+    {
+      "path": "docs/archive/wuestholz.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "191d56d3877a0f1b6e2afa3aaceaf82a60c9144c",
+      "size": 4310,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/191d56d3877a0f1b6e2afa3aaceaf82a60c9144c"
+    },
+    {
+      "path": "docs/blueprint",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "028f16d2fa0a1e3517cf91df3024dbfaaec9bd9c",
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/trees/028f16d2fa0a1e3517cf91df3024dbfaaec9bd9c"
+    },
+    {
+      "path": "docs/blueprint/baker-ch2.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4223b000e4d32d737141129e251cd256b622da72",
+      "size": 14747,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/4223b000e4d32d737141129e251cd256b622da72"
+    },
+    {
+      "path": "docs/blueprint/baker-ch3.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f823f94e4be94ef5216ced6eecdb35e6af290463",
+      "size": 30161,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/f823f94e4be94ef5216ced6eecdb35e6af290463"
+    },
+    {
+      "path": "docs/blueprint/cited-audit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fefa57fa575a5a920a58e415053df0bdcc91f8c",
+      "size": 13776,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/8fefa57fa575a5a920a58e415053df0bdcc91f8c"
+    },
+    {
+      "path": "docs/blueprint/height-base-change.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "679160228bb427ca363dc5a189f864ccd9aa6534",
+      "size": 1808,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/679160228bb427ca363dc5a189f864ccd9aa6534"
+    },
+    {
+      "path": "docs/blueprint/m6c.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e2a4276c48b8eb9172c973cdb1b3e246126c4d2",
+      "size": 65517,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/0e2a4276c48b8eb9172c973cdb1b3e246126c4d2"
+    },
+    {
+      "path": "docs/blueprint/m6c0_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf4acfebaaf91d41e379a93c6deed790e2b34530",
+      "size": 4510,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/cf4acfebaaf91d41e379a93c6deed790e2b34530"
+    },
+    {
+      "path": "docs/blueprint/m6c7_reduction_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d795fffd42b35ec23944a589194bc4715353593d",
+      "size": 1159,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/d795fffd42b35ec23944a589194bc4715353593d"
+    },
+    {
+      "path": "docs/blueprint/pdf-transcriptions.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f82a3f42a40c6605f55a2909c1097579fd1d393c",
+      "size": 27746,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/f82a3f42a40c6605f55a2909c1097579fd1d393c"
+    },
+    {
+      "path": "docs/blueprint/recheck.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41d6629b7aaecbf5571118875ec86e3f6db85863",
+      "size": 2494,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/41d6629b7aaecbf5571118875ec86e3f6db85863"
+    },
+    {
+      "path": "docs/blueprint/release-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b0625c449744f1c6fcd53c3430e689ac78c104c",
+      "size": 16422,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/0b0625c449744f1c6fcd53c3430e689ac78c104c"
+    },
+    {
+      "path": "docs/blueprint/remaining.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0cbc665a3201e78039fbfaa66207d6c2cb8cb04",
+      "size": 10016,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/c0cbc665a3201e78039fbfaa66207d6c2cb8cb04"
+    },
+    {
+      "path": "docs/blueprint/rosser-schoenfeld.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b0cb0bc2f3e9f1faf16628cde8f09b0658ae75a",
+      "size": 4499,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/6b0cb0bc2f3e9f1faf16628cde8f09b0658ae75a"
+    },
+    {
+      "path": "docs/blueprint/siegel-131.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c68bc8705a01792a26d4fb5e0ba73fbdc1393d4a",
+      "size": 4104,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/c68bc8705a01792a26d4fb5e0ba73fbdc1393d4a"
+    },
+    {
+      "path": "docs/blueprint/small-circle.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77be614fe735113cef33db7ed957e08fd72d5059",
+      "size": 2869,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/77be614fe735113cef33db7ed957e08fd72d5059"
+    },
+    {
+      "path": "docs/blueprint/statement-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3743f45b0c49acc13bc87cb1571f3b7b37953e3",
+      "size": 7127,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/f3743f45b0c49acc13bc87cb1571f3b7b37953e3"
+    },
+    {
+      "path": "docs/blueprint/zero-estimate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8da8dc83693e8a7d3354c92534b3dc08b5fce368",
+      "size": 10897,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/8da8dc83693e8a7d3354c92534b3dc08b5fce368"
+    },
+    {
+      "path": "docs/pages-root",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7c16d6ba1fe299cf4052209ff60aaf6aa8ddb3ce",
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/trees/7c16d6ba1fe299cf4052209ff60aaf6aa8ddb3ce"
+    },
+    {
+      "path": "docs/pages-root/google43c9f305d9f1e4b5.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1a94a7fdcd6bed3894aab24024520803ce226c9",
+      "size": 53,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/b1a94a7fdcd6bed3894aab24024520803ce226c9"
+    },
+    {
+      "path": "docs/related-work.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb377db6d2fdfd829c6c43c2e40f4ed801d6d73e",
+      "size": 10829,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/cb377db6d2fdfd829c6c43c2e40f4ed801d6d73e"
+    },
+    {
+      "path": "lake-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25a520d6a95d80ff29a92a18d5ae2e69343655b9",
+      "size": 3141,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/25a520d6a95d80ff29a92a18d5ae2e69343655b9"
+    },
+    {
+      "path": "lakefile.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06c67bf745e9353065a75368895c738804ed9db8",
+      "size": 741,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/06c67bf745e9353065a75368895c738804ed9db8"
+    },
+    {
+      "path": "lean-toolchain",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+      "size": 25,
+      "url": "https://api.github.com/repos/jcobosmeta/lean-matveev-theorem/git/blobs/00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  ],
+  "truncated": false
+}

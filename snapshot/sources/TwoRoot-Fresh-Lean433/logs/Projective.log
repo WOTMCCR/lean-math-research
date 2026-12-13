@@ -1,0 +1,4 @@
+'PerfectCuboid.Projective.points_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.Projective.edge_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.Projective.four_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerfectCuboid.Projective.geometric_four' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+Parameter checks passed for every n in [500,100000].
+n=500 r=9 k=23 l=210 delta=2 Delta=55 |T|=10 |D|=243 t=223 penalty=108 floor_sqrt20n=100 edges_sha256=89cdef76585c54c7ed79837e7837c00c09f942021fd338ea28f1a8a30736ff87
+n=501 r=9 k=22 l=212 delta=2 Delta=53 |T|=10 |D|=244 t=224 penalty=106 floor_sqrt20n=100 edges_sha256=51290cd88372694cdfdd1d809a38cd721473841899de6b9bcde0c69e3cdacdb8
+n=604 r=9 k=27 l=256 delta=2 Delta=63 |T|=10 |D|=293 t=273 penalty=116 floor_sqrt20n=109 edges_sha256=8e987feab1a33262945efd6023f548c5c25c37febb8b8805ec04bc5328c59cc9
+n=605 r=11 k=22 l=263 delta=2 Delta=55 |T|=12 |D|=297 t=273 penalty=118 floor_sqrt20n=110 edges_sha256=8ba227e54f19400e3def97002ee1fcb9e79583edab0a405a3f88981dbb409e7a
+n=719 r=11 k=26 l=314 delta=2 Delta=63 |T|=12 |D|=352 t=328 penalty=126 floor_sqrt20n=119 edges_sha256=0c091e6044c0ff8070759560a56cd7f76659fbe08c13c635b3d963533801c4ce
+n=720 r=11 k=27 l=313 delta=2 Delta=65 |T|=12 |D|=352 t=328 penalty=128 floor_sqrt20n=120 edges_sha256=15faa4a91a3a0d70d72f500d5d30d8b4fa681b14ddb74c4b3658e525dd7ca55e
+n=721 r=11 k=26 l=315 delta=2 Delta=63 |T|=12 |D|=353 t=329 penalty=126 floor_sqrt20n=120 edges_sha256=b83ab39b3af46f6c6e329fd20ae5ec450831b6edd2f0b705eaec14bb9a586d24
+n=999 r=13 k=32 l=444 delta=2 Delta=77 |T|=14 |D|=490 t=462 penalty=150 floor_sqrt20n=141 edges_sha256=6db2f6ed13a6b83d81fd7164562638061a97fda33a546b1eb0282d51b64097c8
+n=1000 r=13 k=31 l=446 delta=2 Delta=75 |T|=14 |D|=491 t=463 penalty=148 floor_sqrt20n=141 edges_sha256=4b762345e015cc5d89230317380a9c56b3b919aa634257ca4d06be1f6db58d1e
+n=16384 r=57 k=115 l=7990 delta=2 Delta=287 |T|=58 |D|=8163 t=8047 penalty=580 floor_sqrt20n=572 edges_sha256=43130c22b3331ceac2ae7e7be3901bca37238bbba60470b8932a9360d4e2dfba
+n=50000 r=99 k=203 l=24645 delta=2 Delta=505 |T|=100 |D|=24948 t=24748 penalty=1008 floor_sqrt20n=1000 edges_sha256=2572fe54de67b1e550a62f036d5c56a0f79495c6c7b2e65dc84288ff92fd9e4a

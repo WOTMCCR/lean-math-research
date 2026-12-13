@@ -1,0 +1,15 @@
+{
+  "odd_edge_max": 1000001,
+  "brute_check_upto": 120,
+  "brute_unique_partners": 443,
+  "partners": 7205174,
+  "pairs": 171366306,
+  "primitive_bricks": 416,
+  "perfect": 0,
+  "old_bound_reject": 1,
+  "new_bound_reject": 1,
+  "additional_reject": 0,
+  "strict_example": [],
+  "at_least_three_support_new_only": 0,
+  "support_example": []
+}

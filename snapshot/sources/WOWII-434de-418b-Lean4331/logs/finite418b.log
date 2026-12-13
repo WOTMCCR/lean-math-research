@@ -1,0 +1,6 @@
+{"n": 1, "graphs": 1, "eligible_A": 1, "tight": 1, "stronger": 0, "original_graphs": 0, "original_improved": 0, "example": null}
+{"n": 2, "graphs": 2, "eligible_A": 5, "tight": 5, "stronger": 0, "original_graphs": 0, "original_improved": 0, "example": null}
+{"n": 3, "graphs": 8, "eligible_A": 45, "tight": 20, "stronger": 0, "original_graphs": 0, "original_improved": 0, "example": null}
+{"n": 4, "graphs": 64, "eligible_A": 809, "tight": 232, "stronger": 83, "original_graphs": 38, "original_improved": 0, "example": null}
+{"n": 5, "graphs": 1024, "eligible_A": 28217, "tight": 3434, "stronger": 4150, "original_graphs": 728, "original_improved": 0, "example": null}
+{"n": 6, "graphs": 32768, "eligible_A": 1914733, "tight": 78596, "stronger": 293444, "original_graphs": 26704, "original_improved": 480, "example": {"edges": [[0, 1], [0, 2], [0, 5], [1, 4], [2, 3]], "A": [3, 4, 5], "i": 3, "e": 2, "p": 2, "independent": 2, "bound_original": 6, "bound_stronger": 5}}
