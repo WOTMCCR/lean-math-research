@@ -15,6 +15,14 @@ python3 tools/proof.py find Henning Yeo  # problem papers vs related citations
 python3 tools/proof.py find 392f --json  # one local search, machine-readable
 ```
 
+## Publication and citation
+
+The December 13 [first batch](releases/2026-12-13-batch1) and [closing batch](releases/2026-12-13-batch2) are **public on GitHub** and contain 14 independently Lean-replayed packages. Some README files and check receipts inside those packages still say “private” or “no public push.” They describe their status when sealed and are preserved unchanged. Neither batch was registered with Palomar or peer reviewed. See each verification receipt for the exact checks that passed.
+
+**Citation example:** CCR (WOTMCCR), research commissioning and repository maintenance; mathematical derivation and formalization by OpenAI Astra 6.3 Persistent. “Total domination and annihilation (WOW II #298).” Lean proof package, 13 December 2026. [Pinned package](https://github.com/WOTMCCR/lean-math-research/tree/67f5c9a7e6b6c7fa663a7feff643b912ed5b3611/releases/2026-12-13-batch1/WOWII298) · [Verification receipt](https://github.com/WOTMCCR/lean-math-research/blob/67f5c9a7e6b6c7fa663a7feff643b912ed5b3611/releases/2026-12-13-batch1/WOWII298/VERIFICATION.md).
+
+For another result, cite its own package and theorem at a fixed commit, not the moving default branch. A GitHub timestamp records public disclosure, not verified priority.
+
 ## Results
 
 Research initiated and commissioned by **CCR ([@WOTMCCR](https://github.com/WOTMCCR))**. The initial December 2026 search and Lean formalization were performed by **OpenAI Astra 6.3 Persistent** on CCR's behalf. This is an AI-generated research release, not a claim that CCR personally discovered or checked the proofs. These results have not been peer reviewed. Repository history records public disclosure, not verified priority.
